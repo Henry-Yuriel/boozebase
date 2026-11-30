@@ -350,7 +350,7 @@ $homeGuidesHtml = ($homeGuideList | ForEach-Object { GuideCard $_ }) -join ""
 $featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
 $homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
 $homeBody = Fill $T.home @{ TOTAL = $total; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
-$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/") })) + '</script>'
+$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 4 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; logo = ($siteUrl + "/assets/images/logo-mark.png") } })) + '</script>'
 Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description; body = $homeBody; page = "home"; nav = "home"; jsonld = $siteLd }
 
 # ---------- guide hub & article pages ----------
@@ -381,7 +381,7 @@ if ($guides.Count -gt 0) {
             "@context" = "https://schema.org"; "@type" = "Article"; headline = $g.h1; description = $g.desc
             dateModified = $g.updated; datePublished = $g.updated
             author = [ordered]@{ "@type" = "Organization"; name = $site.operator_name }
-            publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; url = ($siteUrl + "/") }
+            publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png") } }
             mainEntityOfPage = ($siteUrl + $g.url)
         }
         $artLd = '<script type="application/ld+json">' + (ConvertTo-Json -InputObject $artObj -Depth 6 -Compress) + '</script>'
@@ -582,7 +582,7 @@ if ($cfg.legal_pages) {
 Page "test\index.html" @{ path = "/test/"; title = $S.title_test; desc = $S.desc_test; body = (Fill $T.test @{ TOTAL = $total }); page = "test"; nav = "test"; scripts = '<script src="/assets/js/test.js?v=' + $build + '" defer></script>' }
 
 # ---------- 404 ----------
-$nfBody = '<section class="section"><div class="wrap" style="text-align:center;max-width:560px"><p style="font-size:56px">&#129346;</p><h1 style="font-size:28px;margin-top:10px">' + (H $S.nf_h1) + '</h1><p style="color:var(--muted);margin-top:10px">' + (H $S.nf_p) + '</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-dark" href="/">' + (H $S.nf_home) + '</a><a class="btn btn-ghost" href="/test/">' + (H $S.nf_test) + '</a></div></div></section>'
+$nfBody = '<section class="section"><div class="wrap" style="text-align:center;max-width:560px"><img src="/assets/images/logo-mark.png" alt="Booze Base" width="68" height="68" style="margin:0 auto"><h1 style="font-size:28px;margin-top:14px">' + (H $S.nf_h1) + '</h1><p style="color:var(--muted);margin-top:10px">' + (H $S.nf_p) + '</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-dark" href="/">' + (H $S.nf_home) + '</a><a class="btn btn-ghost" href="/test/">' + (H $S.nf_test) + '</a></div></div></section>'
 Page "404.html" @{ path = "/404.html"; title = $S.title_404; desc = $site.description; body = $nfBody; page = "404"; nav = ""; robots = "noindex" }
 
 # ---------- ads.txt / sitemap / robots / redirects / headers ----------
