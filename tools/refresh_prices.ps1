@@ -1,8 +1,8 @@
-﻿# refresh_prices.ps1 - Expands/maintains the 1,000-bottle catalog and refreshes online prices & stock statuses
+﻿# refresh_prices.ps1 - Expands/maintains the 5,000-bottle catalog and refreshes online prices & stock statuses
 # Pure ASCII script for Windows PowerShell 5.1 compatibility.
 # Usage: powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\refresh_prices.ps1
 param(
-    [int]$TargetCount = 4000,
+    [int]$TargetCount = 5000,
     [switch]$SkipBuild
 )
 
@@ -223,8 +223,25 @@ if ($items.Count -lt $TargetCount) {
         "Bache Gabrielsen", "Bisquit", "Chateau de Laubade", "Christian Drouin", "Delamain", "Frapin", "Gautier", "Godet", "Hardy", "Janneau", "Larsen", "Louis Royer", "Meukow", "Otard", "Pere Magloire", "Pierre Ferrand", "Tesseron", "Cardenal Mendoza", "Lepanto", "Metaxa", "St Remy",
         "Crystal Head", "Finlandia", "Ketel One", "Luksusowa", "Reyka", "Russian Standard", "Skyy", "Sobieski", "Stolichnaya", "Svedka", "Three Olives", "Wheatley", "Zubrowka",
         "Amaro", "Amaretto", "Benedictine", "Bitter", "Cassis", "Creme de", "Curacao", "Drambuie", "Fernet", "Galliano", "Grand Marnier", "Italicus", "Lillet", "Luxardo", "Maraschino", "Montenegro", "Nonino", "Passoa", "Pimm's", "Ramazzotti", "Ricard", "Southern Comfort", "Suze", "Tia Maria", "Triple Sec", "Vermouth", "Carpano", "Cinzano", "Cocchi", "Dolin", "Martini", "Noilly Prat",
-        "Aguardiente", "Baijiu", "Soju", "Makgeolli", "Cheongju", "Yakju", "Gwaha", "Koryo", "Bokbunja", "Sansachun", "Baekseju", "Hwayo", "Ilpum", "Andong", "Mungyeong", "Jindo", "Jeju", "Gyeongju", "Seoul"
+        "Aguardiente", "Baijiu", "Soju", "Makgeolli", "Cheongju", "Yakju", "Gwaha", "Koryo", "Bokbunja", "Sansachun", "Baekseju", "Hwayo", "Ilpum", "Andong", "Mungyeong", "Jindo", "Jeju", "Gyeongju", "Seoul",
+        "Signatory", "Cadenhead", "Gordon MacPhail", "Douglas Laing", "Hunter Laing", "Adelphi", "Berry Bros", "Compass", "That Boutique-y", "Elements of Islay", "Port Askaig", "Finlaggan", "Ileach", "scarabus", "Kilkerran", "Springbank", "Longrow", "Michel Couvreur", "Paul John", "Kavalan Solist",
+        "10", "12", "14", "15", "16", "17", "18", "19", "20", "21", "23", "25", "30",
+        "\uC704\uC2A4\uD0A4", "\uC2F1\uAE00\uBAA8\uD2B8", "\uBC84\uBC88", "\uBE14\uB80C\uB514\uB4DC", "\uC640\uC778", "\uB808\uB4DC\uC640\uC778", "\uD654\uC774\uD2B8\uC640\uC778", "\uC2A4\uD30C\uD074\uB9C1", "\uC0F4\uD398\uC778", "\uB85C\uC81C", "\uD3EC\uD2B8\uC640\uC778",
+        "\uC0AC\uCF00", "\uC900\uB9C8\uC774", "\uB2E4\uC774\uAE34\uC8E0", "\uAE34\uC8E0", "\uC804\uD1B5\uC8FC", "\uC99D\uB958\uC2DD\uC18C\uC8FC", "\uC18C\uC8FC", "\uACE0\uB7C9\uC8FC", "\uBC31\uC8FC", "\uB9AC\uD050\uB974", "\uAF2C\uB0D1", "\uBE0C\uB79C\uB514", "\uB370\uD0AC\uB77C", "\uBA54\uC988\uCE7C", "\uBA54\uC2A4\uCE7C", "\uCE58\uC548\uD2F0", "\uBCF4\uB974\uB3C4", "\uBD80\uB974\uACE0\uB274", "\uB098\uD30C\uBC38\uB9AC"
     )
+
+    # Merge public keywords from Dailyshot sitemap-search-keyword.xml
+    try {
+        $kwSmFile = Join-Path $workDir "sitemap_kw.xml"
+        & curl.exe -s -L -A $UA --max-time 20 -o $kwSmFile "https://dailyshot.co/sitemap-search-keyword.xml"
+        if (Test-Path $kwSmFile) {
+            $kwSmXml = [System.IO.File]::ReadAllText($kwSmFile, [System.Text.Encoding]::UTF8)
+            foreach ($m in [regex]::Matches($kwSmXml, '\?q=([^<"&]+)')) {
+                $decodedKw = [uri]::UnescapeDataString($m.Groups[1].Value).Trim()
+                if ($decodedKw.Length -ge 2) { $searchQueries += $decodedKw }
+            }
+        }
+    } catch {}
 
     $searchDir = Join-Path $workDir "search"
     New-Item -ItemType Directory -Path $searchDir -Force | Out-Null
@@ -232,7 +249,7 @@ if ($items.Count -lt $TargetCount) {
     $qIndex = 0
     foreach ($q in ($searchQueries | Select-Object -Unique)) {
         $qIndex++
-        $enc = [uri]::EscapeDataString($q)
+        $enc = [uri]::EscapeDataString([regex]::Unescape($q))
         $u = "https://dailyshot.co/m/_next/data/$buildId/search/result.json?q=$enc"
         $out = (Join-Path $searchDir ("q_" + $qIndex + ".json")).Replace("\", "/")
         $searchCfgLines.Add("url = `"$u`"")
@@ -288,10 +305,86 @@ if ($items.Count -lt $TargetCount) {
         } catch {}
     }
 
+    # Supplement from public sitemap-items.xml if search queries alone yield fewer than ($needCount + 180)
+    $targetPoolSize = $needCount + 180
+    if ($candidatePool.Count -lt $targetPoolSize) {
+        Write-Host "      Search yielded $($candidatePool.Count) candidates; supplementing from sitemap-items.xml..."
+        $smItemsFile = Join-Path $workDir "sitemap_items.xml"
+        & curl.exe -s -L -A $UA --max-time 25 -o $smItemsFile "https://dailyshot.co/sitemap-items.xml"
+        if (Test-Path $smItemsFile) {
+            $smItemsXml = [System.IO.File]::ReadAllText($smItemsFile, [System.Text.Encoding]::UTF8)
+            $allSmIds = [System.Collections.Generic.List[string]]::new()
+            foreach ($m in [regex]::Matches($smItemsXml, 'dailyshot\.co/m/item/(\d+)')) {
+                $cid = $m.Groups[1].Value
+                if (-not $usedTopIds.ContainsKey($cid) -and -not $seenCandidateTopIds.ContainsKey($cid)) {
+                    $allSmIds.Add($cid)
+                }
+            }
+            $smDir = Join-Path $workDir "sm_items"
+            New-Item -ItemType Directory -Path $smDir -Force | Out-Null
+            $smOffset = 0
+            $smChunkSize = 600
+            while ($candidatePool.Count -lt $targetPoolSize -and $smOffset -lt $allSmIds.Count) {
+                $smEnd = [Math]::Min($smOffset + $smChunkSize - 1, $allSmIds.Count - 1)
+                $smCfg = [System.Collections.Generic.List[string]]::new()
+                $batchFiles = [System.Collections.Generic.List[string]]::new()
+                for ($si = $smOffset; $si -le $smEnd; $si++) {
+                    $sid = $allSmIds[$si]
+                    $u = "https://dailyshot.co/m/_next/data/$buildId/item/$sid.json"
+                    $outF = Join-Path $smDir ("sm_" + $sid + ".json")
+                    $smCfg.Add("url = `"$u`"")
+                    $smCfg.Add("output = `"$($outF.Replace('\','/'))`"")
+                    $batchFiles.Add($outF)
+                }
+                Invoke-CurlParallel -ConfigLines $smCfg.ToArray() -MaxParallel 25
+                foreach ($bf in $batchFiles) {
+                    if (-not (Test-Path $bf)) { continue }
+                    try {
+                        $ij = [System.IO.File]::ReadAllText($bf, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+                        $d = $ij.pageProps.dehydratedState.queries[0].state.data
+                        if (-not $d) { continue }
+                        $tid = if ($d.top_product_id) { [string]$d.top_product_id } else { [string]$d.id }
+                        if ($seenCandidateTopIds.ContainsKey($tid) -or $usedTopIds.ContainsKey($tid)) { continue }
+                        $topName = ([string]$d.name).Trim()
+                        $enName = ([string]$d.en_name).Trim()
+                        $imgUrl = if ($d.thumbnail_top_image) { ([string]$d.thumbnail_top_image).Trim() } else { ([string]$d.thumbnail_image).Trim() }
+                        $price = [int]$d.price
+                        if (-not $topName -or -not $enName -or -not $imgUrl -or $price -lt 9000) { continue }
+                        if ($topName -match $rxRejectKo -or $enName.ToLowerInvariant() -match $rxRejectEn) { continue }
+                        if ($enName -notmatch "[a-zA-Z]{3,}") { continue }
+                        $slug = Get-CleanSlug $enName
+                        if (-not $slug -or $slug.Length -lt 3) { continue }
+                        if ($usedSlugs.ContainsKey($slug) -or $usedBaseEn.ContainsKey($slug) -or $seenCandidateSlugs.ContainsKey($slug)) { continue }
+
+                        $seenCandidateTopIds[$tid] = $true
+                        $seenCandidateSlugs[$slug] = $true
+                        $candObj = [pscustomobject]@{
+                            TopId = $tid
+                            Slug = $slug
+                            TopName = $topName
+                            EnName = $enName
+                            Price = $price
+                            ReviewCount = [int]$d.review_count
+                            DsCategory = [string]$d.category_name
+                            DsSubcategory = [string]$d.subcategory_name
+                            ImgUrl = $imgUrl
+                        }
+                        $appCat = Map-AppCategory $candObj
+                        $candObj | Add-Member -NotePropertyName "AppCategory" -NotePropertyValue $appCat
+                        $candidatePool.Add($candObj)
+                    } catch {}
+                }
+                $smOffset += $smChunkSize
+            }
+        }
+    }
+
     Write-Host "      Harvested $($candidatePool.Count) unique verified single-bottle candidates."
     $sortedCandidates = @($candidatePool | Sort-Object -Property @{Expression={$_.ReviewCount}; Descending=$true})
 
-    # Select up to ($needCount + 140) candidates in case any thumbnail fails download
+    # Stage thumbnails in $workDir\thumbs first so 0 orphan images are left in assets\images
+    $thumbStageDir = Join-Path $workDir "thumbs"
+    New-Item -ItemType Directory -Path $thumbStageDir -Force | Out-Null
     $toDownload = @($sortedCandidates | Select-Object -First ($needCount + 140))
     $imgCfgLines = [System.Collections.Generic.List[string]]::new()
     $candMeta = [System.Collections.Generic.List[object]]::new()
@@ -304,12 +397,13 @@ if ($items.Count -lt $TargetCount) {
             $ext = ($Matches[1] -replace "jpeg", "jpg").ToLowerInvariant()
         }
         $fileName = "$id.$ext"
+        $stagePath = Join-Path $thumbStageDir $fileName
         $destPath = Join-Path $imgDir $fileName
         if (-not (Test-Path $destPath) -or (Get-Item $destPath).Length -lt 1000) {
             $imgCfgLines.Add("url = `"$imgUrl`"")
-            $imgCfgLines.Add("output = `"$($destPath.Replace('\','/'))`"")
+            $imgCfgLines.Add("output = `"$($stagePath.Replace('\','/'))`"")
         }
-        $candMeta.Add([pscustomobject]@{ Cand = $cand; FileName = $fileName; DestPath = $destPath })
+        $candMeta.Add([pscustomobject]@{ Cand = $cand; FileName = $fileName; StagePath = $stagePath; DestPath = $destPath })
     }
 
     Write-Host "      Downloading thumbnails in parallel..."
@@ -320,10 +414,14 @@ if ($items.Count -lt $TargetCount) {
         if ($addedCount -ge $needCount) { break }
         $cand = $entry.Cand
         $fileName = $entry.FileName
+        $stagePath = $entry.StagePath
         $destPath = $entry.DestPath
         if (-not (Test-Path $destPath) -or (Get-Item $destPath).Length -lt 1000) {
-            if (Test-Path $destPath) { Remove-Item -LiteralPath $destPath -Force }
-            continue
+            if ((Test-Path $stagePath) -and (Get-Item $stagePath).Length -ge 1000) {
+                Copy-Item -LiteralPath $stagePath -Destination $destPath -Force
+            } else {
+                continue
+            }
         }
 
         $id = $cand.Slug

@@ -4153,3 +4153,1008 @@
 | `maison-castel-languedoc-rouge` | 메종 카스텔, 랑그독 루즈 | ./assets/images/maison-castel-languedoc-rouge.webp | [Dailyshot - 메종 카스텔, 랑그독 루즈](https://dailyshot.co/m/item/13541) | 2026-11-24 |
 | `fleur-de-miraval-rose` | 플뢰르 드 미라발, 로제 | ./assets/images/fleur-de-miraval-rose.webp | [Dailyshot - 플뢰르 드 미라발, 로제](https://dailyshot.co/m/item/13147) | 2026-11-24 |
 | `miraval-c-tes-de-provence-ros` | 미라발 코트 드 프로방스 로제 2025 | ./assets/images/miraval-c-tes-de-provence-ros.webp | [Dailyshot - 미라발 코트 드 프로방스 로제 2025](https://dailyshot.co/m/item/40421) | 2026-11-24 |
+
+## Verified Catalog Expansion Thumbnails (2026-12-01, +1000 items)
+
+| product_id | Name | Local Path | Source Page | Checked |
+|---|---|---|---|---|
+| `daiyame-25` | 다이야메 900ml 25% | ./assets/images/daiyame-25.webp | [Dailyshot - 다이야메 900ml 25%](https://dailyshot.co/m/item/16787) | 2026-12-01 |
+| `the-glenlee` | 더 글렌리 | ./assets/images/the-glenlee.webp | [Dailyshot - 더 글렌리](https://dailyshot.co/m/item/23384) | 2026-12-01 |
+| `jangsolju` | 장솔주 500ml | ./assets/images/jangsolju.webp | [Dailyshot - 장솔주 500ml](https://dailyshot.co/m/item/22702) | 2026-12-01 |
+| `xi-feng-jiu-green-55` | 서봉주 그린 55% | ./assets/images/xi-feng-jiu-green-55.webp | [Dailyshot - 서봉주 그린 55%](https://dailyshot.co/m/item/22714) | 2026-12-01 |
+| `confucius-family-liquor-ziyue` | 공부가주 자약 | ./assets/images/confucius-family-liquor-ziyue.webp | [Dailyshot - 공부가주 자약](https://dailyshot.co/m/item/8675) | 2026-12-01 |
+| `xi-feng-jiu-green-45` | 서봉주 그린 45% | ./assets/images/xi-feng-jiu-green-45.webp | [Dailyshot - 서봉주 그린 45%](https://dailyshot.co/m/item/6650) | 2026-12-01 |
+| `royal-oporto-white-porto` | 로얄 오포르토 화이트 포트 | ./assets/images/royal-oporto-white-porto.webp | [Dailyshot - 로얄 오포르토 화이트 포트](https://dailyshot.co/m/item/16848) | 2026-12-01 |
+| `mr-boston-scotch` | 미스터 보스턴 스카치 1L | ./assets/images/mr-boston-scotch.webp | [Dailyshot - 미스터 보스턴 스카치 1L](https://dailyshot.co/m/item/4149) | 2026-12-01 |
+| `19-crimes-the-uprising-red` | 19 크라임스 업라이징 레드 | ./assets/images/19-crimes-the-uprising-red.webp | [Dailyshot - 19 크라임스 업라이징 레드](https://dailyshot.co/m/item/4839) | 2026-12-01 |
+| `tuopaishedejiu-zhencangyupin-52` | 타패사득주 진장어품 52% | ./assets/images/tuopaishedejiu-zhencangyupin-52.webp | [Dailyshot - 타패사득주 진장어품 52%](https://dailyshot.co/m/item/25982) | 2026-12-01 |
+| `daniel-bouju-royal` | 다니엘 부쥬 로얄 | ./assets/images/daniel-bouju-royal.webp | [Dailyshot - 다니엘 부쥬 로얄](https://dailyshot.co/m/item/4143) | 2026-12-01 |
+| `guerriero-della-terra` | 구에리에로 델라 테라 | ./assets/images/guerriero-della-terra.webp | [Dailyshot - 구에리에로 델라 테라](https://dailyshot.co/m/item/18079) | 2026-12-01 |
+| `1776-james-e-pepper-rye` | 1776 제임스 E.페퍼 라이 | ./assets/images/1776-james-e-pepper-rye.webp | [Dailyshot - 1776 제임스 E.페퍼 라이](https://dailyshot.co/m/item/3719) | 2026-12-01 |
+| `kimpo-yeaju` | 김포 예주 | ./assets/images/kimpo-yeaju.webp | [Dailyshot - 김포 예주](https://dailyshot.co/m/item/7199) | 2026-12-01 |
+| `roseisle-12-sr` | 로즈아일 12년 SR 2023 | ./assets/images/roseisle-12-sr.webp | [Dailyshot - 로즈아일 12년 SR 2023](https://dailyshot.co/m/item/17850) | 2026-12-01 |
+| `chusa50-batch-3-syrah-cask-finish` | 추사50 배치 3 시라 캐스크 피니시 | ./assets/images/chusa50-batch-3-syrah-cask-finish.webp | [Dailyshot - 추사50 배치 3 시라 캐스크 피니시](https://dailyshot.co/m/item/27704) | 2026-12-01 |
+| `the-macallan-18-sherry-oak` | 맥캘란 18년 셰리 오크 2023 | ./assets/images/the-macallan-18-sherry-oak.webp | [Dailyshot - 맥캘란 18년 셰리 오크 2023](https://dailyshot.co/m/item/15837) | 2026-12-01 |
+| `dewars-18` | 듀어스 18년 | ./assets/images/dewars-18.webp | [Dailyshot - 듀어스 18년](https://dailyshot.co/m/item/4781) | 2026-12-01 |
+| `bottega-moscato-petalo` | 보테가 모스카토 페탈로 | ./assets/images/bottega-moscato-petalo.webp | [Dailyshot - 보테가 모스카토 페탈로](https://dailyshot.co/m/item/4462) | 2026-12-01 |
+| `ki-one-tiger` | 기원 호랑이 | ./assets/images/ki-one-tiger.webp | [Dailyshot - 기원 호랑이](https://dailyshot.co/m/item/24384) | 2026-12-01 |
+| `confucius-styled-liquor-premium` | 공부가주 자약 화이트 프리미엄 | ./assets/images/confucius-styled-liquor-premium.webp | [Dailyshot - 공부가주 자약 화이트 프리미엄](https://dailyshot.co/m/item/11663) | 2026-12-01 |
+| `royal-salute-21` | 로얄살루트 21년 500ml | ./assets/images/royal-salute-21.webp | [Dailyshot - 로얄살루트 21년 500ml](https://dailyshot.co/m/item/5584) | 2026-12-01 |
+| `pitscottie-single-malt-scotch-whisky` | 피츠코티 싱글몰트 스카치 위스키 | ./assets/images/pitscottie-single-malt-scotch-whisky.webp | [Dailyshot - 피츠코티 싱글몰트 스카치 위스키](https://dailyshot.co/m/item/16534) | 2026-12-01 |
+| `dewars-double-double-21` | 듀어스 더블 더블 21년 | ./assets/images/dewars-double-double-21.webp | [Dailyshot - 듀어스 더블 더블 21년](https://dailyshot.co/m/item/17432) | 2026-12-01 |
+| `hallasan` | 한라산 1950 | ./assets/images/hallasan.webp | [Dailyshot - 한라산 1950](https://dailyshot.co/m/item/18220) | 2026-12-01 |
+| `1776-james-e-pepper-barrel-proof` | 1776 제임스 E.페퍼 배럴 프루프 스트레이트 라이 | ./assets/images/1776-james-e-pepper-barrel-proof.webp | [Dailyshot - 1776 제임스 E.페퍼 배럴 프루프 스트레이트 라이](https://dailyshot.co/m/item/5675) | 2026-12-01 |
+| `namul-gin` | 나물 진 | ./assets/images/namul-gin.webp | [Dailyshot - 나물 진](https://dailyshot.co/m/item/26886) | 2026-12-01 |
+| `19-crimes-red-blend` | 19 크라임스 레드 블렌드 | ./assets/images/19-crimes-red-blend.webp | [Dailyshot - 19 크라임스 레드 블렌드](https://dailyshot.co/m/item/4074) | 2026-12-01 |
+| `glenfiddich-orchard-experiment` | 글렌피딕 오차드 익스페리멘트 | ./assets/images/glenfiddich-orchard-experiment.webp | [Dailyshot - 글렌피딕 오차드 익스페리멘트](https://dailyshot.co/m/item/7856) | 2026-12-01 |
+| `rapaura-springs-sauvignon-blanc` | 라파우라 스프링스 소비뇽 블랑 | ./assets/images/rapaura-springs-sauvignon-blanc.webp | [Dailyshot - 라파우라 스프링스 소비뇽 블랑](https://dailyshot.co/m/item/19028) | 2026-12-01 |
+| `yamamoto-pure-black` | 야마모토 퓨어블랙 | ./assets/images/yamamoto-pure-black.webp | [Dailyshot - 야마모토 퓨어블랙](https://dailyshot.co/m/item/17984) | 2026-12-01 |
+| `glenallachie-13-oloroso-wood-finish` | 글렌알라키 13년 올로로쏘 우드 피니시 | ./assets/images/glenallachie-13-oloroso-wood-finish.webp | [Dailyshot - 글렌알라키 13년 올로로쏘 우드 피니시](https://dailyshot.co/m/item/10786) | 2026-12-01 |
+| `glenallachie-12-ruby-port-wood-finish` | 글렌알라키 12년 루비 포트 우드 피니시 | ./assets/images/glenallachie-12-ruby-port-wood-finish.webp | [Dailyshot - 글렌알라키 12년 루비 포트 우드 피니시](https://dailyshot.co/m/item/4436) | 2026-12-01 |
+| `canti-pink-blossom-sweet-red` | 칸티 핑크 블라썸 스위트 레드 | ./assets/images/canti-pink-blossom-sweet-red.webp | [Dailyshot - 칸티 핑크 블라썸 스위트 레드](https://dailyshot.co/m/item/19216) | 2026-12-01 |
+| `michel-couvreur-intravaganza-cs` | 미쉘 쿠브어 인트라바간자 CS | ./assets/images/michel-couvreur-intravaganza-cs.webp | [Dailyshot - 미쉘 쿠브어 인트라바간자 CS](https://dailyshot.co/m/item/15792) | 2026-12-01 |
+| `red-star-erguotou-53` | 홍성 이과두주 750ml 53% | ./assets/images/red-star-erguotou-53.webp | [Dailyshot - 홍성 이과두주 750ml 53%](https://dailyshot.co/m/item/24740) | 2026-12-01 |
+| `macallan-estate` | 맥캘란 에스테이트 | ./assets/images/macallan-estate.webp | [Dailyshot - 맥캘란 에스테이트](https://dailyshot.co/m/item/3432) | 2026-12-01 |
+| `g7-cabernet-sauvignon` | G7 까베르네 소비뇽 | ./assets/images/g7-cabernet-sauvignon.webp | [Dailyshot - G7 까베르네 소비뇽](https://dailyshot.co/m/item/10584) | 2026-12-01 |
+| `glenallachie-11y-px-sherry-wood-finish` | 글렌알라키 11년 PX 셰리 우드 피니시 | ./assets/images/glenallachie-11y-px-sherry-wood-finish.webp | [Dailyshot - 글렌알라키 11년 PX 셰리 우드 피니시](https://dailyshot.co/m/item/4437) | 2026-12-01 |
+| `limavady-sinlge-malt-irish-whiskey` | 리마바디 싱글몰트 아이리시 위스키 | ./assets/images/limavady-sinlge-malt-irish-whiskey.webp | [Dailyshot - 리마바디 싱글몰트 아이리시 위스키](https://dailyshot.co/m/item/14246) | 2026-12-01 |
+| `wild-turkey-masters-keep-bottled-in` | 와일드 터키 마스터스 킵 바틀 인 본드 | ./assets/images/wild-turkey-masters-keep-bottled-in.webp | [Dailyshot - 와일드 터키 마스터스 킵 바틀 인 본드](https://dailyshot.co/m/item/3552) | 2026-12-01 |
+| `shiroi-kawaii-litchi` | 시로이 카와이 리치 | ./assets/images/shiroi-kawaii-litchi.webp | [Dailyshot - 시로이 카와이 리치](https://dailyshot.co/m/item/20016) | 2026-12-01 |
+| `penglai-yantai-gaoliang-jiu` | 연태 고량주 500ml | ./assets/images/penglai-yantai-gaoliang-jiu.webp | [Dailyshot - 연태 고량주 500ml](https://dailyshot.co/m/item/7234) | 2026-12-01 |
+| `glen-turner-12-yo` | 글렌 터너 12년 | ./assets/images/glen-turner-12-yo.webp | [Dailyshot - 글렌 터너 12년](https://dailyshot.co/m/item/3672) | 2026-12-01 |
+| `gangsan-brewery-hansan-sogokju-16` | 강산주조 한산 소곡주 16% 750ml | ./assets/images/gangsan-brewery-hansan-sogokju-16.webp | [Dailyshot - 강산주조 한산 소곡주 16% 750ml](https://dailyshot.co/m/item/28585) | 2026-12-01 |
+| `didi-38` | 띠디 고량주 38% | ./assets/images/didi-38.webp | [Dailyshot - 띠디 고량주 38%](https://dailyshot.co/m/item/26972) | 2026-12-01 |
+| `johnnie-walke-18` | 조니워커 18년 | ./assets/images/johnnie-walke-18.webp | [Dailyshot - 조니워커 18년](https://dailyshot.co/m/item/29934) | 2026-12-01 |
+| `g7-chardonnay` | G7 샤르도네 | ./assets/images/g7-chardonnay.webp | [Dailyshot - G7 샤르도네](https://dailyshot.co/m/item/17146) | 2026-12-01 |
+| `goldwin` | 골드윈 500ml | ./assets/images/goldwin.webp | [Dailyshot - 골드윈 500ml](https://dailyshot.co/m/item/32292) | 2026-12-01 |
+| `makers-mark-x2` | 메이커스 마크 750ml x2 | ./assets/images/makers-mark-x2.webp | [Dailyshot - 메이커스 마크 750ml x2](https://dailyshot.co/m/item/16323) | 2026-12-01 |
+| `forty-creek-double-barrel` | 포티 크릭 더블 배럴 | ./assets/images/forty-creek-double-barrel.webp | [Dailyshot - 포티 크릭 더블 배럴](https://dailyshot.co/m/item/28116) | 2026-12-01 |
+| `dassai-junmai-daiginjo-39-kanzukurihayabune-namazake` | 닷사이 준마이 다이긴죠 39 칸쯔쿠리하야부네 나마자케 | ./assets/images/dassai-junmai-daiginjo-39-kanzukurihayabune-namazake.webp | [Dailyshot - 닷사이 준마이 다이긴죠 39 칸쯔쿠리하야부네 나마자케](https://dailyshot.co/m/item/25144) | 2026-12-01 |
+| `glenfiddich-ipa` | 글렌피딕 IPA | ./assets/images/glenfiddich-ipa.webp | [Dailyshot - 글렌피딕 IPA](https://dailyshot.co/m/item/2529) | 2026-12-01 |
+| `dalmore-port-wood-reserve` | 달모어 포트 우드 리저브 | ./assets/images/dalmore-port-wood-reserve.webp | [Dailyshot - 달모어 포트 우드 리저브](https://dailyshot.co/m/item/4811) | 2026-12-01 |
+| `original-beer-company-cosmos-ale` | 오리지널비어컴퍼니 코스모스 에일 | ./assets/images/original-beer-company-cosmos-ale.webp | [Dailyshot - 오리지널비어컴퍼니 코스모스 에일](https://dailyshot.co/m/item/4505) | 2026-12-01 |
+| `sen-no-yume-1` | 센노유메 1.8L | ./assets/images/sen-no-yume-1.webp | [Dailyshot - 센노유메 1.8L](https://dailyshot.co/m/item/24945) | 2026-12-01 |
+| `tatenokawa-bar-yoko-jersey-yogurt-x` | 타테노카와 Bar 요코 저지 요구르트 x 준마이 다이긴죠 | ./assets/images/tatenokawa-bar-yoko-jersey-yogurt-x.webp | [Dailyshot - 타테노카와 Bar 요코 저지 요구르트 x 준마이 다이긴죠](https://dailyshot.co/m/item/31761) | 2026-12-01 |
+| `glint-red-15` | 글린트 레드 딸기 리큐르 15% 750ml | ./assets/images/glint-red-15.webp | [Dailyshot - 글린트 레드 딸기 리큐르 15% 750ml](https://dailyshot.co/m/item/27766) | 2026-12-01 |
+| `original-beer-company-moonlight` | 오리지널비어컴퍼니 문라이트 | ./assets/images/original-beer-company-moonlight.webp | [Dailyshot - 오리지널비어컴퍼니 문라이트](https://dailyshot.co/m/item/4506) | 2026-12-01 |
+| `yuki-no-mayu-junmai-daiginjo-namajake` | 유키노마유 준마이 다이긴죠 나마자케(퍼플) | ./assets/images/yuki-no-mayu-junmai-daiginjo-namajake.webp | [Dailyshot - 유키노마유 준마이 다이긴죠 나마자케(퍼플)](https://dailyshot.co/m/item/18440) | 2026-12-01 |
+| `mendel-malbec` | 멘델 말벡 | ./assets/images/mendel-malbec.webp | [Dailyshot - 멘델 말벡](https://dailyshot.co/m/item/6330) | 2026-12-01 |
+| `dalva-colheita-porto` | 달바 콜헤이타 1995 포트 와인 | ./assets/images/dalva-colheita-porto.webp | [Dailyshot - 달바 콜헤이타 1995 포트 와인](https://dailyshot.co/m/item/5806) | 2026-12-01 |
+| `ron-corina-151` | 론 코리나 151 1L | ./assets/images/ron-corina-151.webp | [Dailyshot - 론 코리나 151 1L](https://dailyshot.co/m/item/4321) | 2026-12-01 |
+| `gowoon-dar-oak-43` | 고운달 오크 43% 500ml | ./assets/images/gowoon-dar-oak-43.webp | [Dailyshot - 고운달 오크 43% 500ml](https://dailyshot.co/m/item/15749) | 2026-12-01 |
+| `chimay-premiere-red` | 시메이 프리미어 레드 750ml | ./assets/images/chimay-premiere-red.webp | [Dailyshot - 시메이 프리미어 레드 750ml](https://dailyshot.co/m/item/14943) | 2026-12-01 |
+| `dewars-15-mizunara-oak-cask-finish` | 듀어스 15년 미즈나라 오크 캐스크 피니시 | ./assets/images/dewars-15-mizunara-oak-cask-finish.webp | [Dailyshot - 듀어스 15년 미즈나라 오크 캐스크 피니시](https://dailyshot.co/m/item/35247) | 2026-12-01 |
+| `craft-bros-galaxy-express-999-50` | 크래프트브로스 은하철도999 50 | ./assets/images/craft-bros-galaxy-express-999-50.webp | [Dailyshot - 크래프트브로스 은하철도999 50](https://dailyshot.co/m/item/31648) | 2026-12-01 |
+| `elements-of-islay-peat-full-proof` | 엘리먼츠 오브 아일라 피트 풀 프루프 | ./assets/images/elements-of-islay-peat-full-proof.webp | [Dailyshot - 엘리먼츠 오브 아일라 피트 풀 프루프](https://dailyshot.co/m/item/4182) | 2026-12-01 |
+| `aka-tantakatan-shiso-liqueur` | 아카 탄타카탄 시소 리큐르 | ./assets/images/aka-tantakatan-shiso-liqueur.webp | [Dailyshot - 아카 탄타카탄 시소 리큐르](https://dailyshot.co/m/item/30200) | 2026-12-01 |
+| `kankiku-ocean99-hoshiumi-starlight-sea-junmai` | 칸키쿠 Ocean99 호시우미 Starlight Sea 준마이 다이긴죠 | ./assets/images/kankiku-ocean99-hoshiumi-starlight-sea-junmai.webp | [Dailyshot - 칸키쿠 Ocean99 호시우미 Starlight Sea 준마이 다이긴죠](https://dailyshot.co/m/item/35894) | 2026-12-01 |
+| `chusa-white-25` | 추사 백 25 | ./assets/images/chusa-white-25.webp | [Dailyshot - 추사 백 25](https://dailyshot.co/m/item/6981) | 2026-12-01 |
+| `namonaki-meishu` | 나모나키 메이슈 4L | ./assets/images/namonaki-meishu.webp | [Dailyshot - 나모나키 메이슈 4L](https://dailyshot.co/m/item/16768) | 2026-12-01 |
+| `agwa-xo` | 아그와 XO | ./assets/images/agwa-xo.webp | [Dailyshot - 아그와 XO](https://dailyshot.co/m/item/4152) | 2026-12-01 |
+| `delicato-port-barrel-aged-pinot-noir` | 델리카토, 1924 포트 배럴 에이지드 피노 누아 | ./assets/images/delicato-port-barrel-aged-pinot-noir.webp | [Dailyshot - 델리카토, 1924 포트 배럴 에이지드 피노 누아](https://dailyshot.co/m/item/8015) | 2026-12-01 |
+| `kankiku-junmai-daiginjo-true-white-omachi50` | 칸키쿠 준마이 다이긴죠 True White 오마치50 무로카나마겐슈 | ./assets/images/kankiku-junmai-daiginjo-true-white-omachi50.webp | [Dailyshot - 칸키쿠 준마이 다이긴죠 True White 오마치50 무로카나마겐슈](https://dailyshot.co/m/item/35573) | 2026-12-01 |
+| `craft-bros-galaxy-express-999-captain` | 크래프트브로스 은하철도999 하록선장 미즈나라 캐스크 | ./assets/images/craft-bros-galaxy-express-999-captain.webp | [Dailyshot - 크래프트브로스 은하철도999 하록선장 미즈나라 캐스크](https://dailyshot.co/m/item/35663) | 2026-12-01 |
+| `yantai-guniang-pinwei-yantai` | 연태구냥 품미연태 | ./assets/images/yantai-guniang-pinwei-yantai.webp | [Dailyshot - 연태구냥 품미연태](https://dailyshot.co/m/item/37261) | 2026-12-01 |
+| `michel-couvreur-overaged-cs` | 미쉘 쿠브어 오버에이지드 CS | ./assets/images/michel-couvreur-overaged-cs.webp | [Dailyshot - 미쉘 쿠브어 오버에이지드 CS](https://dailyshot.co/m/item/4146) | 2026-12-01 |
+| `aberlour-abunadh-batch-75` | 아벨라워 아부나흐 배치 75 | ./assets/images/aberlour-abunadh-batch-75.webp | [Dailyshot - 아벨라워 아부나흐 배치 75](https://dailyshot.co/m/item/10227) | 2026-12-01 |
+| `la-piu-belle-rose` | 라 피우 벨 로제 | ./assets/images/la-piu-belle-rose.webp | [Dailyshot - 라 피우 벨 로제](https://dailyshot.co/m/item/4486) | 2026-12-01 |
+| `paradise-75` | 극락 75% | ./assets/images/paradise-75.webp | [Dailyshot - 극락 75%](https://dailyshot.co/m/item/20962) | 2026-12-01 |
+| `wild-turkey-masters-keep-unforgotten` | 와일드 터키 마스터스 킵 언포가튼 | ./assets/images/wild-turkey-masters-keep-unforgotten.webp | [Dailyshot - 와일드 터키 마스터스 킵 언포가튼](https://dailyshot.co/m/item/13016) | 2026-12-01 |
+| `montezuma-blue` | 몬테쥬마 블루 | ./assets/images/montezuma-blue.webp | [Dailyshot - 몬테쥬마 블루](https://dailyshot.co/m/item/3784) | 2026-12-01 |
+| `carnivor-shiraz` | 카니버 쉬라즈 | ./assets/images/carnivor-shiraz.webp | [Dailyshot - 카니버 쉬라즈](https://dailyshot.co/m/item/3710) | 2026-12-01 |
+| `chateau-dereszla-tokaji-aszu-6-puttonyos` | 샤또 데레즐라 토카이 아수 6 푸토뇨스 | ./assets/images/chateau-dereszla-tokaji-aszu-6-puttonyos.webp | [Dailyshot - 샤또 데레즐라 토카이 아수 6 푸토뇨스](https://dailyshot.co/m/item/5709) | 2026-12-01 |
+| `joseph-perrier-cuvee-royale-brut` | 조셉 페리에 뀌베 로얄 브뤼 | ./assets/images/joseph-perrier-cuvee-royale-brut.webp | [Dailyshot - 조셉 페리에 뀌베 로얄 브뤼](https://dailyshot.co/m/item/7338) | 2026-12-01 |
+| `original-beer-company-wollong-blanc` | 오리지널비어컴퍼니 월롱 블랑 | ./assets/images/original-beer-company-wollong-blanc.webp | [Dailyshot - 오리지널비어컴퍼니 월롱 블랑](https://dailyshot.co/m/item/4912) | 2026-12-01 |
+| `ki-one-batch-6-px-cs` | 기원 배치 6 PX CS | ./assets/images/ki-one-batch-6-px-cs.webp | [Dailyshot - 기원 배치 6 PX CS](https://dailyshot.co/m/item/23685) | 2026-12-01 |
+| `ezra-99` | 에즈라 99 | ./assets/images/ezra-99.webp | [Dailyshot - 에즈라 99](https://dailyshot.co/m/item/3601) | 2026-12-01 |
+| `the-glendronach-18-billy-walker` | 더 글렌드로낙 18년(빌리 워커) | ./assets/images/the-glendronach-18-billy-walker.webp | [Dailyshot - 더 글렌드로낙 18년(빌리 워커)](https://dailyshot.co/m/item/14542) | 2026-12-01 |
+| `glenturret-15` | 글렌터렛 15년 2025 | ./assets/images/glenturret-15.webp | [Dailyshot - 글렌터렛 15년 2025](https://dailyshot.co/m/item/31821) | 2026-12-01 |
+| `royal-timbered` | 로얄 팀버레드 | ./assets/images/royal-timbered.webp | [Dailyshot - 로얄 팀버레드](https://dailyshot.co/m/item/31783) | 2026-12-01 |
+| `schloss-vollrads-winkel-riesling-kabinett` | 슐로스 폴라즈 빈켈 리슬링 카비넷 2022 | ./assets/images/schloss-vollrads-winkel-riesling-kabinett.webp | [Dailyshot - 슐로스 폴라즈 빈켈 리슬링 카비넷 2022](https://dailyshot.co/m/item/25751) | 2026-12-01 |
+| `dewars-18-mizunara` | 듀어스 18년 미즈나라 | ./assets/images/dewars-18-mizunara.webp | [Dailyshot - 듀어스 18년 미즈나라](https://dailyshot.co/m/item/34317) | 2026-12-01 |
+| `korean-organic-wheat-soju-40` | 안동 진맥 소주 40% 500ml | ./assets/images/korean-organic-wheat-soju-40.webp | [Dailyshot - 안동 진맥 소주 40% 500ml](https://dailyshot.co/m/item/9499) | 2026-12-01 |
+| `craft-bros-galaxy-express-999-queen` | 크래프트브로스 은하철도999 에메랄다스 암부라나 캐스크 | ./assets/images/craft-bros-galaxy-express-999-queen.webp | [Dailyshot - 크래프트브로스 은하철도999 에메랄다스 암부라나 캐스크](https://dailyshot.co/m/item/35662) | 2026-12-01 |
+| `nazmak-yeon` | 나즈막 연 | ./assets/images/nazmak-yeon.webp | [Dailyshot - 나즈막 연](https://dailyshot.co/m/item/32728) | 2026-12-01 |
+| `ole-smoky-peanut-butter-whiskey-liqueur` | 올레 스모키 피넛 버터 위스키 리큐르 | ./assets/images/ole-smoky-peanut-butter-whiskey-liqueur.webp | [Dailyshot - 올레 스모키 피넛 버터 위스키 리큐르](https://dailyshot.co/m/item/15929) | 2026-12-01 |
+| `sulseam-19` | 술샘 19 | ./assets/images/sulseam-19.webp | [Dailyshot - 술샘 19](https://dailyshot.co/m/item/3121) | 2026-12-01 |
+| `luzhoulaojiao-nihao` | 노주노교 니하오 | ./assets/images/luzhoulaojiao-nihao.webp | [Dailyshot - 노주노교 니하오](https://dailyshot.co/m/item/7981) | 2026-12-01 |
+| `blandys-madeira-duke-of-clarence` | 블랜디스 마데이라 듀크 오브 클라렌스 | ./assets/images/blandys-madeira-duke-of-clarence.webp | [Dailyshot - 블랜디스 마데이라 듀크 오브 클라렌스](https://dailyshot.co/m/item/5960) | 2026-12-01 |
+| `legendario-ron-anejo-canister` | 레헨다리오 론 아네호 캐니스터 | ./assets/images/legendario-ron-anejo-canister.webp | [Dailyshot - 레헨다리오 론 아네호 캐니스터](https://dailyshot.co/m/item/32669) | 2026-12-01 |
+| `kikuhime-hiyaoroshi` | 키쿠히메 히야오로시 | ./assets/images/kikuhime-hiyaoroshi.webp | [Dailyshot - 키쿠히메 히야오로시](https://dailyshot.co/m/item/37276) | 2026-12-01 |
+| `glenallachie-10y-french-virgin-oak` | 글렌알라키 10년 프렌치 버진 오크 | ./assets/images/glenallachie-10y-french-virgin-oak.webp | [Dailyshot - 글렌알라키 10년 프렌치 버진 오크](https://dailyshot.co/m/item/5963) | 2026-12-01 |
+| `villa-wolf-sp-tburgunder-rose` | 빌라 볼프, 피노 누아 로제 2025 | ./assets/images/villa-wolf-sp-tburgunder-rose.webp | [Dailyshot - 빌라 볼프, 피노 누아 로제 2025](https://dailyshot.co/m/item/33375) | 2026-12-01 |
+| `alfred-giraud-harmonie` | 알프레드 지로 하모니 | ./assets/images/alfred-giraud-harmonie.webp | [Dailyshot - 알프레드 지로 하모니](https://dailyshot.co/m/item/4318) | 2026-12-01 |
+| `schloss-johannisberger-gelblack-riesling-feinherb` | 슐로스 요하니스베르그 겔블락 리슬링 파인헤르프 2023 | ./assets/images/schloss-johannisberger-gelblack-riesling-feinherb.webp | [Dailyshot - 슐로스 요하니스베르그 겔블락 리슬링 파인헤르프 2023](https://dailyshot.co/m/item/24086) | 2026-12-01 |
+| `aizuhomare-junmai-daiginjo-kiwami` | 아이즈호마레 준마이 다이긴죠 키와미 | ./assets/images/aizuhomare-junmai-daiginjo-kiwami.webp | [Dailyshot - 아이즈호마레 준마이 다이긴죠 키와미](https://dailyshot.co/m/item/33464) | 2026-12-01 |
+| `aberlour-abunadh-batch-73` | 아벨라워 아부나흐 배치 73 | ./assets/images/aberlour-abunadh-batch-73.webp | [Dailyshot - 아벨라워 아부나흐 배치 73](https://dailyshot.co/m/item/5939) | 2026-12-01 |
+| `ardbeg-vintage-y2k-24` | 아드벡 빈티지 Y2K 24년 | ./assets/images/ardbeg-vintage-y2k-24.webp | [Dailyshot - 아드벡 빈티지 Y2K 24년](https://dailyshot.co/m/item/30392) | 2026-12-01 |
+| `kaiyo-japanese-mizunara-signature` | 카이요 재패니즈 미즈나라 시그니처 | ./assets/images/kaiyo-japanese-mizunara-signature.webp | [Dailyshot - 카이요 재패니즈 미즈나라 시그니처](https://dailyshot.co/m/item/19841) | 2026-12-01 |
+| `original-beer-company-fedora` | 오리지널비어컴퍼니 페도라 | ./assets/images/original-beer-company-fedora.webp | [Dailyshot - 오리지널비어컴퍼니 페도라](https://dailyshot.co/m/item/12655) | 2026-12-01 |
+| `pacory-30ans` | 파코리 30년 | ./assets/images/pacory-30ans.webp | [Dailyshot - 파코리 30년](https://dailyshot.co/m/item/9290) | 2026-12-01 |
+| `pacory-3ans` | 파코리 3년 | ./assets/images/pacory-3ans.webp | [Dailyshot - 파코리 3년](https://dailyshot.co/m/item/9295) | 2026-12-01 |
+| `wild-turkey-masters-keep-beacon` | 와일드 터키 마스터스 킵 비콘 | ./assets/images/wild-turkey-masters-keep-beacon.webp | [Dailyshot - 와일드 터키 마스터스 킵 비콘](https://dailyshot.co/m/item/29282) | 2026-12-01 |
+| `michel-couvreur-blossoming-auld-sherried` | 미쉘 쿠브어 블로소밍 오드 셰리드 | ./assets/images/michel-couvreur-blossoming-auld-sherried.webp | [Dailyshot - 미쉘 쿠브어 블로소밍 오드 셰리드](https://dailyshot.co/m/item/4147) | 2026-12-01 |
+| `ki-one-batch-6-px` | 기원 배치 6 PX | ./assets/images/ki-one-batch-6-px.webp | [Dailyshot - 기원 배치 6 PX](https://dailyshot.co/m/item/23684) | 2026-12-01 |
+| `dalhaneul-mead-apple` | 달하늘 꿀술 애플 | ./assets/images/dalhaneul-mead-apple.webp | [Dailyshot - 달하늘 꿀술 애플](https://dailyshot.co/m/item/35713) | 2026-12-01 |
+| `bowmore-10` | 보모어 10년 1L | ./assets/images/bowmore-10.webp | [Dailyshot - 보모어 10년 1L](https://dailyshot.co/m/item/6029) | 2026-12-01 |
+| `sunyang-oak-pet-1-box-20ea` | 선양 오크 400ml 페트 1박스(20개) | ./assets/images/sunyang-oak-pet-1-box-20ea.webp | [Dailyshot - 선양 오크 400ml 페트 1박스(20개)](https://dailyshot.co/m/item/33515) | 2026-12-01 |
+| `akabu-junmai-ginjo-kohaku` | 아카부 준마이 긴죠 코하쿠 | ./assets/images/akabu-junmai-ginjo-kohaku.webp | [Dailyshot - 아카부 준마이 긴죠 코하쿠](https://dailyshot.co/m/item/29218) | 2026-12-01 |
+| `johnnie-walker-xr-21` | 조니워커 XR 21년 | ./assets/images/johnnie-walker-xr-21.webp | [Dailyshot - 조니워커 XR 21년](https://dailyshot.co/m/item/6667) | 2026-12-01 |
+| `macallan-enigma` | 맥캘란 이니그마 | ./assets/images/macallan-enigma.webp | [Dailyshot - 맥캘란 이니그마](https://dailyshot.co/m/item/4532) | 2026-12-01 |
+| `monte-alban` | 몬테 알반 | ./assets/images/monte-alban.webp | [Dailyshot - 몬테 알반](https://dailyshot.co/m/item/3376) | 2026-12-01 |
+| `hard-potion-14-3` | 하드포션 14.3% 500ml | ./assets/images/hard-potion-14-3.webp | [Dailyshot - 하드포션 14.3% 500ml](https://dailyshot.co/m/item/31089) | 2026-12-01 |
+| `the-glendronach-30` | 더 글렌드로낙 30년 | ./assets/images/the-glendronach-30.webp | [Dailyshot - 더 글렌드로낙 30년](https://dailyshot.co/m/item/30288) | 2026-12-01 |
+| `daftmill-summer-batch` | 다프트밀 2012 썸머 배치 | ./assets/images/daftmill-summer-batch.webp | [Dailyshot - 다프트밀 2012 썸머 배치](https://dailyshot.co/m/item/30029) | 2026-12-01 |
+| `mas-granier-les-marnes` | 마스 그라니에 레 마르네 2024 | ./assets/images/mas-granier-les-marnes.webp | [Dailyshot - 마스 그라니에 레 마르네 2024](https://dailyshot.co/m/item/35228) | 2026-12-01 |
+| `the-glenlivet-19-small-batch-2` | 더 글렌리벳 19년 스몰 배치 2 | ./assets/images/the-glenlivet-19-small-batch-2.webp | [Dailyshot - 더 글렌리벳 19년 스몰 배치 2](https://dailyshot.co/m/item/34653) | 2026-12-01 |
+| `richy-lemon-sour-2` | 리치 레몬사와 2.7L | ./assets/images/richy-lemon-sour-2.webp | [Dailyshot - 리치 레몬사와 2.7L](https://dailyshot.co/m/item/39592) | 2026-12-01 |
+| `torai-aomori-terroir` | 토라이 아오모리 떼루아 | ./assets/images/torai-aomori-terroir.webp | [Dailyshot - 토라이 아오모리 떼루아](https://dailyshot.co/m/item/26397) | 2026-12-01 |
+| `talisker-8-sr` | 탈리스커 8년 SR 2024 | ./assets/images/talisker-8-sr.webp | [Dailyshot - 탈리스커 8년 SR 2024](https://dailyshot.co/m/item/24494) | 2026-12-01 |
+| `schneider-weisse-tapx-cuvee-barrique` | 슈나이더 바이세 탭X 뀌베 바리끄 2018 | ./assets/images/schneider-weisse-tapx-cuvee-barrique.webp | [Dailyshot - 슈나이더 바이세 탭X 뀌베 바리끄 2018](https://dailyshot.co/m/item/32733) | 2026-12-01 |
+| `the-glen-grant-21` | 더 글렌그란트 21년 | ./assets/images/the-glen-grant-21.webp | [Dailyshot - 더 글렌그란트 21년](https://dailyshot.co/m/item/13568) | 2026-12-01 |
+| `suntory-kanade-matcha` | 산토리 카나데 말차 | ./assets/images/suntory-kanade-matcha.webp | [Dailyshot - 산토리 카나데 말차](https://dailyshot.co/m/item/33177) | 2026-12-01 |
+| `imanish-junmaiginjo-asahi` | 이마니시 준마이 긴죠 아사히 | ./assets/images/imanish-junmaiginjo-asahi.webp | [Dailyshot - 이마니시 준마이 긴죠 아사히](https://dailyshot.co/m/item/26288) | 2026-12-01 |
+| `aberlour-abunadh-batch-78` | 아벨라워 아부나흐 배치 78 | ./assets/images/aberlour-abunadh-batch-78.webp | [Dailyshot - 아벨라워 아부나흐 배치 78](https://dailyshot.co/m/item/20986) | 2026-12-01 |
+| `duchessa-lia-moscato-dasti` | 두게싸 리아 모스카토 다스티 | ./assets/images/duchessa-lia-moscato-dasti.webp | [Dailyshot - 두게싸 리아 모스카토 다스티](https://dailyshot.co/m/item/4066) | 2026-12-01 |
+| `michel-couvreur-intravaganza-cs-moscatel` | 미쉘 쿠브어 인트라바간자 CS 모스카텔 | ./assets/images/michel-couvreur-intravaganza-cs-moscatel.webp | [Dailyshot - 미쉘 쿠브어 인트라바간자 CS 모스카텔](https://dailyshot.co/m/item/24509) | 2026-12-01 |
+| `nabeshima-junmai-ginjo-kitashizuku` | 나베시마 준마이 긴죠 키타시즈쿠 | ./assets/images/nabeshima-junmai-ginjo-kitashizuku.webp | [Dailyshot - 나베시마 준마이 긴죠 키타시즈쿠](https://dailyshot.co/m/item/31080) | 2026-12-01 |
+| `the-glendronach-cask-bottling-29` | 더 글렌드로낙 캐스크 바틀링 1993 29년 | ./assets/images/the-glendronach-cask-bottling-29.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1993 29년](https://dailyshot.co/m/item/19031) | 2026-12-01 |
+| `signatory-auchentoshan-13-monuments-of-scotland` | 시그나토리 2013 오켄토션 13년 모뉴먼츠 오브 스코틀랜드 | ./assets/images/signatory-auchentoshan-13-monuments-of-scotland.webp | [Dailyshot - 시그나토리 2013 오켄토션 13년 모뉴먼츠 오브 스코틀랜드](https://dailyshot.co/m/item/36953) | 2026-12-01 |
+| `xi-feng-jiu-gold-20-52` | 서봉주 골드 20년 52% 500ml | ./assets/images/xi-feng-jiu-gold-20-52.webp | [Dailyshot - 서봉주 골드 20년 52% 500ml](https://dailyshot.co/m/item/11687) | 2026-12-01 |
+| `delicato-scotch-barrel-aged-chardonnay` | 델리카토, 1924 스카치 배럴 에이지드 샤르도네 | ./assets/images/delicato-scotch-barrel-aged-chardonnay.webp | [Dailyshot - 델리카토, 1924 스카치 배럴 에이지드 샤르도네](https://dailyshot.co/m/item/8014) | 2026-12-01 |
+| `20-aldeas` | 20 알데아스 | ./assets/images/20-aldeas.webp | [Dailyshot - 20 알데아스](https://dailyshot.co/m/item/19856) | 2026-12-01 |
+| `rapel-carilisa-moscato-spumante` | 라펠 카릴리사 모스카토 스푸만테 | ./assets/images/rapel-carilisa-moscato-spumante.webp | [Dailyshot - 라펠 카릴리사 모스카토 스푸만테](https://dailyshot.co/m/item/10971) | 2026-12-01 |
+| `dassai-junmai-daiginjo-45-sparkling` | 닷사이 준마이 다이긴죠 45 스파클링 360ml | ./assets/images/dassai-junmai-daiginjo-45-sparkling.webp | [Dailyshot - 닷사이 준마이 다이긴죠 45 스파클링 360ml](https://dailyshot.co/m/item/22358) | 2026-12-01 |
+| `kasteel-cuvee` | 카스틸 뀌베 750ml | ./assets/images/kasteel-cuvee.webp | [Dailyshot - 카스틸 뀌베 750ml](https://dailyshot.co/m/item/22449) | 2026-12-01 |
+| `dana-estates-vaso-cabernet-sauvignon` | 다나 에스테이트, 바소 까베르네 소비뇽 | ./assets/images/dana-estates-vaso-cabernet-sauvignon.webp | [Dailyshot - 다나 에스테이트, 바소 까베르네 소비뇽](https://dailyshot.co/m/item/6378) | 2026-12-01 |
+| `caparzo-rosso-di-montalcino-la-caduta` | 카파르조, 로쏘 디 몬탈치노 라 까두타 2022 | ./assets/images/caparzo-rosso-di-montalcino-la-caduta.webp | [Dailyshot - 카파르조, 로쏘 디 몬탈치노 라 까두타 2022](https://dailyshot.co/m/item/31750) | 2026-12-01 |
+| `tator-collezione-privata-primitivo` | 타토르 꼴레지오네 프리바타 프리미티보 | ./assets/images/tator-collezione-privata-primitivo.webp | [Dailyshot - 타토르 꼴레지오네 프리바타 프리미티보](https://dailyshot.co/m/item/32565) | 2026-12-01 |
+| `blackadder-aberdeen-distillers-bunnahabain-11` | 블랙애더 애버딘 부나하벤 11년 | ./assets/images/blackadder-aberdeen-distillers-bunnahabain-11.webp | [Dailyshot - 블랙애더 애버딘 부나하벤 11년](https://dailyshot.co/m/item/5146) | 2026-12-01 |
+| `gonzales-byass-cristina-sherry-medium-dry` | 곤잘레스 비야스 크리스티나 셰리 와인 (미디엄 드라이 올로로쏘) | ./assets/images/gonzales-byass-cristina-sherry-medium-dry.webp | [Dailyshot - 곤잘레스 비야스 크리스티나 셰리 와인 (미디엄 드라이 올로로쏘)](https://dailyshot.co/m/item/18878) | 2026-12-01 |
+| `new-riff-single-barrel-bourbon-barrel` | 뉴 리프 싱글배럴 버번 배럴 프루프 | ./assets/images/new-riff-single-barrel-bourbon-barrel.webp | [Dailyshot - 뉴 리프 싱글배럴 버번 배럴 프루프](https://dailyshot.co/m/item/25190) | 2026-12-01 |
+| `lunta-malbec` | 룬타 말벡 | ./assets/images/lunta-malbec.webp | [Dailyshot - 룬타 말벡](https://dailyshot.co/m/item/8595) | 2026-12-01 |
+| `xi-feng-jiu-chenniang-6-52` | 서봉주 진양 2001 6년 52% 520ml | ./assets/images/xi-feng-jiu-chenniang-6-52.webp | [Dailyshot - 서봉주 진양 2001 6년 52% 520ml](https://dailyshot.co/m/item/37731) | 2026-12-01 |
+| `muichibutsu-25` | 무이치부츠 25% | ./assets/images/muichibutsu-25.webp | [Dailyshot - 무이치부츠 25%](https://dailyshot.co/m/item/38939) | 2026-12-01 |
+| `michters-kentucky-straight-bourbon-10` | 믹터스 10년 | ./assets/images/michters-kentucky-straight-bourbon-10.webp | [Dailyshot - 믹터스 10년](https://dailyshot.co/m/item/4346) | 2026-12-01 |
+| `music-bay-sauvignon-blanc` | 뮤직 베이 소비뇽 블랑 | ./assets/images/music-bay-sauvignon-blanc.webp | [Dailyshot - 뮤직 베이 소비뇽 블랑](https://dailyshot.co/m/item/27113) | 2026-12-01 |
+| `de-kuyper-mango` | 디카이퍼 망고 | ./assets/images/de-kuyper-mango.webp | [Dailyshot - 디카이퍼 망고](https://dailyshot.co/m/item/4447) | 2026-12-01 |
+| `rapaura-springs-rohe-dillons-point-sauvignon` | 라파우라 스프링스 로헤 딜런스 포인트 소비뇽 블랑 | ./assets/images/rapaura-springs-rohe-dillons-point-sauvignon.webp | [Dailyshot - 라파우라 스프링스 로헤 딜런스 포인트 소비뇽 블랑](https://dailyshot.co/m/item/35977) | 2026-12-01 |
+| `golden-snow` | 금설 | ./assets/images/golden-snow.webp | [Dailyshot - 금설](https://dailyshot.co/m/item/6989) | 2026-12-01 |
+| `michters-rye-10` | 믹터스 라이 10년 | ./assets/images/michters-rye-10.webp | [Dailyshot - 믹터스 라이 10년](https://dailyshot.co/m/item/6741) | 2026-12-01 |
+| `royal-salute-32` | 로얄살루트 32년 500ml | ./assets/images/royal-salute-32.webp | [Dailyshot - 로얄살루트 32년 500ml](https://dailyshot.co/m/item/6594) | 2026-12-01 |
+| `penglai-yantai-gaoliang-jiu-blue` | 연태 고량주 블루 500ml | ./assets/images/penglai-yantai-gaoliang-jiu-blue.webp | [Dailyshot - 연태 고량주 블루 500ml](https://dailyshot.co/m/item/6061) | 2026-12-01 |
+| `original-beer-company-sonnet-xviii` | 오리지널비어컴퍼니 소네트 에이틴 | ./assets/images/original-beer-company-sonnet-xviii.webp | [Dailyshot - 오리지널비어컴퍼니 소네트 에이틴](https://dailyshot.co/m/item/10202) | 2026-12-01 |
+| `royal-salute-21-malts` | 로얄살루트 21년 몰트 500ml | ./assets/images/royal-salute-21-malts.webp | [Dailyshot - 로얄살루트 21년 몰트 500ml](https://dailyshot.co/m/item/5888) | 2026-12-01 |
+| `schloss-johannisberg-silberlack-riesling-trocken` | 슐로스 요하니스베르그 실버락 리슬링 트로켄 2022 | ./assets/images/schloss-johannisberg-silberlack-riesling-trocken.webp | [Dailyshot - 슐로스 요하니스베르그 실버락 리슬링 트로켄 2022](https://dailyshot.co/m/item/26073) | 2026-12-01 |
+| `mmm-ste-michelle-chardonnay` | 음mmm! 생 미쉘 샤르도네 | ./assets/images/mmm-ste-michelle-chardonnay.webp | [Dailyshot - 음mmm! 생 미쉘 샤르도네](https://dailyshot.co/m/item/12228) | 2026-12-01 |
+| `aberlour-abunadh-batch-70` | 아벨라워 아부나흐 배치 70 | ./assets/images/aberlour-abunadh-batch-70.webp | [Dailyshot - 아벨라워 아부나흐 배치 70](https://dailyshot.co/m/item/7929) | 2026-12-01 |
+| `pasqua-sweet-rose` | 파스쿠아 스윗 로제 | ./assets/images/pasqua-sweet-rose.webp | [Dailyshot - 파스쿠아 스윗 로제](https://dailyshot.co/m/item/4180) | 2026-12-01 |
+| `nikko-oni` | 닛코 오니 2L | ./assets/images/nikko-oni.webp | [Dailyshot - 닛코 오니 2L](https://dailyshot.co/m/item/6685) | 2026-12-01 |
+| `baucaire-xo` | 부케 XO | ./assets/images/baucaire-xo.webp | [Dailyshot - 부케 XO](https://dailyshot.co/m/item/6095) | 2026-12-01 |
+| `aberlour-10-forest-reserve` | 아벨라워 10년 포레스트 리저브 | ./assets/images/aberlour-10-forest-reserve.webp | [Dailyshot - 아벨라워 10년 포레스트 리저브](https://dailyshot.co/m/item/6030) | 2026-12-01 |
+| `bulldog-gin` | 불독 진 | ./assets/images/bulldog-gin.webp | [Dailyshot - 불독 진](https://dailyshot.co/m/item/5565) | 2026-12-01 |
+| `guojiao-1573-52` | 국교 1573  52° 425ml | ./assets/images/guojiao-1573-52.webp | [Dailyshot - 국교 1573  52° 425ml](https://dailyshot.co/m/item/13216) | 2026-12-01 |
+| `the-glendronach-cask-bottling-28-473` | 더 글렌드로낙 캐스크 바틀링 1994 28년 #473 | ./assets/images/the-glendronach-cask-bottling-28-473.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1994 28년 #473](https://dailyshot.co/m/item/17076) | 2026-12-01 |
+| `luce-della-vite-lucente` | 루체 델라 비테, 루첸테 | ./assets/images/luce-della-vite-lucente.webp | [Dailyshot - 루체 델라 비테, 루첸테](https://dailyshot.co/m/item/12008) | 2026-12-01 |
+| `mmm` | 음mmm! 시라 로제 | ./assets/images/mmm.webp | [Dailyshot - 음mmm! 시라 로제](https://dailyshot.co/m/item/20436) | 2026-12-01 |
+| `aberlour-abunadh-batch-82` | 아벨라워 아부나흐 배치 82 | ./assets/images/aberlour-abunadh-batch-82.webp | [Dailyshot - 아벨라워 아부나흐 배치 82](https://dailyshot.co/m/item/27122) | 2026-12-01 |
+| `xi-feng-jiu-huashan-lunjian-20` | 서봉주 화산논검 20년 52% 500ml | ./assets/images/xi-feng-jiu-huashan-lunjian-20.webp | [Dailyshot - 서봉주 화산논검 20년 52% 500ml](https://dailyshot.co/m/item/38000) | 2026-12-01 |
+| `osborne-20-tawny-port` | 오스본 20년 토니 포트 와인 | ./assets/images/osborne-20-tawny-port.webp | [Dailyshot - 오스본 20년 토니 포트 와인](https://dailyshot.co/m/item/11216) | 2026-12-01 |
+| `signatory-orkney-hp-14-100-proof` | 시그나토리 2010 오크니(HP) 14년 100 프루프 | ./assets/images/signatory-orkney-hp-14-100-proof.webp | [Dailyshot - 시그나토리 2010 오크니(HP) 14년 100 프루프](https://dailyshot.co/m/item/25776) | 2026-12-01 |
+| `the-glendronach-cask-bottling-30-6752` | 더 글렌드로낙 캐스크 바틀링 1993 30년 #6752 | ./assets/images/the-glendronach-cask-bottling-30-6752.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1993 30년 #6752](https://dailyshot.co/m/item/33603) | 2026-12-01 |
+| `chivas-regal-18-mizunara-cask-finish` | 시바스 리갈 18년 미즈나라 캐스크 피니시 | ./assets/images/chivas-regal-18-mizunara-cask-finish.webp | [Dailyshot - 시바스 리갈 18년 미즈나라 캐스크 피니시](https://dailyshot.co/m/item/26289) | 2026-12-01 |
+| `gleem` | 글림 | ./assets/images/gleem.webp | [Dailyshot - 글림](https://dailyshot.co/m/item/30023) | 2026-12-01 |
+| `michel-couvreur-special-vatting-peat` | 미쉘 쿠브어 스페셜 배팅 피트 | ./assets/images/michel-couvreur-special-vatting-peat.webp | [Dailyshot - 미쉘 쿠브어 스페셜 배팅 피트](https://dailyshot.co/m/item/9708) | 2026-12-01 |
+| `andre-clouet-champagne-un-jour-de` | 앙드레 끌루에 상파뉴 엉 쥬르 드 1911 | ./assets/images/andre-clouet-champagne-un-jour-de.webp | [Dailyshot - 앙드레 끌루에 상파뉴 엉 쥬르 드 1911](https://dailyshot.co/m/item/8280) | 2026-12-01 |
+| `the-perfect-fifth-aberlour` | 더 퍼펙트 핍스 아벨라워 1989 | ./assets/images/the-perfect-fifth-aberlour.webp | [Dailyshot - 더 퍼펙트 핍스 아벨라워 1989](https://dailyshot.co/m/item/6225) | 2026-12-01 |
+| `matsu-la-jefa` | 마츠 라 헤파 | ./assets/images/matsu-la-jefa.webp | [Dailyshot - 마츠 라 헤파](https://dailyshot.co/m/item/23140) | 2026-12-01 |
+| `xi-feng-jiu-jiuhai-5-52` | 서봉주 주해 5년 52% 500ml | ./assets/images/xi-feng-jiu-jiuhai-5-52.webp | [Dailyshot - 서봉주 주해 5년 52% 500ml](https://dailyshot.co/m/item/28188) | 2026-12-01 |
+| `penglai-yantai-gaoliang-jiu-red` | 연태 고량주 레드 500ml | ./assets/images/penglai-yantai-gaoliang-jiu-red.webp | [Dailyshot - 연태 고량주 레드 500ml](https://dailyshot.co/m/item/6060) | 2026-12-01 |
+| `the-whisky-tales-x-hart-brothers` | 위스키테일즈 X 하트브라더스 2013 글렌키스 12년 사계 #1 | ./assets/images/the-whisky-tales-x-hart-brothers.webp | [Dailyshot - 위스키테일즈 X 하트브라더스 2013 글렌키스 12년 사계 #1](https://dailyshot.co/m/item/33561) | 2026-12-01 |
+| `kankiku-junmai-ginjo-matsuojiman-remake` | 칸키쿠 준마이 긴죠 마츠오지만 Remake | ./assets/images/kankiku-junmai-ginjo-matsuojiman-remake.webp | [Dailyshot - 칸키쿠 준마이 긴죠 마츠오지만 Remake](https://dailyshot.co/m/item/28287) | 2026-12-01 |
+| `gabrielle-ashley-napa-valley-cabernet-sauvignon` | 가브리엘 애슐리 나파밸리 까베르네 소비뇽 | ./assets/images/gabrielle-ashley-napa-valley-cabernet-sauvignon.webp | [Dailyshot - 가브리엘 애슐리 나파밸리 까베르네 소비뇽](https://dailyshot.co/m/item/26347) | 2026-12-01 |
+| `grahams-six-grape-port` | 그라함 식스 그레이프 포트 | ./assets/images/grahams-six-grape-port.webp | [Dailyshot - 그라함 식스 그레이프 포트](https://dailyshot.co/m/item/11911) | 2026-12-01 |
+| `royal-salute-21-the-peated-blend` | 로얄살루트 21년 피티드 블렌드 | ./assets/images/royal-salute-21-the-peated-blend.webp | [Dailyshot - 로얄살루트 21년 피티드 블렌드](https://dailyshot.co/m/item/13613) | 2026-12-01 |
+| `macallan-12-colour-collection` | 맥캘란 12년 컬러 컬렉션 | ./assets/images/macallan-12-colour-collection.webp | [Dailyshot - 맥캘란 12년 컬러 컬렉션](https://dailyshot.co/m/item/33182) | 2026-12-01 |
+| `the-glenallachie-masters-of-wood-19` | 글렌알라키 19년 엑스 솔레라 | ./assets/images/the-glenallachie-masters-of-wood-19.webp | [Dailyshot - 글렌알라키 19년 엑스 솔레라](https://dailyshot.co/m/item/39042) | 2026-12-01 |
+| `macallan-15-fine-oak` | 맥캘란 15년 파인 오크 | ./assets/images/macallan-15-fine-oak.webp | [Dailyshot - 맥캘란 15년 파인 오크](https://dailyshot.co/m/item/5580) | 2026-12-01 |
+| `licor-43-original` | 리코 43 오리지날 700ml | ./assets/images/licor-43-original.webp | [Dailyshot - 리코 43 오리지날 700ml](https://dailyshot.co/m/item/37965) | 2026-12-01 |
+| `hiran-black-jack-zoku-teiseiko-karakuchi` | 히란 블랙잭 조쿠 테이세이코우 카라구치 | ./assets/images/hiran-black-jack-zoku-teiseiko-karakuchi.webp | [Dailyshot - 히란 블랙잭 조쿠 테이세이코우 카라구치](https://dailyshot.co/m/item/32995) | 2026-12-01 |
+| `paxis-bulldog` | 파시스, 불독 | ./assets/images/paxis-bulldog.webp | [Dailyshot - 파시스, 불독](https://dailyshot.co/m/item/4033) | 2026-12-01 |
+| `hunter-laing-hepburns-choice-benrinnes-9` | 헌터랭 햅번스 초이스 벤리네스 9년 | ./assets/images/hunter-laing-hepburns-choice-benrinnes-9.webp | [Dailyshot - 헌터랭 햅번스 초이스 벤리네스 9년](https://dailyshot.co/m/item/6811) | 2026-12-01 |
+| `bushmills-steamship-sherry-cask` | 부쉬밀 스팀쉽 셰리 캐스크 1L | ./assets/images/bushmills-steamship-sherry-cask.webp | [Dailyshot - 부쉬밀 스팀쉽 셰리 캐스크 1L](https://dailyshot.co/m/item/6475) | 2026-12-01 |
+| `veuve-ambal-diamour-blanc-de-blanc` | 뵈브 암발 디아모르 블랑 드 블랑 | ./assets/images/veuve-ambal-diamour-blanc-de-blanc.webp | [Dailyshot - 뵈브 암발 디아모르 블랑 드 블랑](https://dailyshot.co/m/item/8367) | 2026-12-01 |
+| `han-70` | 한 70% | ./assets/images/han-70.webp | [Dailyshot - 한 70%](https://dailyshot.co/m/item/32180) | 2026-12-01 |
+| `mondeunghag-20` | 문등학 20년 | ./assets/images/mondeunghag-20.webp | [Dailyshot - 문등학 20년](https://dailyshot.co/m/item/32764) | 2026-12-01 |
+| `lee-19` | 리 19 | ./assets/images/lee-19.webp | [Dailyshot - 리 19](https://dailyshot.co/m/item/33750) | 2026-12-01 |
+| `villa-m-bianco` | 빌라 엠 | ./assets/images/villa-m-bianco.webp | [Dailyshot - 빌라 엠](https://dailyshot.co/m/item/5217) | 2026-12-01 |
+| `delicato-bourbon-barrel-aged-cabernet-sauvignon` | 델리카토, 1924 버번 배럴 에이지드 까베르네 소비뇽 | ./assets/images/delicato-bourbon-barrel-aged-cabernet-sauvignon.webp | [Dailyshot - 델리카토, 1924 버번 배럴 에이지드 까베르네 소비뇽](https://dailyshot.co/m/item/11916) | 2026-12-01 |
+| `amabuki-white-peach-sake` | 아마부키 하쿠토우슈 | ./assets/images/amabuki-white-peach-sake.webp | [Dailyshot - 아마부키 하쿠토우슈](https://dailyshot.co/m/item/5859) | 2026-12-01 |
+| `poggio-antico-brunello-di-montalcino-bdm` | 포지오 안티코, 브루넬로 디 몬탈치노 2016 | ./assets/images/poggio-antico-brunello-di-montalcino-bdm.webp | [Dailyshot - 포지오 안티코, 브루넬로 디 몬탈치노 2016](https://dailyshot.co/m/item/24900) | 2026-12-01 |
+| `ellyeoppyunjoo-soju-38` | 일엽편주 소주 38% | ./assets/images/ellyeoppyunjoo-soju-38.webp | [Dailyshot - 일엽편주 소주 38%](https://dailyshot.co/m/item/24177) | 2026-12-01 |
+| `il-poggione-rosso-di-montalcino` | 일 포지오네 로쏘 디 몬탈치노 | ./assets/images/il-poggione-rosso-di-montalcino.webp | [Dailyshot - 일 포지오네 로쏘 디 몬탈치노](https://dailyshot.co/m/item/12005) | 2026-12-01 |
+| `beopgochangsin-cheong-gam-ju` | 법고창신 청감주 | ./assets/images/beopgochangsin-cheong-gam-ju.webp | [Dailyshot - 법고창신 청감주](https://dailyshot.co/m/item/5075) | 2026-12-01 |
+| `han-young-seok-cheong-myeong-ju` | 한영석 청명주 18.6% | ./assets/images/han-young-seok-cheong-myeong-ju.webp | [Dailyshot - 한영석 청명주 18.6%](https://dailyshot.co/m/item/19085) | 2026-12-01 |
+| `aberlour-abunadh-batch-71` | 아벨라워 아부나흐 배치 71 | ./assets/images/aberlour-abunadh-batch-71.webp | [Dailyshot - 아벨라워 아부나흐 배치 71](https://dailyshot.co/m/item/7930) | 2026-12-01 |
+| `barros-colheita-porto` | 바로스 콜헤이타 2001 포트 와인 | ./assets/images/barros-colheita-porto.webp | [Dailyshot - 바로스 콜헤이타 2001 포트 와인](https://dailyshot.co/m/item/5698) | 2026-12-01 |
+| `scagliola-farfalle-moscato-dasti` | 스칼리올라, 파르팔레 모스카토 다스티 | ./assets/images/scagliola-farfalle-moscato-dasti.webp | [Dailyshot - 스칼리올라, 파르팔레 모스카토 다스티](https://dailyshot.co/m/item/14151) | 2026-12-01 |
+| `boulard-calvados-xo-double-barrel-cask` | 불라 깔바도스 XO 더블 배럴 캐스크 피니시 | ./assets/images/boulard-calvados-xo-double-barrel-cask.webp | [Dailyshot - 불라 깔바도스 XO 더블 배럴 캐스크 피니시](https://dailyshot.co/m/item/15092) | 2026-12-01 |
+| `kooksoondang-first-drink` | 국순당 첫술 2023 | ./assets/images/kooksoondang-first-drink.webp | [Dailyshot - 국순당 첫술 2023](https://dailyshot.co/m/item/17705) | 2026-12-01 |
+| `signatory-glen-rothes-10-50-100` | 시그나토리 2015 글렌로티스 10년 #50 100 프루프 | ./assets/images/signatory-glen-rothes-10-50-100.webp | [Dailyshot - 시그나토리 2015 글렌로티스 10년 #50 100 프루프](https://dailyshot.co/m/item/32383) | 2026-12-01 |
+| `signatory-glen-ord-12-100-proof` | 시그나토리 2012 글렌 오드 12년 100 프루프 #43 | ./assets/images/signatory-glen-ord-12-100-proof.webp | [Dailyshot - 시그나토리 2012 글렌 오드 12년 100 프루프 #43](https://dailyshot.co/m/item/29926) | 2026-12-01 |
+| `signatory-vintage-edradour-10-year-old` | 시그나토리 언칠 에드라두어 2016 10년 셰리 캐스크 #216 | ./assets/images/signatory-vintage-edradour-10-year-old.webp | [Dailyshot - 시그나토리 언칠 에드라두어 2016 10년 셰리 캐스크 #216](https://dailyshot.co/m/item/39368) | 2026-12-01 |
+| `dram-mor-deanston-8-yo-bourbon` | 드램모어 딘스톤 8년 버번캐스크 | ./assets/images/dram-mor-deanston-8-yo-bourbon.webp | [Dailyshot - 드램모어 딘스톤 8년 버번캐스크](https://dailyshot.co/m/item/5517) | 2026-12-01 |
+| `signatory-bunnahabhain-23-1436-symingtons-choice` | 시그나토리 2001 부나하벤 23년 #1436 시밍턴 초이스 | ./assets/images/signatory-bunnahabhain-23-1436-symingtons-choice.webp | [Dailyshot - 시그나토리 2001 부나하벤 23년 #1436 시밍턴 초이스](https://dailyshot.co/m/item/28765) | 2026-12-01 |
+| `mvsa-cava-brut-reserva` | 무사 까바 브뤼 리제르바 | ./assets/images/mvsa-cava-brut-reserva.webp | [Dailyshot - 무사 까바 브뤼 리제르바](https://dailyshot.co/m/item/13479) | 2026-12-01 |
+| `yali-1881-single-reserva-cabernet-sauvignon` | 얄리, 1881 싱글 리제르바 까베르네 소비뇽 | ./assets/images/yali-1881-single-reserva-cabernet-sauvignon.webp | [Dailyshot - 얄리, 1881 싱글 리제르바 까베르네 소비뇽](https://dailyshot.co/m/item/17540) | 2026-12-01 |
+| `aberlour-abunadh-batch-76` | 아벨라워 아부나흐 배치 76 | ./assets/images/aberlour-abunadh-batch-76.webp | [Dailyshot - 아벨라워 아부나흐 배치 76](https://dailyshot.co/m/item/21150) | 2026-12-01 |
+| `berlin-riesling` | 베를린 리슬링 | ./assets/images/berlin-riesling.webp | [Dailyshot - 베를린 리슬링](https://dailyshot.co/m/item/3704) | 2026-12-01 |
+| `absolut-grapefruit` | 앱솔루트 그레이프프루트 | ./assets/images/absolut-grapefruit.webp | [Dailyshot - 앱솔루트 그레이프프루트](https://dailyshot.co/m/item/3434) | 2026-12-01 |
+| `iwanohara-zen-white` | 이와노하라 젠 화이트 | ./assets/images/iwanohara-zen-white.webp | [Dailyshot - 이와노하라 젠 화이트](https://dailyshot.co/m/item/34295) | 2026-12-01 |
+| `the-glendronach-28-single-cask-6871` | 더 글렌드로낙 1993 28년 싱글 캐스크 #6871 | ./assets/images/the-glendronach-28-single-cask-6871.webp | [Dailyshot - 더 글렌드로낙 1993 28년 싱글 캐스크 #6871](https://dailyshot.co/m/item/27929) | 2026-12-01 |
+| `calvados-michel-huard` | 깔바도스 미셸 유아 1993 | ./assets/images/calvados-michel-huard.webp | [Dailyshot - 깔바도스 미셸 유아 1993](https://dailyshot.co/m/item/7610) | 2026-12-01 |
+| `craft-bros-life-ipa-rockefeller` | 크래프트브로스 라이프 IPA 록펠러 | ./assets/images/craft-bros-life-ipa-rockefeller.webp | [Dailyshot - 크래프트브로스 라이프 IPA 록펠러](https://dailyshot.co/m/item/31278) | 2026-12-01 |
+| `lustau-east-india-solera` | 루스토, 이스트 인디아 솔레라 | ./assets/images/lustau-east-india-solera.webp | [Dailyshot - 루스토, 이스트 인디아 솔레라](https://dailyshot.co/m/item/8216) | 2026-12-01 |
+| `niulanshan-erguotou-chenniang-52` | 우란산 이과두 진양 52% | ./assets/images/niulanshan-erguotou-chenniang-52.webp | [Dailyshot - 우란산 이과두 진양 52%](https://dailyshot.co/m/item/36625) | 2026-12-01 |
+| `four-fox-sake-junmai-daiginjo` | 포폭스 사케 준마이 다이긴죠 | ./assets/images/four-fox-sake-junmai-daiginjo.webp | [Dailyshot - 포폭스 사케 준마이 다이긴죠](https://dailyshot.co/m/item/10787) | 2026-12-01 |
+| `geumsan-insam-ju-fresh-ginseng-23` | 금산 인삼주 수삼 23% 720ml | ./assets/images/geumsan-insam-ju-fresh-ginseng-23.webp | [Dailyshot - 금산 인삼주 수삼 23% 720ml](https://dailyshot.co/m/item/7023) | 2026-12-01 |
+| `altesino-montosoli-brunello-di-montalcino-bdm` | 알테시노 브루넬로 디 몬탈치노 몬토솔리 2017 | ./assets/images/altesino-montosoli-brunello-di-montalcino-bdm.webp | [Dailyshot - 알테시노 브루넬로 디 몬탈치노 몬토솔리 2017](https://dailyshot.co/m/item/21723) | 2026-12-01 |
+| `bogle-chardonnay` | 보글, 샤르도네 | ./assets/images/bogle-chardonnay.webp | [Dailyshot - 보글, 샤르도네](https://dailyshot.co/m/item/6400) | 2026-12-01 |
+| `iwa-5-assemblage-3` | 이와 5 아쌍블라주 3 | ./assets/images/iwa-5-assemblage-3.webp | [Dailyshot - 이와 5 아쌍블라주 3](https://dailyshot.co/m/item/14556) | 2026-12-01 |
+| `suntory-kodawari-sakaba-lemon-sour-base` | 산토리 코다와리 사카바 레몬사와 원액(진한맛) | ./assets/images/suntory-kodawari-sakaba-lemon-sour-base.webp | [Dailyshot - 산토리 코다와리 사카바 레몬사와 원액(진한맛)](https://dailyshot.co/m/item/39409) | 2026-12-01 |
+| `signatory-benriach-10-un-chillfiltered-collection` | 시그나토리 벤리악 2015 10년 UCF | ./assets/images/signatory-benriach-10-un-chillfiltered-collection.webp | [Dailyshot - 시그나토리 벤리악 2015 10년 UCF](https://dailyshot.co/m/item/39747) | 2026-12-01 |
+| `glenallachie-px` | 글렌알라키 2007 PX | ./assets/images/glenallachie-px.webp | [Dailyshot - 글렌알라키 2007 PX](https://dailyshot.co/m/item/8869) | 2026-12-01 |
+| `daftmill-single-cask-10-oloroso-sherry` | 다프트밀 싱글 캐스크 2011 10년 올로로쏘 셰리 밀라노 위스키 페스티벌 | ./assets/images/daftmill-single-cask-10-oloroso-sherry.webp | [Dailyshot - 다프트밀 싱글 캐스크 2011 10년 올로로쏘 셰리 밀라노 위스키 페스티벌](https://dailyshot.co/m/item/22315) | 2026-12-01 |
+| `wild-turkey-101-x2` | 와일드 터키 101 1L x2 | ./assets/images/wild-turkey-101-x2.webp | [Dailyshot - 와일드 터키 101 1L x2](https://dailyshot.co/m/item/17962) | 2026-12-01 |
+| `xifeng-blue-52-30` | 서봉주 블루 52 30년 | ./assets/images/xifeng-blue-52-30.webp | [Dailyshot - 서봉주 블루 52 30년](https://dailyshot.co/m/item/11688) | 2026-12-01 |
+| `edradour-no-1-6-1st-fill` | 에드라두어 넘버 원 2020 6년 퍼스트 필 PX 혹스헤드 애니버서리 릴리즈 | ./assets/images/edradour-no-1-6-1st-fill.webp | [Dailyshot - 에드라두어 넘버 원 2020 6년 퍼스트 필 PX 혹스헤드 애니버서리 릴리즈](https://dailyshot.co/m/item/40253) | 2026-12-01 |
+| `laphroaig-25-cs` | 라프로익 25년 CS | ./assets/images/laphroaig-25-cs.webp | [Dailyshot - 라프로익 25년 CS](https://dailyshot.co/m/item/9106) | 2026-12-01 |
+| `siro-pacenti-vecchie-vigne-brunello-di` | 시로 파첸티, 브루넬로 디 몬탈치노 베키에 비녜 2016 | ./assets/images/siro-pacenti-vecchie-vigne-brunello-di.webp | [Dailyshot - 시로 파첸티, 브루넬로 디 몬탈치노 베키에 비녜 2016](https://dailyshot.co/m/item/22077) | 2026-12-01 |
+| `glenfiddich-30` | 글렌피딕 30년 | ./assets/images/glenfiddich-30.webp | [Dailyshot - 글렌피딕 30년](https://dailyshot.co/m/item/9204) | 2026-12-01 |
+| `rossville-union-barrel-proof-rye` | 로즈빌 유니온 배럴 프루프 라이 | ./assets/images/rossville-union-barrel-proof-rye.webp | [Dailyshot - 로즈빌 유니온 배럴 프루프 라이](https://dailyshot.co/m/item/3829) | 2026-12-01 |
+| `casanova-di-neri-brunello-di-montalcino` | 카사노바 디 네리, 브루넬로 디 몬탈치노 테누타 누오바 | ./assets/images/casanova-di-neri-brunello-di-montalcino.webp | [Dailyshot - 카사노바 디 네리, 브루넬로 디 몬탈치노 테누타 누오바](https://dailyshot.co/m/item/12018) | 2026-12-01 |
+| `xi-feng-jiu-blue-30-52` | 서봉주 블루 30년 52% 500ml | ./assets/images/xi-feng-jiu-blue-30-52.webp | [Dailyshot - 서봉주 블루 30년 52% 500ml](https://dailyshot.co/m/item/31481) | 2026-12-01 |
+| `felsina-rancia-chianti-classico-riserva` | 펠시나 란치아 끼안티 클라시코 리제르바 2020 | ./assets/images/felsina-rancia-chianti-classico-riserva.webp | [Dailyshot - 펠시나 란치아 끼안티 클라시코 리제르바 2020](https://dailyshot.co/m/item/39079) | 2026-12-01 |
+| `daftmill-winter-batch-release` | 다프트밀 윈터 배치 릴리즈 2011/2024 | ./assets/images/daftmill-winter-batch-release.webp | [Dailyshot - 다프트밀 윈터 배치 릴리즈 2011/2024](https://dailyshot.co/m/item/25762) | 2026-12-01 |
+| `bombergers-declaration-kentucky-straight-bourbon-whiskey` | 보머거스 데클러레이션 켄터키 스트레이트 버번 위스키(2024 릴리즈) | ./assets/images/bombergers-declaration-kentucky-straight-bourbon-whiskey.webp | [Dailyshot - 보머거스 데클러레이션 켄터키 스트레이트 버번 위스키(2024 릴리즈)](https://dailyshot.co/m/item/24757) | 2026-12-01 |
+| `clay-creek-vineyards-pinot-noir` | 클레이 크릭 빈야드 피노 누아 | ./assets/images/clay-creek-vineyards-pinot-noir.webp | [Dailyshot - 클레이 크릭 빈야드 피노 누아](https://dailyshot.co/m/item/18430) | 2026-12-01 |
+| `geumsan-ginseng-ju-fresh-ginseng-23` | 금산 인삼주 수삼 23% | ./assets/images/geumsan-ginseng-ju-fresh-ginseng-23.webp | [Dailyshot - 금산 인삼주 수삼 23%](https://dailyshot.co/m/item/6966) | 2026-12-01 |
+| `textbook-barrel-thief-cabernet-sauvignon` | 텍스트북, 배럴 티프 까베르네 소비뇽 | ./assets/images/textbook-barrel-thief-cabernet-sauvignon.webp | [Dailyshot - 텍스트북, 배럴 티프 까베르네 소비뇽](https://dailyshot.co/m/item/16537) | 2026-12-01 |
+| `katsuyama-junmaiginjo-rei` | 카츠야마 준마이긴죠 레이 | ./assets/images/katsuyama-junmaiginjo-rei.webp | [Dailyshot - 카츠야마 준마이긴죠 레이](https://dailyshot.co/m/item/38211) | 2026-12-01 |
+| `gentlemans-cut-straight-bourbon-whisky` | 젠틀맨스 컷 스트레이트 버번 위스키 | ./assets/images/gentlemans-cut-straight-bourbon-whisky.webp | [Dailyshot - 젠틀맨스 컷 스트레이트 버번 위스키](https://dailyshot.co/m/item/22971) | 2026-12-01 |
+| `camus-vsop-intensely-aromatic` | 까뮤 VSOP 인텐스리 아로마틱 | ./assets/images/camus-vsop-intensely-aromatic.webp | [Dailyshot - 까뮤 VSOP 인텐스리 아로마틱](https://dailyshot.co/m/item/5459) | 2026-12-01 |
+| `bogle-phantom` | 보글 팬텀 | ./assets/images/bogle-phantom.webp | [Dailyshot - 보글 팬텀](https://dailyshot.co/m/item/11882) | 2026-12-01 |
+| `edradour-10-200th-anniversary-oloroso-sherry` | 에드라두어 10년 200주년 올로로쏘 셰리 캐스크 | ./assets/images/edradour-10-200th-anniversary-oloroso-sherry.webp | [Dailyshot - 에드라두어 10년 200주년 올로로쏘 셰리 캐스크](https://dailyshot.co/m/item/38393) | 2026-12-01 |
+| `the-glendronach-cask-bottling-28` | 더 글렌드로낙 캐스크 바틀링 1993 28년 | ./assets/images/the-glendronach-cask-bottling-28.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1993 28년](https://dailyshot.co/m/item/9470) | 2026-12-01 |
+| `4000-malbec` | 4000 말벡 | ./assets/images/4000-malbec.webp | [Dailyshot - 4000 말벡](https://dailyshot.co/m/item/10655) | 2026-12-01 |
+| `poggio-domino-primitivo-di-manduria` | 포지오 도미노 프리미티보 디 만두리아 | ./assets/images/poggio-domino-primitivo-di-manduria.webp | [Dailyshot - 포지오 도미노 프리미티보 디 만두리아](https://dailyshot.co/m/item/9319) | 2026-12-01 |
+| `tolaini-chianti-classico-gran-selezione-docg` | 톨라이니 끼안티 클라시코 그란 셀레지오네 DOCG | ./assets/images/tolaini-chianti-classico-gran-selezione-docg.webp | [Dailyshot - 톨라이니 끼안티 클라시코 그란 셀레지오네 DOCG](https://dailyshot.co/m/item/26183) | 2026-12-01 |
+| `singleton-gardens-of-abundance-golden-autumn` | 싱글톤 가든스 오브 어번던스 골든 어텀 오차드 1L | ./assets/images/singleton-gardens-of-abundance-golden-autumn.webp | [Dailyshot - 싱글톤 가든스 오브 어번던스 골든 어텀 오차드 1L](https://dailyshot.co/m/item/32898) | 2026-12-01 |
+| `chateau-lafon-rochet` | 샤또 라퐁 로쉐 2018 | ./assets/images/chateau-lafon-rochet.webp | [Dailyshot - 샤또 라퐁 로쉐 2018](https://dailyshot.co/m/item/30382) | 2026-12-01 |
+| `michizakura-junmai-r-class` | 미치자쿠라 준마이 R class | ./assets/images/michizakura-junmai-r-class.webp | [Dailyshot - 미치자쿠라 준마이 R class](https://dailyshot.co/m/item/38068) | 2026-12-01 |
+| `straight-jacket` | 스트레이트 재킷 2025 | ./assets/images/straight-jacket.webp | [Dailyshot - 스트레이트 재킷 2025](https://dailyshot.co/m/item/39948) | 2026-12-01 |
+| `kaze-no-mori-alpha-9-kazetohitonoenishi` | 카제노모리 알파 9 카제토히토노에니시 나마 2026 | ./assets/images/kaze-no-mori-alpha-9-kazetohitonoenishi.webp | [Dailyshot - 카제노모리 알파 9 카제토히토노에니시 나마 2026](https://dailyshot.co/m/item/36643) | 2026-12-01 |
+| `yantai-gaoliang` | 연태고량 1930 | ./assets/images/yantai-gaoliang.webp | [Dailyshot - 연태고량 1930](https://dailyshot.co/m/item/13782) | 2026-12-01 |
+| `angove-rare-tawny-25` | 앙고브 레어 토니 25년 | ./assets/images/angove-rare-tawny-25.webp | [Dailyshot - 앙고브 레어 토니 25년](https://dailyshot.co/m/item/21776) | 2026-12-01 |
+| `poggio-di-sotto-rosso-di-montalcino` | 포지오 디 소토, 로쏘 디 몬탈치노 2018 | ./assets/images/poggio-di-sotto-rosso-di-montalcino.webp | [Dailyshot - 포지오 디 소토, 로쏘 디 몬탈치노 2018](https://dailyshot.co/m/item/14929) | 2026-12-01 |
+| `wente-beyer-ranch-zinfandel` | 웬티, 베이어 랜치 진판델 | ./assets/images/wente-beyer-ranch-zinfandel.webp | [Dailyshot - 웬티, 베이어 랜치 진판델](https://dailyshot.co/m/item/14402) | 2026-12-01 |
+| `tucumen-malbec` | 투쿠맨 말벡 | ./assets/images/tucumen-malbec.webp | [Dailyshot - 투쿠맨 말벡](https://dailyshot.co/m/item/6252) | 2026-12-01 |
+| `jack-daniels-american-single-malt` | 잭 다니엘스 아메리칸 싱글몰트 1L | ./assets/images/jack-daniels-american-single-malt.webp | [Dailyshot - 잭 다니엘스 아메리칸 싱글몰트 1L](https://dailyshot.co/m/item/22982) | 2026-12-01 |
+| `bombergers-declaration-kenturky-straight-bourbon-whiskey` | 보머거스 데클러레이션 켄터키 스트레이트 버번 위스키(2023 릴리즈) | ./assets/images/bombergers-declaration-kenturky-straight-bourbon-whiskey.webp | [Dailyshot - 보머거스 데클러레이션 켄터키 스트레이트 버번 위스키(2023 릴리즈)](https://dailyshot.co/m/item/17469) | 2026-12-01 |
+| `cheonghwabunju-20y` | 청화분주 20년 | ./assets/images/cheonghwabunju-20y.webp | [Dailyshot - 청화분주 20년](https://dailyshot.co/m/item/11695) | 2026-12-01 |
+| `demoiselle-de-maison-blanche` | 드 모아 젤 드 메종 블라쉬 | ./assets/images/demoiselle-de-maison-blanche.webp | [Dailyshot - 드 모아 젤 드 메종 블라쉬](https://dailyshot.co/m/item/25114) | 2026-12-01 |
+| `sieur-darques-blason-rouge-brut` | 씨에르 다르끄, 블라송 루즈 브뤼 | ./assets/images/sieur-darques-blason-rouge-brut.webp | [Dailyshot - 씨에르 다르끄, 블라송 루즈 브뤼](https://dailyshot.co/m/item/14649) | 2026-12-01 |
+| `kubota-sparkling` | 쿠보타 스파클링 | ./assets/images/kubota-sparkling.webp | [Dailyshot - 쿠보타 스파클링](https://dailyshot.co/m/item/30454) | 2026-12-01 |
+| `blazon-cabernet-sauvignon` | 블라종 까베르네 소비뇽 | ./assets/images/blazon-cabernet-sauvignon.webp | [Dailyshot - 블라종 까베르네 소비뇽](https://dailyshot.co/m/item/6581) | 2026-12-01 |
+| `the-nectar-bowmore-20-yo` | 더 넥타 2001 보모어 20년 | ./assets/images/the-nectar-bowmore-20-yo.webp | [Dailyshot - 더 넥타 2001 보모어 20년](https://dailyshot.co/m/item/15600) | 2026-12-01 |
+| `kaze-no-mori-alpha-type-6` | 카제노모리 알파 타입 6 마나카도리 | ./assets/images/kaze-no-mori-alpha-type-6.webp | [Dailyshot - 카제노모리 알파 타입 6 마나카도리](https://dailyshot.co/m/item/35921) | 2026-12-01 |
+| `im-pine-30` | 아임파인 30 | ./assets/images/im-pine-30.webp | [Dailyshot - 아임파인 30](https://dailyshot.co/m/item/6990) | 2026-12-01 |
+| `kurukuru-sake` | 쿠루쿠루 사케 2L | ./assets/images/kurukuru-sake.webp | [Dailyshot - 쿠루쿠루 사케 2L](https://dailyshot.co/m/item/30939) | 2026-12-01 |
+| `ugo-no-tsuki-junmai-daiginjo-hakutsurunishiki` | 우고노츠키 준마이 다이긴죠 하쿠츠루니시키 | ./assets/images/ugo-no-tsuki-junmai-daiginjo-hakutsurunishiki.webp | [Dailyshot - 우고노츠키 준마이 다이긴죠 하쿠츠루니시키](https://dailyshot.co/m/item/40198) | 2026-12-01 |
+| `the-whisky-docent-auchroisk` | 더 위스키 도슨트 오크로이스크 2011 | ./assets/images/the-whisky-docent-auchroisk.webp | [Dailyshot - 더 위스키 도슨트 오크로이스크 2011](https://dailyshot.co/m/item/30993) | 2026-12-01 |
+| `the-whisky-tales-season-2-rey` | 더 위스키 테일즈 시즌 2 레이 로얄 브라클라 13년 | ./assets/images/the-whisky-tales-season-2-rey.webp | [Dailyshot - 더 위스키 테일즈 시즌 2 레이 로얄 브라클라 13년](https://dailyshot.co/m/item/30153) | 2026-12-01 |
+| `high-coast-1st-fill-oloroso-sherry` | 하이코스트 2013 퍼스트 필 올로로소 셰리 벗 12년 | ./assets/images/high-coast-1st-fill-oloroso-sherry.webp | [Dailyshot - 하이코스트 2013 퍼스트 필 올로로소 셰리 벗 12년](https://dailyshot.co/m/item/28192) | 2026-12-01 |
+| `four-pillars-bloody-shiraz-gin` | 포 필라스 블러디 쉬라즈 진 | ./assets/images/four-pillars-bloody-shiraz-gin.webp | [Dailyshot - 포 필라스 블러디 쉬라즈 진](https://dailyshot.co/m/item/7533) | 2026-12-01 |
+| `champagne-lete-vautrain-brut` | 샴페인 레테 보트랑 브뤼 | ./assets/images/champagne-lete-vautrain-brut.webp | [Dailyshot - 샴페인 레테 보트랑 브뤼](https://dailyshot.co/m/item/23677) | 2026-12-01 |
+| `villa-m-rosso` | 빌라 엠 로쏘 | ./assets/images/villa-m-rosso.webp | [Dailyshot - 빌라 엠 로쏘](https://dailyshot.co/m/item/5213) | 2026-12-01 |
+| `makers-mark-cellar-aged-release` | 메이커스 마크 셀러 에이지드 2026 릴리즈 | ./assets/images/makers-mark-cellar-aged-release.webp | [Dailyshot - 메이커스 마크 셀러 에이지드 2026 릴리즈](https://dailyshot.co/m/item/40519) | 2026-12-01 |
+| `caymus-mer-soleil-reserve-chardonnay` | 케이머스 메르 솔레이 리저브 샤르도네 2024 | ./assets/images/caymus-mer-soleil-reserve-chardonnay.webp | [Dailyshot - 케이머스 메르 솔레이 리저브 샤르도네 2024](https://dailyshot.co/m/item/39981) | 2026-12-01 |
+| `chateau-guiraud` | 샤또 귀로 2020 | ./assets/images/chateau-guiraud.webp | [Dailyshot - 샤또 귀로 2020](https://dailyshot.co/m/item/30827) | 2026-12-01 |
+| `rhum-j-m-8-single-barrel` | 럼 J.M 8년 싱글 배럴 2015 #200074 키르쉬 임포트 익스클루시브 | ./assets/images/rhum-j-m-8-single-barrel.webp | [Dailyshot - 럼 J.M 8년 싱글 배럴 2015 #200074 키르쉬 임포트 익스클루시브](https://dailyshot.co/m/item/37862) | 2026-12-01 |
+| `mcmanis-petite-sirah` | 맥매니스 쁘띠 시라 | ./assets/images/mcmanis-petite-sirah.webp | [Dailyshot - 맥매니스 쁘띠 시라](https://dailyshot.co/m/item/9057) | 2026-12-01 |
+| `royal-salute-21-diamond-jubilee` | 로얄살루트 21년 다이아몬드 쥬빌레 | ./assets/images/royal-salute-21-diamond-jubilee.webp | [Dailyshot - 로얄살루트 21년 다이아몬드 쥬빌레](https://dailyshot.co/m/item/5998) | 2026-12-01 |
+| `maurice-choppin-les-mi-cotes-extra` | 모리스 쇼팽, 레 미 코트 엑스트라 브뤼 | ./assets/images/maurice-choppin-les-mi-cotes-extra.webp | [Dailyshot - 모리스 쇼팽, 레 미 코트 엑스트라 브뤼](https://dailyshot.co/m/item/37065) | 2026-12-01 |
+| `edradour-11-px-single-cask-korea` | 에드라두어 2014 11년 PX 싱글캐스크 코리아 익스클루시브 | ./assets/images/edradour-11-px-single-cask-korea.webp | [Dailyshot - 에드라두어 2014 11년 PX 싱글캐스크 코리아 익스클루시브](https://dailyshot.co/m/item/41706) | 2026-12-01 |
+| `almaviva` | 알마비바 2020 | ./assets/images/almaviva.webp | [Dailyshot - 알마비바 2020](https://dailyshot.co/m/item/19891) | 2026-12-01 |
+| `sauska-tokaj-extra-brut` | 사우스카 토카이 엑스트라 브뤼 | ./assets/images/sauska-tokaj-extra-brut.webp | [Dailyshot - 사우스카 토카이 엑스트라 브뤼](https://dailyshot.co/m/item/30698) | 2026-12-01 |
+| `royal-salute-21-world-polo` | 로얄살루트 21년 월드 폴로 | ./assets/images/royal-salute-21-world-polo.webp | [Dailyshot - 로얄살루트 21년 월드 폴로](https://dailyshot.co/m/item/6002) | 2026-12-01 |
+| `westward-american-single-malt-cask-strength` | 웨스트워드 아메리칸 싱글몰트 CS | ./assets/images/westward-american-single-malt-cask-strength.webp | [Dailyshot - 웨스트워드 아메리칸 싱글몰트 CS](https://dailyshot.co/m/item/6718) | 2026-12-01 |
+| `loa-red-19` | 로아 레드 19 | ./assets/images/loa-red-19.webp | [Dailyshot - 로아 레드 19](https://dailyshot.co/m/item/9595) | 2026-12-01 |
+| `gasper-sivi-pinot` | 개스퍼 시비 피노 | ./assets/images/gasper-sivi-pinot.webp | [Dailyshot - 개스퍼 시비 피노](https://dailyshot.co/m/item/13392) | 2026-12-01 |
+| `loa-purple-19` | 로아 퍼플 19 | ./assets/images/loa-purple-19.webp | [Dailyshot - 로아 퍼플 19](https://dailyshot.co/m/item/9594) | 2026-12-01 |
+| `robert-mondavi-private-selection-vint-bourbon` | 로버트 몬다비 프라이빗 셀렉션 빈트 버번 배럴 까베르네 소비뇽 | ./assets/images/robert-mondavi-private-selection-vint-bourbon.webp | [Dailyshot - 로버트 몬다비 프라이빗 셀렉션 빈트 버번 배럴 까베르네 소비뇽](https://dailyshot.co/m/item/30536) | 2026-12-01 |
+| `glenfarclas-family-reserve-ii-madeira-cask` | 글렌파클라스 패밀리 리저브 II 1997 마데이라 캐스크 | ./assets/images/glenfarclas-family-reserve-ii-madeira-cask.webp | [Dailyshot - 글렌파클라스 패밀리 리저브 II 1997 마데이라 캐스크](https://dailyshot.co/m/item/10916) | 2026-12-01 |
+| `luce-della-vite` | 루체 델라 비테 2020 | ./assets/images/luce-della-vite.webp | [Dailyshot - 루체 델라 비테 2020](https://dailyshot.co/m/item/20107) | 2026-12-01 |
+| `ardnamurchan-ad-madeira-cask-release` | 아드나머칸 AD 마데이라 캐스크 릴리즈 2025 | ./assets/images/ardnamurchan-ad-madeira-cask-release.webp | [Dailyshot - 아드나머칸 AD 마데이라 캐스크 릴리즈 2025](https://dailyshot.co/m/item/38382) | 2026-12-01 |
+| `ardnamurchan-ad-sherry-cask-release` | 아드나머칸 AD 셰리 캐스크 릴리즈 2026 | ./assets/images/ardnamurchan-ad-sherry-cask-release.webp | [Dailyshot - 아드나머칸 AD 셰리 캐스크 릴리즈 2026](https://dailyshot.co/m/item/37667) | 2026-12-01 |
+| `whisky-agency-secret-islay-9-px` | 위스키 에이전시 시크릿 아일라 9년 PX 혹스헤드 | ./assets/images/whisky-agency-secret-islay-9-px.webp | [Dailyshot - 위스키 에이전시 시크릿 아일라 9년 PX 혹스헤드](https://dailyshot.co/m/item/16162) | 2026-12-01 |
+| `akabu-junmai-daiginjo-gokujo-no-kire` | 아카부 준마이 다이긴죠 고쿠죠노 키레 나마 | ./assets/images/akabu-junmai-daiginjo-gokujo-no-kire.webp | [Dailyshot - 아카부 준마이 다이긴죠 고쿠죠노 키레 나마](https://dailyshot.co/m/item/31306) | 2026-12-01 |
+| `san-felice-chianti-classico-riserva` | 산 펠리체, 끼안티 클라시코 리제르바 | ./assets/images/san-felice-chianti-classico-riserva.webp | [Dailyshot - 산 펠리체, 끼안티 클라시코 리제르바](https://dailyshot.co/m/item/13465) | 2026-12-01 |
+| `daftmill-15-fife-strength-56-3` | 다프트밀 2009-2024 15년 파이프 스트렝스 56.3% | ./assets/images/daftmill-15-fife-strength-56-3.webp | [Dailyshot - 다프트밀 2009-2024 15년 파이프 스트렝스 56.3%](https://dailyshot.co/m/item/37524) | 2026-12-01 |
+| `bogle-phantom-chardonnay` | 보글 팬텀 샤르도네 | ./assets/images/bogle-phantom-chardonnay.webp | [Dailyshot - 보글 팬텀 샤르도네](https://dailyshot.co/m/item/10502) | 2026-12-01 |
+| `the-lakes-the-one-fine-blended` | 더 레이크스 더 원 파인 블렌디드 위스키 | ./assets/images/the-lakes-the-one-fine-blended.webp | [Dailyshot - 더 레이크스 더 원 파인 블렌디드 위스키](https://dailyshot.co/m/item/15802) | 2026-12-01 |
+| `niulanshan-erguotoujiu-56` | 우란산 이과두주 56% 500ml | ./assets/images/niulanshan-erguotoujiu-56.webp | [Dailyshot - 우란산 이과두주 56% 500ml](https://dailyshot.co/m/item/27328) | 2026-12-01 |
+| `sassicaia` | 사시까이아 2023 | ./assets/images/sassicaia.webp | [Dailyshot - 사시까이아 2023](https://dailyshot.co/m/item/38400) | 2026-12-01 |
+| `ch-teau-pavie` | 샤또 파비 2021 | ./assets/images/ch-teau-pavie.webp | [Dailyshot - 샤또 파비 2021](https://dailyshot.co/m/item/30622) | 2026-12-01 |
+| `chateau-chasse-spleen` | 샤또 샤스 스플린 2023 | ./assets/images/chateau-chasse-spleen.webp | [Dailyshot - 샤또 샤스 스플린 2023](https://dailyshot.co/m/item/38885) | 2026-12-01 |
+| `yatsushika-yogurt-liqueur-coconoe` | 야츠시카 요구르트 리큐르 코코노에 | ./assets/images/yatsushika-yogurt-liqueur-coconoe.webp | [Dailyshot - 야츠시카 요구르트 리큐르 코코노에](https://dailyshot.co/m/item/39984) | 2026-12-01 |
+| `the-macallan-18-vintage` | 맥캘란 18년 2020 빈티지 | ./assets/images/the-macallan-18-vintage.webp | [Dailyshot - 맥캘란 18년 2020 빈티지](https://dailyshot.co/m/item/5577) | 2026-12-01 |
+| `penglai-yantai-gaoliang-jiu-green` | 연태 고량주 그린 500ml | ./assets/images/penglai-yantai-gaoliang-jiu-green.webp | [Dailyshot - 연태 고량주 그린 500ml](https://dailyshot.co/m/item/33398) | 2026-12-01 |
+| `signatory-100-proof-secret-orkney-14` | 시그나토리 100 프루프 시크릿 오크니 2010 14년 | ./assets/images/signatory-100-proof-secret-orkney-14.webp | [Dailyshot - 시그나토리 100 프루프 시크릿 오크니 2010 14년](https://dailyshot.co/m/item/23379) | 2026-12-01 |
+| `craftbros-jegi-ipa-newborn-town-branch` | 크래프트브로스 제기 이파뉴본 타운브랜치 | ./assets/images/craftbros-jegi-ipa-newborn-town-branch.webp | [Dailyshot - 크래프트브로스 제기 이파뉴본 타운브랜치](https://dailyshot.co/m/item/40732) | 2026-12-01 |
+| `hakkaisan-niseko-ezo-fuji-junmai-daiginjo` | 핫카이산 니세코 에조후지 준마이 다이긴죠 | ./assets/images/hakkaisan-niseko-ezo-fuji-junmai-daiginjo.webp | [Dailyshot - 핫카이산 니세코 에조후지 준마이 다이긴죠](https://dailyshot.co/m/item/39352) | 2026-12-01 |
+| `domaine-des-senechaux-chateauneuf-du-pape` | 도멘 드 세네쇼, 샤또네프 뒤 빠쁘 레드 | ./assets/images/domaine-des-senechaux-chateauneuf-du-pape.webp | [Dailyshot - 도멘 드 세네쇼, 샤또네프 뒤 빠쁘 레드](https://dailyshot.co/m/item/21555) | 2026-12-01 |
+| `girard-napa-valley-cabernet-sauvignon` | 지라드, 나파 밸리 까베르네 소비뇽 | ./assets/images/girard-napa-valley-cabernet-sauvignon.webp | [Dailyshot - 지라드, 나파 밸리 까베르네 소비뇽](https://dailyshot.co/m/item/7175) | 2026-12-01 |
+| `far-niente-napa-valley-cabernet-sauvignon` | 파 니엔테 나파 밸리 까베르네 소비뇽 2022 | ./assets/images/far-niente-napa-valley-cabernet-sauvignon.webp | [Dailyshot - 파 니엔테 나파 밸리 까베르네 소비뇽 2022](https://dailyshot.co/m/item/38992) | 2026-12-01 |
+| `arzuaga-reserva` | 아르수아가 리제르바 | ./assets/images/arzuaga-reserva.webp | [Dailyshot - 아르수아가 리제르바](https://dailyshot.co/m/item/23788) | 2026-12-01 |
+| `landy-xo` | 랑디 XO | ./assets/images/landy-xo.webp | [Dailyshot - 랑디 XO](https://dailyshot.co/m/item/6033) | 2026-12-01 |
+| `chateau-de-breuil-fine-calvados` | 샤또 드 브뤼이 핀 깔바도스 | ./assets/images/chateau-de-breuil-fine-calvados.webp | [Dailyshot - 샤또 드 브뤼이 핀 깔바도스](https://dailyshot.co/m/item/5572) | 2026-12-01 |
+| `the-glendronach-cask-bottling-23` | 더 글렌드로낙 캐스크 바틀링 1995 23년 | ./assets/images/the-glendronach-cask-bottling-23.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1995 23년](https://dailyshot.co/m/item/12577) | 2026-12-01 |
+| `sylvain-pataille-bourgogne-aligot-champ-fore` | 실뱅 파타유 부르고뉴 알리고떼 샹 포레 2023 | ./assets/images/sylvain-pataille-bourgogne-aligot-champ-fore.webp | [Dailyshot - 실뱅 파타유 부르고뉴 알리고떼 샹 포레 2023](https://dailyshot.co/m/item/33713) | 2026-12-01 |
+| `duchesse-de-bourgogne-x6` | 듀체스 드 부르고뉴 750ml x6 | ./assets/images/duchesse-de-bourgogne-x6.webp | [Dailyshot - 듀체스 드 부르고뉴 750ml x6](https://dailyshot.co/m/item/24773) | 2026-12-01 |
+| `taylors-20-tawny-port` | 테일러 20년 토니 포트 | ./assets/images/taylors-20-tawny-port.webp | [Dailyshot - 테일러 20년 토니 포트](https://dailyshot.co/m/item/20359) | 2026-12-01 |
+| `boulard-calvados-vsop-rye-cask-finish` | 불라 깔바도스 VSOP 라이 캐스크 피니시 | ./assets/images/boulard-calvados-vsop-rye-cask-finish.webp | [Dailyshot - 불라 깔바도스 VSOP 라이 캐스크 피니시](https://dailyshot.co/m/item/4917) | 2026-12-01 |
+| `the-glendronach-cask-bottling-27-6048` | 더 글렌드로낙 캐스크 바틀링 1992 27년 #6048 | ./assets/images/the-glendronach-cask-bottling-27-6048.webp | [Dailyshot - 더 글렌드로낙 캐스크 바틀링 1992 27년 #6048](https://dailyshot.co/m/item/15470) | 2026-12-01 |
+| `unam1945` | 운암 1945 | ./assets/images/unam1945.webp | [Dailyshot - 운암 1945](https://dailyshot.co/m/item/7058) | 2026-12-01 |
+| `hunter-laing-hepburns-choice-blair-athol` | 헌터랭 햅번스 초이스 블레어 아솔 11년 | ./assets/images/hunter-laing-hepburns-choice-blair-athol.webp | [Dailyshot - 헌터랭 햅번스 초이스 블레어 아솔 11년](https://dailyshot.co/m/item/8988) | 2026-12-01 |
+| `beompyo-makgeolli-7` | 범표 막걸리 7% | ./assets/images/beompyo-makgeolli-7.webp | [Dailyshot - 범표 막걸리 7%](https://dailyshot.co/m/item/34423) | 2026-12-01 |
+| `that-boutique-y-whisky-company-macduff` | 댓 부티키 위스키 컴퍼니 맥더프 10년 배치 10 | ./assets/images/that-boutique-y-whisky-company-macduff.webp | [Dailyshot - 댓 부티키 위스키 컴퍼니 맥더프 10년 배치 10](https://dailyshot.co/m/item/20300) | 2026-12-01 |
+| `roberto-voerzio-langhe-nebbiolo-disanfrancesco` | 로베르토 보에르지오, 랑게 네비올로 디산프란체스코 | ./assets/images/roberto-voerzio-langhe-nebbiolo-disanfrancesco.webp | [Dailyshot - 로베르토 보에르지오, 랑게 네비올로 디산프란체스코](https://dailyshot.co/m/item/8578) | 2026-12-01 |
+| `dom-perignon-rose` | 돔 페리뇽 로제 2006 | ./assets/images/dom-perignon-rose.webp | [Dailyshot - 돔 페리뇽 로제 2006](https://dailyshot.co/m/item/4743) | 2026-12-01 |
+| `douglas-laing-the-gauldrons` | 더글라스 랭 더 골드론 | ./assets/images/douglas-laing-the-gauldrons.webp | [Dailyshot - 더글라스 랭 더 골드론](https://dailyshot.co/m/item/8180) | 2026-12-01 |
+| `signatory-highland-park-18-ibisco` | 시그나토리 2006 하이랜드 파크 18년 이비스코 | ./assets/images/signatory-highland-park-18-ibisco.webp | [Dailyshot - 시그나토리 2006 하이랜드 파크 18년 이비스코](https://dailyshot.co/m/item/37659) | 2026-12-01 |
+| `glenallachie-single-cask-ruby-port` | 글렌알라키 싱글 캐스크 2006 루비 포트 | ./assets/images/glenallachie-single-cask-ruby-port.webp | [Dailyshot - 글렌알라키 싱글 캐스크 2006 루비 포트](https://dailyshot.co/m/item/5374) | 2026-12-01 |
+| `invincible-white-port` | 인빈서블 화이트 포트 | ./assets/images/invincible-white-port.webp | [Dailyshot - 인빈서블 화이트 포트](https://dailyshot.co/m/item/36378) | 2026-12-01 |
+| `kgb` | KGB 레몬 병 275ml | ./assets/images/kgb.webp | [Dailyshot - KGB 레몬 병 275ml](https://dailyshot.co/m/item/24343) | 2026-12-01 |
+| `snowdrop-yogurt-liqueur-plain` | 스노드롭 요거트 리큐어 플레인 | ./assets/images/snowdrop-yogurt-liqueur-plain.webp | [Dailyshot - 스노드롭 요거트 리큐어 플레인](https://dailyshot.co/m/item/39775) | 2026-12-01 |
+| `ileach-cask-strength-x6` | 일리악 CS x6 | ./assets/images/ileach-cask-strength-x6.webp | [Dailyshot - 일리악 CS x6](https://dailyshot.co/m/item/16650) | 2026-12-01 |
+| `glenallachie-single-cask-tony-port` | 글렌알라키 싱글 캐스크 2006 토니 포트 | ./assets/images/glenallachie-single-cask-tony-port.webp | [Dailyshot - 글렌알라키 싱글 캐스크 2006 토니 포트](https://dailyshot.co/m/item/5373) | 2026-12-01 |
+| `woodford-reserve-kentucky-derby-151` | 우드포드 리저브 더비 151 1L | ./assets/images/woodford-reserve-kentucky-derby-151.webp | [Dailyshot - 우드포드 리저브 더비 151 1L](https://dailyshot.co/m/item/29342) | 2026-12-01 |
+| `sonbi-gin` | 선비 진 700ml | ./assets/images/sonbi-gin.webp | [Dailyshot - 선비 진 700ml](https://dailyshot.co/m/item/35266) | 2026-12-01 |
+| `kudokijozu-junmai-daiginjo-kokuryomiyako-33` | 쿠도키죠즈 준마이 다이긴죠 코쿠료미야코 33% 720ml | ./assets/images/kudokijozu-junmai-daiginjo-kokuryomiyako-33.webp | [Dailyshot - 쿠도키죠즈 준마이 다이긴죠 코쿠료미야코 33% 720ml](https://dailyshot.co/m/item/39660) | 2026-12-01 |
+| `sawayaka-matsumoto-ultra` | 사와야 마츠모토 ULTRA | ./assets/images/sawayaka-matsumoto-ultra.webp | [Dailyshot - 사와야 마츠모토 ULTRA](https://dailyshot.co/m/item/30268) | 2026-12-01 |
+| `bonne-chance-moscato-rose` | 본 샹스 모스카토 로제 | ./assets/images/bonne-chance-moscato-rose.webp | [Dailyshot - 본 샹스 모스카토 로제](https://dailyshot.co/m/item/15233) | 2026-12-01 |
+| `1865-selected-collection-old-vines` | 1865 셀렉티드 콜렉션 올드 바인 | ./assets/images/1865-selected-collection-old-vines.webp | [Dailyshot - 1865 셀렉티드 콜렉션 올드 바인](https://dailyshot.co/m/item/25168) | 2026-12-01 |
+| `oksu-sweet-potato-makgeolli` | 옥주 고구마 막걸리 | ./assets/images/oksu-sweet-potato-makgeolli.webp | [Dailyshot - 옥주 고구마 막걸리](https://dailyshot.co/m/item/21843) | 2026-12-01 |
+| `ohmine-3-grain-muroka-namagenshu-yamadanishiki` | 오미네 3츠부 무로카나마겐슈 야마다니시키 | ./assets/images/ohmine-3-grain-muroka-namagenshu-yamadanishiki.webp | [Dailyshot - 오미네 3츠부 무로카나마겐슈 야마다니시키](https://dailyshot.co/m/item/30865) | 2026-12-01 |
+| `toyobijin-asian-beauty-junmai-daiginjo` | 토요비진 아시안 뷰티 준마이 다이긴죠 750ml | ./assets/images/toyobijin-asian-beauty-junmai-daiginjo.webp | [Dailyshot - 토요비진 아시안 뷰티 준마이 다이긴죠 750ml](https://dailyshot.co/m/item/39010) | 2026-12-01 |
+| `writers-tears-mizunara-cask` | 라이터즈 티얼즈 미즈나라 캐스크 | ./assets/images/writers-tears-mizunara-cask.webp | [Dailyshot - 라이터즈 티얼즈 미즈나라 캐스크](https://dailyshot.co/m/item/13763) | 2026-12-01 |
+| `signatory-orkney-hp-14-year-old` | 시그나토리 오크니(HP) 2011 14년 #59 100 프루프 위스키 | ./assets/images/signatory-orkney-hp-14-year-old.webp | [Dailyshot - 시그나토리 오크니(HP) 2011 14년 #59 100 프루프 위스키](https://dailyshot.co/m/item/31586) | 2026-12-01 |
+| `glenmorangie-19-yo` | 글렌모렌지 19년 | ./assets/images/glenmorangie-19-yo.webp | [Dailyshot - 글렌모렌지 19년](https://dailyshot.co/m/item/4808) | 2026-12-01 |
+| `cadenhead-classic-rum` | 카덴헤드 클래식 럼 | ./assets/images/cadenhead-classic-rum.webp | [Dailyshot - 카덴헤드 클래식 럼](https://dailyshot.co/m/item/4540) | 2026-12-01 |
+| `gran-de-paniza-garnacha` | 그랑 드 빠니사 가르나차 | ./assets/images/gran-de-paniza-garnacha.webp | [Dailyshot - 그랑 드 빠니사 가르나차](https://dailyshot.co/m/item/17168) | 2026-12-01 |
+| `miravento-moscato-dasti` | 미라벤토 모스카토 다스티 | ./assets/images/miravento-moscato-dasti.webp | [Dailyshot - 미라벤토 모스카토 다스티](https://dailyshot.co/m/item/13795) | 2026-12-01 |
+| `hartford-court-lands-edge-vineyard-pinot` | 하트포드 코트 랜즈 엣지 빈야드 피노 누아 | ./assets/images/hartford-court-lands-edge-vineyard-pinot.webp | [Dailyshot - 하트포드 코트 랜즈 엣지 빈야드 피노 누아](https://dailyshot.co/m/item/18405) | 2026-12-01 |
+| `xi-feng-jiu-blue-30-45` | 서봉주 블루 30년 45% 500ml | ./assets/images/xi-feng-jiu-blue-30-45.webp | [Dailyshot - 서봉주 블루 30년 45% 500ml](https://dailyshot.co/m/item/25697) | 2026-12-01 |
+| `wataruseken-no-onitaiju` | 와타루세겐노 오니 타이지 2L | ./assets/images/wataruseken-no-onitaiju.webp | [Dailyshot - 와타루세겐노 오니 타이지 2L](https://dailyshot.co/m/item/24385) | 2026-12-01 |
+| `the-perfect-fifth-glenlivet` | 더 퍼펙트 핍스 글렌리벳 1978 | ./assets/images/the-perfect-fifth-glenlivet.webp | [Dailyshot - 더 퍼펙트 핍스 글렌리벳 1978](https://dailyshot.co/m/item/6224) | 2026-12-01 |
+| `the-glenlivet-19-small-batch` | 더 글렌리벳 19년 스몰 배치 | ./assets/images/the-glenlivet-19-small-batch.webp | [Dailyshot - 더 글렌리벳 19년 스몰 배치](https://dailyshot.co/m/item/34345) | 2026-12-01 |
+| `nokcheon-hansan-sogokju-16-1` | 녹천 한산소곡주 16% 1.5L | ./assets/images/nokcheon-hansan-sogokju-16-1.webp | [Dailyshot - 녹천 한산소곡주 16% 1.5L](https://dailyshot.co/m/item/36697) | 2026-12-01 |
+| `ricossa-moscato-dasti-docg` | 리코사 모스카토 다스티 | ./assets/images/ricossa-moscato-dasti-docg.webp | [Dailyshot - 리코사 모스카토 다스티](https://dailyshot.co/m/item/9523) | 2026-12-01 |
+| `19-crimes-pinot-noir` | 19 크라임스 피노 누아 | ./assets/images/19-crimes-pinot-noir.webp | [Dailyshot - 19 크라임스 피노 누아](https://dailyshot.co/m/item/6202) | 2026-12-01 |
+| `poggio-al-tesoro-mediterra` | 포지오 알 테소로, 메디테라 2022 | ./assets/images/poggio-al-tesoro-mediterra.webp | [Dailyshot - 포지오 알 테소로, 메디테라 2022](https://dailyshot.co/m/item/30430) | 2026-12-01 |
+| `sir-edward` | 써 에드워드(2L) | ./assets/images/sir-edward.webp | [Dailyshot - 써 에드워드(2L)](https://dailyshot.co/m/item/6101) | 2026-12-01 |
+| `schloss-johannisberg-rosalack-riesling-auslese` | 슐로스 요하니스베르그 로잘락 리슬링 아우스레제 2025 | ./assets/images/schloss-johannisberg-rosalack-riesling-auslese.webp | [Dailyshot - 슐로스 요하니스베르그 로잘락 리슬링 아우스레제 2025](https://dailyshot.co/m/item/38955) | 2026-12-01 |
+| `zuccardi-finca-piedra-infinita-malbec` | 주카르디 핀카 피에드라 인피니타 말벡 2019 | ./assets/images/zuccardi-finca-piedra-infinita-malbec.webp | [Dailyshot - 주카르디 핀카 피에드라 인피니타 말벡 2019](https://dailyshot.co/m/item/42240) | 2026-12-01 |
+| `schloss-johannisberg-gelblack-qba` | 슐로스 요하니스베르그 겔블락 쿠베아 | ./assets/images/schloss-johannisberg-gelblack-qba.webp | [Dailyshot - 슐로스 요하니스베르그 겔블락 쿠베아](https://dailyshot.co/m/item/18168) | 2026-12-01 |
+| `kaiken-ultra-malbec` | 카이켄 울트라 말벡 | ./assets/images/kaiken-ultra-malbec.webp | [Dailyshot - 카이켄 울트라 말벡](https://dailyshot.co/m/item/8363) | 2026-12-01 |
+| `kaiken-ultra-chardonnay` | 카이켄 울트라 샤르도네 | ./assets/images/kaiken-ultra-chardonnay.webp | [Dailyshot - 카이켄 울트라 샤르도네](https://dailyshot.co/m/item/26342) | 2026-12-01 |
+| `kaiken-estate-cabernet-sauvignon` | 카이켄 이스테이트 까베르네 소비뇽 | ./assets/images/kaiken-estate-cabernet-sauvignon.webp | [Dailyshot - 카이켄 이스테이트 까베르네 소비뇽](https://dailyshot.co/m/item/34810) | 2026-12-01 |
+| `gd-vajra-freisa-kye-langhe` | 지디 바이라 프레이자 키에 랑게 | ./assets/images/gd-vajra-freisa-kye-langhe.webp | [Dailyshot - 지디 바이라 프레이자 키에 랑게](https://dailyshot.co/m/item/40154) | 2026-12-01 |
+| `darenberg-old-bean-truck-cabernet-sauvignon` | 다렌버그 올드 빈 트럭 까베르네 소비뇽 | ./assets/images/darenberg-old-bean-truck-cabernet-sauvignon.webp | [Dailyshot - 다렌버그 올드 빈 트럭 까베르네 소비뇽](https://dailyshot.co/m/item/32101) | 2026-12-01 |
+| `kaiken-mai` | 카이켄 마이 | ./assets/images/kaiken-mai.webp | [Dailyshot - 카이켄 마이](https://dailyshot.co/m/item/36829) | 2026-12-01 |
+| `kaiken-frankly` | 카이켄 프랭클리 | ./assets/images/kaiken-frankly.webp | [Dailyshot - 카이켄 프랭클리](https://dailyshot.co/m/item/37784) | 2026-12-01 |
+| `henschke-keyneton-euphonium` | 헨쉬키 케인튼 유포늄 | ./assets/images/henschke-keyneton-euphonium.webp | [Dailyshot - 헨쉬키 케인튼 유포늄](https://dailyshot.co/m/item/28298) | 2026-12-01 |
+| `henschke-mt-edelstone-shiraz` | 헨쉬키, 마운트 에델스톤 쉬라즈 2017 | ./assets/images/henschke-mt-edelstone-shiraz.webp | [Dailyshot - 헨쉬키, 마운트 에델스톤 쉬라즈 2017](https://dailyshot.co/m/item/17522) | 2026-12-01 |
+| `kaiken-nude-rose` | 카이켄 누드 로제 | ./assets/images/kaiken-nude-rose.webp | [Dailyshot - 카이켄 누드 로제](https://dailyshot.co/m/item/33116) | 2026-12-01 |
+| `markus-molitor-zeltinger-sonnenuhr-auslese-green` | 마르쿠스 몰리터 젤팅거 존네누어 아우스레제 (그린) | ./assets/images/markus-molitor-zeltinger-sonnenuhr-auslese-green.webp | [Dailyshot - 마르쿠스 몰리터 젤팅거 존네누어 아우스레제 (그린)](https://dailyshot.co/m/item/39253) | 2026-12-01 |
+| `wolf-blass-yellow-label-shiraz` | 울프 블라스 옐로우 라벨 쉬라즈 | ./assets/images/wolf-blass-yellow-label-shiraz.webp | [Dailyshot - 울프 블라스 옐로우 라벨 쉬라즈](https://dailyshot.co/m/item/26017) | 2026-12-01 |
+| `robert-weil-kiedrich-gr-fenberg-riesling` | 로버트 바일 키드리히 그래펜버그 리슬링 슈패트레제 | ./assets/images/robert-weil-kiedrich-gr-fenberg-riesling.webp | [Dailyshot - 로버트 바일 키드리히 그래펜버그 리슬링 슈패트레제](https://dailyshot.co/m/item/34004) | 2026-12-01 |
+| `robert-weil-rheingau-riesling-qualit-tswein` | 로버트 바일 라인가우 리슬링 콸리태츠바인 트로켄 | ./assets/images/robert-weil-rheingau-riesling-qualit-tswein.webp | [Dailyshot - 로버트 바일 라인가우 리슬링 콸리태츠바인 트로켄](https://dailyshot.co/m/item/34002) | 2026-12-01 |
+| `markus-molitor-alte-reben-saar-riesling` | 마르쿠스 몰리터 알테 레벤 자르 리슬링 | ./assets/images/markus-molitor-alte-reben-saar-riesling.webp | [Dailyshot - 마르쿠스 몰리터 알테 레벤 자르 리슬링](https://dailyshot.co/m/item/20115) | 2026-12-01 |
+| `markus-molitor-ockfener-bockstein-riesling-sp` | 마르쿠스 몰리터 옥페너 복슈타인 슈페트레제(화이트) | ./assets/images/markus-molitor-ockfener-bockstein-riesling-sp.webp | [Dailyshot - 마르쿠스 몰리터 옥페너 복슈타인 슈페트레제(화이트)](https://dailyshot.co/m/item/20125) | 2026-12-01 |
+| `agwa-diablo` | 아그와 디아블로 | ./assets/images/agwa-diablo.webp | [Dailyshot - 아그와 디아블로](https://dailyshot.co/m/item/6145) | 2026-12-01 |
+| `zuccardi-finca-los-membrillos` | 주카르디 핀카 로스 멤브리요스 2018 | ./assets/images/zuccardi-finca-los-membrillos.webp | [Dailyshot - 주카르디 핀카 로스 멤브리요스 2018](https://dailyshot.co/m/item/42243) | 2026-12-01 |
+| `los-vascos-chardonnay` | 로스 바스코스, 샤르도네 | ./assets/images/los-vascos-chardonnay.webp | [Dailyshot - 로스 바스코스, 샤르도네](https://dailyshot.co/m/item/16617) | 2026-12-01 |
+| `wolf-blass-yellow-chardonnay` | 울프 블라스 옐로우 라벨 샤르도네 | ./assets/images/wolf-blass-yellow-chardonnay.webp | [Dailyshot - 울프 블라스 옐로우 라벨 샤르도네](https://dailyshot.co/m/item/27238) | 2026-12-01 |
+| `santa-ema-amplus-carmenere` | 산타 에마, 엠플러스 까르미네르 | ./assets/images/santa-ema-amplus-carmenere.webp | [Dailyshot - 산타 에마, 엠플러스 까르미네르](https://dailyshot.co/m/item/11585) | 2026-12-01 |
+| `henschke-peggys-hill-riesling` | 헨쉬키 페기스 힐 리슬링 | ./assets/images/henschke-peggys-hill-riesling.webp | [Dailyshot - 헨쉬키 페기스 힐 리슬링](https://dailyshot.co/m/item/35861) | 2026-12-01 |
+| `schloss-johannisberg-purpurlack-riesling-beerenauslese` | 슐로스 요하니스베르그 퍼플락 리슬링 베렌아우스레제 2023 | ./assets/images/schloss-johannisberg-purpurlack-riesling-beerenauslese.webp | [Dailyshot - 슐로스 요하니스베르그 퍼플락 리슬링 베렌아우스레제 2023](https://dailyshot.co/m/item/26074) | 2026-12-01 |
+| `robert-weil-rheingau-riesling-tradition` | 로버트 바일 라인가우 리슬링 트레디션 | ./assets/images/robert-weil-rheingau-riesling-tradition.webp | [Dailyshot - 로버트 바일 라인가우 리슬링 트레디션](https://dailyshot.co/m/item/34001) | 2026-12-01 |
+| `wolf-blass-bilyara-chardonnay` | 울프 블라스, 빌야라 샤르도네 | ./assets/images/wolf-blass-bilyara-chardonnay.webp | [Dailyshot - 울프 블라스, 빌야라 샤르도네](https://dailyshot.co/m/item/14119) | 2026-12-01 |
+| `wolf-blass-yellow-cabernet-sauvignon` | 울프 블라스 옐로우 라벨 까베르네 소비뇽 | ./assets/images/wolf-blass-yellow-cabernet-sauvignon.webp | [Dailyshot - 울프 블라스 옐로우 라벨 까베르네 소비뇽](https://dailyshot.co/m/item/27237) | 2026-12-01 |
+| `kaiken-terrior-series-torrontes` | 카이켄 떼루아 시리즈 토론테스 | ./assets/images/kaiken-terrior-series-torrontes.webp | [Dailyshot - 카이켄 떼루아 시리즈 토론테스](https://dailyshot.co/m/item/29318) | 2026-12-01 |
+| `toso-moscato-ice-demi-sec` | 토죠 모스카토 아이스 드미 섹 | ./assets/images/toso-moscato-ice-demi-sec.webp | [Dailyshot - 토죠 모스카토 아이스 드미 섹](https://dailyshot.co/m/item/14650) | 2026-12-01 |
+| `campo-viejo-winemakers-art` | 깜포 비에호, 와인메이커스 아트 | ./assets/images/campo-viejo-winemakers-art.webp | [Dailyshot - 깜포 비에호, 와인메이커스 아트](https://dailyshot.co/m/item/13511) | 2026-12-01 |
+| `toso-fiocco-di-vite-bonarda-delloltrepo` | 토소 피오코 디 비테 보나르다 델 올트레포 파베제 | ./assets/images/toso-fiocco-di-vite-bonarda-delloltrepo.webp | [Dailyshot - 토소 피오코 디 비테 보나르다 델 올트레포 파베제](https://dailyshot.co/m/item/38743) | 2026-12-01 |
+| `toso-fiocco-di-vite-barbera-frizzante` | 토소 피오코 디 비테 바르베라 프리잔테 | ./assets/images/toso-fiocco-di-vite-barbera-frizzante.webp | [Dailyshot - 토소 피오코 디 비테 바르베라 프리잔테](https://dailyshot.co/m/item/38741) | 2026-12-01 |
+| `toso-fiocco-bianco-frizzante` | 토소 피오코 비앙코 프리잔테 | ./assets/images/toso-fiocco-bianco-frizzante.webp | [Dailyshot - 토소 피오코 비앙코 프리잔테](https://dailyshot.co/m/item/38742) | 2026-12-01 |
+| `darenberg-the-amaranthine-single-vineyard-shiraz` | 다렌버그 싱글 빈야드 쉬라즈 아마라씬 | ./assets/images/darenberg-the-amaranthine-single-vineyard-shiraz.webp | [Dailyshot - 다렌버그 싱글 빈야드 쉬라즈 아마라씬](https://dailyshot.co/m/item/35883) | 2026-12-01 |
+| `darenberg-dead-arm-shiraz` | 다렌버그 데드 암 쉬라즈 | ./assets/images/darenberg-dead-arm-shiraz.webp | [Dailyshot - 다렌버그 데드 암 쉬라즈](https://dailyshot.co/m/item/11957) | 2026-12-01 |
+| `toso-moscato-spumante-rose` | 토죠 모스카토 스푸만테 로제 | ./assets/images/toso-moscato-spumante-rose.webp | [Dailyshot - 토죠 모스카토 스푸만테 로제](https://dailyshot.co/m/item/13807) | 2026-12-01 |
+| `teso-la-monja-almirez` | 테소 라 몬라 알미레즈 | ./assets/images/teso-la-monja-almirez.webp | [Dailyshot - 테소 라 몬라 알미레즈](https://dailyshot.co/m/item/28451) | 2026-12-01 |
+| `toro-selection-chenin-torrontes` | 토로 셀렉시옹 슈넹 토론테스 | ./assets/images/toro-selection-chenin-torrontes.webp | [Dailyshot - 토로 셀렉시옹 슈넹 토론테스](https://dailyshot.co/m/item/5956) | 2026-12-01 |
+| `leeuwin-estate-art-series-chardonnay` | 르윈 에스테이트 아트 시리즈 샤르도네 | ./assets/images/leeuwin-estate-art-series-chardonnay.webp | [Dailyshot - 르윈 에스테이트 아트 시리즈 샤르도네](https://dailyshot.co/m/item/37655) | 2026-12-01 |
+| `bodega-garzon-reserva-albarino` | 보데가 가르손 리제르바 알바리뇨 | ./assets/images/bodega-garzon-reserva-albarino.webp | [Dailyshot - 보데가 가르손 리제르바 알바리뇨](https://dailyshot.co/m/item/8462) | 2026-12-01 |
+| `bodega-garzon-reserva-tannat` | 보데가 가르손 리제르바 타낫 | ./assets/images/bodega-garzon-reserva-tannat.webp | [Dailyshot - 보데가 가르손 리제르바 타낫](https://dailyshot.co/m/item/11047) | 2026-12-01 |
+| `toto-piemonte-bianco-doc` | 알리브리안자 토토 비앙코 디.오.씨 | ./assets/images/toto-piemonte-bianco-doc.webp | [Dailyshot - 알리브리안자 토토 비앙코 디.오.씨](https://dailyshot.co/m/item/14133) | 2026-12-01 |
+| `toro-negro-semi-sweet` | 토로 네그로 세미 스위트 | ./assets/images/toro-negro-semi-sweet.webp | [Dailyshot - 토로 네그로 세미 스위트](https://dailyshot.co/m/item/28411) | 2026-12-01 |
+| `sangre-de-toro-reserva` | 토레스 상그레 데 토로 레제르바 | ./assets/images/sangre-de-toro-reserva.webp | [Dailyshot - 토레스 상그레 데 토로 레제르바](https://dailyshot.co/m/item/8468) | 2026-12-01 |
+| `toro-seleccion-syrah-malbec` | 토로 셀렉시옹 시라 말벡 | ./assets/images/toro-seleccion-syrah-malbec.webp | [Dailyshot - 토로 셀렉시옹 시라 말벡](https://dailyshot.co/m/item/13153) | 2026-12-01 |
+| `terrazas-reserva-cabernet-sauvignon` | 테라자스 리제르바 까베르네 소비뇽 | ./assets/images/terrazas-reserva-cabernet-sauvignon.webp | [Dailyshot - 테라자스 리제르바 까베르네 소비뇽](https://dailyshot.co/m/item/10471) | 2026-12-01 |
+| `windsor-w-honey` | 윈저 W 허니 450ml | ./assets/images/windsor-w-honey.webp | [Dailyshot - 윈저 W 허니 450ml](https://dailyshot.co/m/item/26286) | 2026-12-01 |
+| `grant-burge-filsell-barossa-old-vine` | 그랜트 버지 필셀 바로사 올드바인 쉬라즈 | ./assets/images/grant-burge-filsell-barossa-old-vine.webp | [Dailyshot - 그랜트 버지 필셀 바로사 올드바인 쉬라즈](https://dailyshot.co/m/item/11954) | 2026-12-01 |
+| `achaval-ferrer-quimera` | 아차발 페레 키메라 | ./assets/images/achaval-ferrer-quimera.webp | [Dailyshot - 아차발 페레 키메라](https://dailyshot.co/m/item/37225) | 2026-12-01 |
+| `dr-loosen-riesling-red-slate-dry` | 닥터루젠 레드 슬레이트 리슬링 드라이 | ./assets/images/dr-loosen-riesling-red-slate-dry.webp | [Dailyshot - 닥터루젠 레드 슬레이트 리슬링 드라이](https://dailyshot.co/m/item/10892) | 2026-12-01 |
+| `kaiken-terrior-series-malbec` | 카이켄 떼루아 시리즈 말벡 | ./assets/images/kaiken-terrior-series-malbec.webp | [Dailyshot - 카이켄 떼루아 시리즈 말벡](https://dailyshot.co/m/item/16835) | 2026-12-01 |
+| `windsor-black-17` | 윈저 블랙 | ./assets/images/windsor-black-17.webp | [Dailyshot - 윈저 블랙](https://dailyshot.co/m/item/7326) | 2026-12-01 |
+| `kaiken-ultra-cabernet-sauvignon` | 카이켄 울트라 까베르네 소비뇽 | ./assets/images/kaiken-ultra-cabernet-sauvignon.webp | [Dailyshot - 카이켄 울트라 까베르네 소비뇽](https://dailyshot.co/m/item/8726) | 2026-12-01 |
+| `st-hallett-eden-valley-riesling` | 세인트 할렛, 에덴 밸리 리슬링 | ./assets/images/st-hallett-eden-valley-riesling.webp | [Dailyshot - 세인트 할렛, 에덴 밸리 리슬링](https://dailyshot.co/m/item/13595) | 2026-12-01 |
+| `achaval-ferrer-finca-mirador` | 아차발 페레 핀까 미라도 | ./assets/images/achaval-ferrer-finca-mirador.webp | [Dailyshot - 아차발 페레 핀까 미라도](https://dailyshot.co/m/item/32258) | 2026-12-01 |
+| `segura-viudas-aria-brut-nature` | 세구라 비우다스 아리아 브뤼 나뚜르 | ./assets/images/segura-viudas-aria-brut-nature.webp | [Dailyshot - 세구라 비우다스 아리아 브뤼 나뚜르](https://dailyshot.co/m/item/12232) | 2026-12-01 |
+| `darenberg-the-lodestar-single-vineyard-shiraz` | 다렌버그 싱글 빈야드 쉬라즈 로드스타 | ./assets/images/darenberg-the-lodestar-single-vineyard-shiraz.webp | [Dailyshot - 다렌버그 싱글 빈야드 쉬라즈 로드스타](https://dailyshot.co/m/item/35803) | 2026-12-01 |
+| `achaval-ferrer-finca-bella-vista` | 아차발 페레 핀까 벨라 비스타 | ./assets/images/achaval-ferrer-finca-bella-vista.webp | [Dailyshot - 아차발 페레 핀까 벨라 비스타](https://dailyshot.co/m/item/32260) | 2026-12-01 |
+| `achaval-ferrer-finca-altamira` | 아차발 페레 핀까 알타미라 | ./assets/images/achaval-ferrer-finca-altamira.webp | [Dailyshot - 아차발 페레 핀까 알타미라](https://dailyshot.co/m/item/32259) | 2026-12-01 |
+| `prinz-von-hessen-landgraf-von-hessen` | 프린츠 폰 헤센 란트그라프 폰 헤센 리슬링 트로켄 | ./assets/images/prinz-von-hessen-landgraf-von-hessen.webp | [Dailyshot - 프린츠 폰 헤센 란트그라프 폰 헤센 리슬링 트로켄](https://dailyshot.co/m/item/40195) | 2026-12-01 |
+| `dr-loosen-graacher-domprobst-riesling-dry` | 닥터 루젠, 그라쳐 돔프롭스트 리슬링 드라이 | ./assets/images/dr-loosen-graacher-domprobst-riesling-dry.webp | [Dailyshot - 닥터 루젠, 그라쳐 돔프롭스트 리슬링 드라이](https://dailyshot.co/m/item/33172) | 2026-12-01 |
+| `peter-lehmann-stonewell-shiraz` | 피터 르만 스톤웰 쉬라즈 | ./assets/images/peter-lehmann-stonewell-shiraz.webp | [Dailyshot - 피터 르만 스톤웰 쉬라즈](https://dailyshot.co/m/item/33393) | 2026-12-01 |
+| `wakefield-taylors-estate-masterstroke-shiraz` | 웨이크필드 테일러스 이스테이트 마스터스트로크 쉬라즈 | ./assets/images/wakefield-taylors-estate-masterstroke-shiraz.webp | [Dailyshot - 웨이크필드 테일러스 이스테이트 마스터스트로크 쉬라즈](https://dailyshot.co/m/item/15306) | 2026-12-01 |
+| `wakefield-taylors-promised-land-shiraz` | 웨이크필드 테일러스 프로미스드 랜드 쉬라즈 | ./assets/images/wakefield-taylors-promised-land-shiraz.webp | [Dailyshot - 웨이크필드 테일러스 프로미스드 랜드 쉬라즈](https://dailyshot.co/m/item/15303) | 2026-12-01 |
+| `diablo-dark-red` | 디아블로 다크 레드 | ./assets/images/diablo-dark-red.webp | [Dailyshot - 디아블로 다크 레드](https://dailyshot.co/m/item/11012) | 2026-12-01 |
+| `angels-envy-small-batch` | 엔젤스 엔비 스몰 배치 700ml | ./assets/images/angels-envy-small-batch.webp | [Dailyshot - 엔젤스 엔비 스몰 배치 700ml](https://dailyshot.co/m/item/32924) | 2026-12-01 |
+| `diablo-carmenere` | 디아블로 까르미네르 | ./assets/images/diablo-carmenere.webp | [Dailyshot - 디아블로 까르미네르](https://dailyshot.co/m/item/11042) | 2026-12-01 |
+| `wakefield-taylors-estate-masterstroke-cabernet-sauvignon` | 웨이크필드 테일러스 이스테이트 마스터스트로크 까베르네 소비뇽 | ./assets/images/wakefield-taylors-estate-masterstroke-cabernet-sauvignon.webp | [Dailyshot - 웨이크필드 테일러스 이스테이트 마스터스트로크 까베르네 소비뇽](https://dailyshot.co/m/item/22878) | 2026-12-01 |
+| `grant-burge-thorn-riesling` | 그랜트 버지, 쏜 리슬링 | ./assets/images/grant-burge-thorn-riesling.webp | [Dailyshot - 그랜트 버지, 쏜 리슬링](https://dailyshot.co/m/item/15908) | 2026-12-01 |
+| `diablo-rose` | 디아블로 로제 | ./assets/images/diablo-rose.webp | [Dailyshot - 디아블로 로제](https://dailyshot.co/m/item/21070) | 2026-12-01 |
+| `ricasoli-antico-feudo-della-trappola-toscana` | 리카솔리 안티코 페우도 델라 트라폴라 토스카나 | ./assets/images/ricasoli-antico-feudo-della-trappola-toscana.webp | [Dailyshot - 리카솔리 안티코 페우도 델라 트라폴라 토스카나](https://dailyshot.co/m/item/26056) | 2026-12-01 |
+| `classic-tokaji-furmint-medium-sweet` | 클래식 토카이 푸르민트 미디움 스위트 | ./assets/images/classic-tokaji-furmint-medium-sweet.webp | [Dailyshot - 클래식 토카이 푸르민트 미디움 스위트](https://dailyshot.co/m/item/16823) | 2026-12-01 |
+| `tokaji-muscat-lunel-dry` | 토카이 머스캣 루넬 드라이 | ./assets/images/tokaji-muscat-lunel-dry.webp | [Dailyshot - 토카이 머스캣 루넬 드라이](https://dailyshot.co/m/item/15082) | 2026-12-01 |
+| `signatory-craigellachie-17-1st-fill-madeira` | 시그나토리 크라이겔라키 2009 17년 1st Fill 마데이라 혹스헤드 피니시 #202 | ./assets/images/signatory-craigellachie-17-1st-fill-madeira.webp | [Dailyshot - 시그나토리 크라이겔라키 2009 17년 1st Fill 마데이라 혹스헤드 피니시 #202](https://dailyshot.co/m/item/39454) | 2026-12-01 |
+| `taylors-wakefield-st-andrews-chardonnay` | 테일러스 세인트 앤드류 샤르도네 | ./assets/images/taylors-wakefield-st-andrews-chardonnay.webp | [Dailyshot - 테일러스 세인트 앤드류 샤르도네](https://dailyshot.co/m/item/22930) | 2026-12-01 |
+| `meinklang-roter-mulatschak` | 마인크랑 '로터 뮬아챡' | ./assets/images/meinklang-roter-mulatschak.webp | [Dailyshot - 마인크랑 '로터 뮬아챡'](https://dailyshot.co/m/item/4126) | 2026-12-01 |
+| `budanyi-tokaji-aszu-5-puttonyos` | 부다니 토카이 아수 5 푸토뇨스 | ./assets/images/budanyi-tokaji-aszu-5-puttonyos.webp | [Dailyshot - 부다니 토카이 아수 5 푸토뇨스](https://dailyshot.co/m/item/7812) | 2026-12-01 |
+| `taylors-chip-dry` | 테일러 칩 드라이 | ./assets/images/taylors-chip-dry.webp | [Dailyshot - 테일러 칩 드라이](https://dailyshot.co/m/item/26739) | 2026-12-01 |
+| `grant-burge-benchmark-shiraz` | 그랜트 버지, 벤치마크 쉬라즈 | ./assets/images/grant-burge-benchmark-shiraz.webp | [Dailyshot - 그랜트 버지, 벤치마크 쉬라즈](https://dailyshot.co/m/item/16980) | 2026-12-01 |
+| `vietti-barolo-riserva-villero` | 비에티 바롤로 리제르바 발레로 2016 | ./assets/images/vietti-barolo-riserva-villero.webp | [Dailyshot - 비에티 바롤로 리제르바 발레로 2016](https://dailyshot.co/m/item/30663) | 2026-12-01 |
+| `vietti-barolo-cru-lazzarito` | 비에티 바롤로 크뤼 라자리토 | ./assets/images/vietti-barolo-cru-lazzarito.webp | [Dailyshot - 비에티 바롤로 크뤼 라자리토](https://dailyshot.co/m/item/29901) | 2026-12-01 |
+| `bodegas-gregorio-martinez-rioja-gran-reserva` | 보데가스 그레고리오 마르티네즈 리호아 그란 리제르바 | ./assets/images/bodegas-gregorio-martinez-rioja-gran-reserva.webp | [Dailyshot - 보데가스 그레고리오 마르티네즈 리호아 그란 리제르바](https://dailyshot.co/m/item/13899) | 2026-12-01 |
+| `vietti-barbera-dalba-tre-vigne` | 비에티 바르베라 달바 트레 비그네 | ./assets/images/vietti-barbera-dalba-tre-vigne.webp | [Dailyshot - 비에티 바르베라 달바 트레 비그네](https://dailyshot.co/m/item/21571) | 2026-12-01 |
+| `vietti-barolo-cru-monvigliero` | 비에티 바롤로 크뤼 몽빌리에로 | ./assets/images/vietti-barolo-cru-monvigliero.webp | [Dailyshot - 비에티 바롤로 크뤼 몽빌리에로](https://dailyshot.co/m/item/34051) | 2026-12-01 |
+| `chateau-la-nerthe-cuvee-des-cadettes` | 샤또 라 네르뜨 뀌베 데 까데뜨 샤또네프 뒤 파프 2022 | ./assets/images/chateau-la-nerthe-cuvee-des-cadettes.webp | [Dailyshot - 샤또 라 네르뜨 뀌베 데 까데뜨 샤또네프 뒤 파프 2022](https://dailyshot.co/m/item/42241) | 2026-12-01 |
+| `vietti-barolo-cru-ravera` | 비에티 바롤로 크뤼 라베라 | ./assets/images/vietti-barolo-cru-ravera.webp | [Dailyshot - 비에티 바롤로 크뤼 라베라](https://dailyshot.co/m/item/34049) | 2026-12-01 |
+| `vietti-barolo-cru-brunate` | 비에티 바롤로 크뤼 브루나테 | ./assets/images/vietti-barolo-cru-brunate.webp | [Dailyshot - 비에티 바롤로 크뤼 브루나테](https://dailyshot.co/m/item/34050) | 2026-12-01 |
+| `la-marchesina-brut` | 라 마르케시나 브뤼 | ./assets/images/la-marchesina-brut.webp | [Dailyshot - 라 마르케시나 브뤼](https://dailyshot.co/m/item/21961) | 2026-12-01 |
+| `marchesi-di-barolo-ruvei-barbera-dalba` | 마르케시 디 바롤로, 루베이 바르베라 달바 | ./assets/images/marchesi-di-barolo-ruvei-barbera-dalba.webp | [Dailyshot - 마르케시 디 바롤로, 루베이 바르베라 달바](https://dailyshot.co/m/item/24155) | 2026-12-01 |
+| `ricasoli-brolio-chianti-classico-riserva` | 리카솔리, 브롤리오 끼안티 클라시코 리제르바 2020 | ./assets/images/ricasoli-brolio-chianti-classico-riserva.webp | [Dailyshot - 리카솔리, 브롤리오 끼안티 클라시코 리제르바 2020](https://dailyshot.co/m/item/18353) | 2026-12-01 |
+| `yalumba-oxford-landing-chardonnay` | 얄룸바 옥스포드 랜딩 샤르도네 | ./assets/images/yalumba-oxford-landing-chardonnay.webp | [Dailyshot - 얄룸바 옥스포드 랜딩 샤르도네](https://dailyshot.co/m/item/4020) | 2026-12-01 |
+| `fontanafredda-barolo-serralunga-dalba` | 폰타나프레다, 바롤로 세라룽가 달바 | ./assets/images/fontanafredda-barolo-serralunga-dalba.webp | [Dailyshot - 폰타나프레다, 바롤로 세라룽가 달바](https://dailyshot.co/m/item/18696) | 2026-12-01 |
+| `duncan-talyor-single-cask-caol-ila` | 던컨 테일러 싱글 캐스크 2009 쿨일라 14년 | ./assets/images/duncan-talyor-single-cask-caol-ila.webp | [Dailyshot - 던컨 테일러 싱글 캐스크 2009 쿨일라 14년](https://dailyshot.co/m/item/32982) | 2026-12-01 |
+| `fontana-fredda-gavi-di-gavi` | 폰타나 프레다 가비 디 가비 | ./assets/images/fontana-fredda-gavi-di-gavi.webp | [Dailyshot - 폰타나 프레다 가비 디 가비](https://dailyshot.co/m/item/28556) | 2026-12-01 |
+| `fontanafredda-le-fronde-moscato-dasti` | 폰타나프레다, 르프롱드 모스카토 다스티 | ./assets/images/fontanafredda-le-fronde-moscato-dasti.webp | [Dailyshot - 폰타나프레다, 르프롱드 모스카토 다스티](https://dailyshot.co/m/item/15906) | 2026-12-01 |
+| `donnhoff-stuckfass-trocken` | 된호프 스툭파스 트로켄 | ./assets/images/donnhoff-stuckfass-trocken.webp | [Dailyshot - 된호프 스툭파스 트로켄](https://dailyshot.co/m/item/26731) | 2026-12-01 |
+| `lindemans-premier-selection-shiraz-cabernet` | 닥터 린드만 프리미어 셀렉션 쉬라즈 까베르네 소비뇽 | ./assets/images/lindemans-premier-selection-shiraz-cabernet.webp | [Dailyshot - 닥터 린드만 프리미어 셀렉션 쉬라즈 까베르네 소비뇽](https://dailyshot.co/m/item/4013) | 2026-12-01 |
+| `lindemans-bin-45-cabernet-sauvignon` | 닥터 린드만 빈 45 까베르네 소비뇽 | ./assets/images/lindemans-bin-45-cabernet-sauvignon.webp | [Dailyshot - 닥터 린드만 빈 45 까베르네 소비뇽](https://dailyshot.co/m/item/11202) | 2026-12-01 |
+| `lindemans-premier-selection-chardonnay` | 닥터 린드만 프리미어 셀렉션 샤르도네 | ./assets/images/lindemans-premier-selection-chardonnay.webp | [Dailyshot - 닥터 린드만 프리미어 셀렉션 샤르도네](https://dailyshot.co/m/item/4014) | 2026-12-01 |
+| `donnhoff-niederhauser-hermannshohle-riesling-spatlese` | 된호프 니더하우저 헤르만숄레 리슬링 슈페트레제 | ./assets/images/donnhoff-niederhauser-hermannshohle-riesling-spatlese.webp | [Dailyshot - 된호프 니더하우저 헤르만숄레 리슬링 슈페트레제](https://dailyshot.co/m/item/26729) | 2026-12-01 |
+| `old-particular-craigellachie-12` | 올드 파티큘러 크라이겔라키 12년 | ./assets/images/old-particular-craigellachie-12.webp | [Dailyshot - 올드 파티큘러 크라이겔라키 12년](https://dailyshot.co/m/item/5825) | 2026-12-01 |
+| `donnhoff-riesling-brut-nature-sekt` | 된호프 리슬링 브뤼 나뚜르 젝트 | ./assets/images/donnhoff-riesling-brut-nature-sekt.webp | [Dailyshot - 된호프 리슬링 브뤼 나뚜르 젝트](https://dailyshot.co/m/item/26730) | 2026-12-01 |
+| `zuccardi-serie-a-malbec` | 수카르디 세리에 에이 말벡 | ./assets/images/zuccardi-serie-a-malbec.webp | [Dailyshot - 수카르디 세리에 에이 말벡](https://dailyshot.co/m/item/21737) | 2026-12-01 |
+| `donnhoff-riesling-fruity-black-label` | 돈호프, 리슬링 프류티 블랙 라벨 | ./assets/images/donnhoff-riesling-fruity-black-label.webp | [Dailyshot - 돈호프, 리슬링 프류티 블랙 라벨](https://dailyshot.co/m/item/7460) | 2026-12-01 |
+| `wolf-blass-gold-label-regional-reserve` | 울프 블라스 골드라벨 리저브 쉬라즈 | ./assets/images/wolf-blass-gold-label-regional-reserve.webp | [Dailyshot - 울프 블라스 골드라벨 리저브 쉬라즈](https://dailyshot.co/m/item/8164) | 2026-12-01 |
+| `donnhoff-riesling-dry-white-label` | 돈호프, 리슬링 드라이 화이트 라벨 | ./assets/images/donnhoff-riesling-dry-white-label.webp | [Dailyshot - 돈호프, 리슬링 드라이 화이트 라벨](https://dailyshot.co/m/item/18680) | 2026-12-01 |
+| `wolf-blass-bilyara-cabernet-sauvignon` | 울프 블라스, 빌야라 까베르네 소비뇽 | ./assets/images/wolf-blass-bilyara-cabernet-sauvignon.webp | [Dailyshot - 울프 블라스, 빌야라 까베르네 소비뇽](https://dailyshot.co/m/item/14117) | 2026-12-01 |
+| `zuccardi-serie-a-torront-s` | 수카르디 세리에 에이 토론테스 | ./assets/images/zuccardi-serie-a-torront-s.webp | [Dailyshot - 수카르디 세리에 에이 토론테스](https://dailyshot.co/m/item/21731) | 2026-12-01 |
+| `lindemans-bin-50-shiraz` | 닥터 린드만 빈 50 쉬라즈 | ./assets/images/lindemans-bin-50-shiraz.webp | [Dailyshot - 닥터 린드만 빈 50 쉬라즈](https://dailyshot.co/m/item/11203) | 2026-12-01 |
+| `lindemans-bin-90-moscato` | 닥터 린드만 빈 90 모스카토 | ./assets/images/lindemans-bin-90-moscato.webp | [Dailyshot - 닥터 린드만 빈 90 모스카토](https://dailyshot.co/m/item/11205) | 2026-12-01 |
+| `grant-burge-fifth-generation-barossa-cabernet` | 그랜트 버지 5th 제네레이션 바로사 까베르네 메를로 | ./assets/images/grant-burge-fifth-generation-barossa-cabernet.webp | [Dailyshot - 그랜트 버지 5th 제네레이션 바로사 까베르네 메를로](https://dailyshot.co/m/item/31245) | 2026-12-01 |
+| `signatory-craigellachie-16-ucf` | 시그나토리 2009 크라이겔라키 16년 UCF | ./assets/images/signatory-craigellachie-16-ucf.webp | [Dailyshot - 시그나토리 2009 크라이겔라키 16년 UCF](https://dailyshot.co/m/item/39180) | 2026-12-01 |
+| `los-vascos-cromas-cabernet-sauvignon-gran` | 로스 바스코스 크로마스 까베르네 소비뇽 그란 리제르바 | ./assets/images/los-vascos-cromas-cabernet-sauvignon-gran.webp | [Dailyshot - 로스 바스코스 크로마스 까베르네 소비뇽 그란 리제르바](https://dailyshot.co/m/item/3928) | 2026-12-01 |
+| `daldal-art-series-wedding-no-2` | 달달 아트시리즈 웨딩 No.2 크라이겔라키 11년 | ./assets/images/daldal-art-series-wedding-no-2.webp | [Dailyshot - 달달 아트시리즈 웨딩 No.2 크라이겔라키 11년](https://dailyshot.co/m/item/36986) | 2026-12-01 |
+| `blue-nun-donfelder-cabernet-sauvignon` | 블루넌 돈펠더 까베르네 소비뇽 | ./assets/images/blue-nun-donfelder-cabernet-sauvignon.webp | [Dailyshot - 블루넌 돈펠더 까베르네 소비뇽](https://dailyshot.co/m/item/11841) | 2026-12-01 |
+| `grant-burge-5th-generation-shiraz` | 그랜트 버지, 5th 제너레이션 쉬라즈 | ./assets/images/grant-burge-5th-generation-shiraz.webp | [Dailyshot - 그랜트 버지, 5th 제너레이션 쉬라즈](https://dailyshot.co/m/item/16979) | 2026-12-01 |
+| `marcobarba-barbabolla` | 마르코바르바 바르바볼라 | ./assets/images/marcobarba-barbabolla.webp | [Dailyshot - 마르코바르바 바르바볼라](https://dailyshot.co/m/item/12967) | 2026-12-01 |
+| `daldal-art-series-wedding-no-1` | 달달 아트시리즈 웨딩 No.1 크라이겔라키 9년 | ./assets/images/daldal-art-series-wedding-no-1.webp | [Dailyshot - 달달 아트시리즈 웨딩 No.1 크라이겔라키 9년](https://dailyshot.co/m/item/28817) | 2026-12-01 |
+| `zuccardi-q-malbec` | 수카르디 큐 말벡 | ./assets/images/zuccardi-q-malbec.webp | [Dailyshot - 수카르디 큐 말벡](https://dailyshot.co/m/item/18427) | 2026-12-01 |
+| `bibi-graetz-bollamatta` | 비비 그라츠, 볼라마타 | ./assets/images/bibi-graetz-bollamatta.webp | [Dailyshot - 비비 그라츠, 볼라마타](https://dailyshot.co/m/item/11828) | 2026-12-01 |
+| `blue-nun-riesling` | 블루 넌 리슬링 | ./assets/images/blue-nun-riesling.webp | [Dailyshot - 블루 넌 리슬링](https://dailyshot.co/m/item/18432) | 2026-12-01 |
+| `blue-nun-donfelder` | 블루넌 돈펠더 | ./assets/images/blue-nun-donfelder.webp | [Dailyshot - 블루넌 돈펠더](https://dailyshot.co/m/item/7241) | 2026-12-01 |
+| `grant-burge-league-of-3-fiano` | 그랜트 버지 리그오브쓰리 피아노 | ./assets/images/grant-burge-league-of-3-fiano.webp | [Dailyshot - 그랜트 버지 리그오브쓰리 피아노](https://dailyshot.co/m/item/34218) | 2026-12-01 |
+| `finn-thomson-craigellachie-11` | 핀 톰슨 2013 크라이겔라키 11년 | ./assets/images/finn-thomson-craigellachie-11.webp | [Dailyshot - 핀 톰슨 2013 크라이겔라키 11년](https://dailyshot.co/m/item/28830) | 2026-12-01 |
+| `blue-nun-cabernet-sauvignon-sweet` | 블루 넌 까베르네 소비뇽 스위트 | ./assets/images/blue-nun-cabernet-sauvignon-sweet.webp | [Dailyshot - 블루 넌 까베르네 소비뇽 스위트](https://dailyshot.co/m/item/15909) | 2026-12-01 |
+| `bodegas-lan-gran-reserva` | 보데가스 란 그랑 리제르바 | ./assets/images/bodegas-lan-gran-reserva.webp | [Dailyshot - 보데가스 란 그랑 리제르바](https://dailyshot.co/m/item/11990) | 2026-12-01 |
+| `daldal-art-series-wedding-no-3` | 달달 아트시리즈 웨딩 No.3 크라이겔라키 11년 | ./assets/images/daldal-art-series-wedding-no-3.webp | [Dailyshot - 달달 아트시리즈 웨딩 No.3 크라이겔라키 11년](https://dailyshot.co/m/item/36987) | 2026-12-01 |
+| `scrimaglio-langhe-arneis` | 스크리마글리오 랑게 아르네이스 | ./assets/images/scrimaglio-langhe-arneis.webp | [Dailyshot - 스크리마글리오 랑게 아르네이스](https://dailyshot.co/m/item/41860) | 2026-12-01 |
+| `racine-santa-rita-hills-chardonnay` | 라씬 산타 리타 힐스 샤르도네 | ./assets/images/racine-santa-rita-hills-chardonnay.webp | [Dailyshot - 라씬 산타 리타 힐스 샤르도네](https://dailyshot.co/m/item/26722) | 2026-12-01 |
+| `santa-rita-120-merlot` | 산타 리타 120 메를로 | ./assets/images/santa-rita-120-merlot.webp | [Dailyshot - 산타 리타 120 메를로](https://dailyshot.co/m/item/10456) | 2026-12-01 |
+| `santa-rita-h-roes-cabernet-sauvignon` | 산타리타 히어로즈 까베르네 소비뇽 | ./assets/images/santa-rita-h-roes-cabernet-sauvignon.webp | [Dailyshot - 산타리타 히어로즈 까베르네 소비뇽](https://dailyshot.co/m/item/20991) | 2026-12-01 |
+| `hakkaisan-uonuma-de-soro` | 핫카이산 우오누마 데 소로 | ./assets/images/hakkaisan-uonuma-de-soro.webp | [Dailyshot - 핫카이산 우오누마 데 소로](https://dailyshot.co/m/item/38436) | 2026-12-01 |
+| `torre-muga` | 또레 무가 | ./assets/images/torre-muga.webp | [Dailyshot - 또레 무가](https://dailyshot.co/m/item/30016) | 2026-12-01 |
+| `leyda-coastal-vineyard-las-brisas-pinot` | 레이다 코스탈 빈야드 라스 브리사스 피노 누아 | ./assets/images/leyda-coastal-vineyard-las-brisas-pinot.webp | [Dailyshot - 레이다 코스탈 빈야드 라스 브리사스 피노 누아](https://dailyshot.co/m/item/28459) | 2026-12-01 |
+| `leyda-costal-vineyard-garuma-sauvignon-blanc` | 레이다 코스탈 빈야드 가루마 소비뇽 블랑 | ./assets/images/leyda-costal-vineyard-garuma-sauvignon-blanc.webp | [Dailyshot - 레이다 코스탈 빈야드 가루마 소비뇽 블랑](https://dailyshot.co/m/item/28511) | 2026-12-01 |
+| `kaze-no-mori-akitsuho-657-suzumi` | 카제노모리 아키츠호 657 스즈미 준마이 | ./assets/images/kaze-no-mori-akitsuho-657-suzumi.webp | [Dailyshot - 카제노모리 아키츠호 657 스즈미 준마이](https://dailyshot.co/m/item/36680) | 2026-12-01 |
+| `santa-rita-medalla-real-gran-reserva` | 산타리타 메달야레알 그랑 리제르바 샤르도네 | ./assets/images/santa-rita-medalla-real-gran-reserva.webp | [Dailyshot - 산타리타 메달야레알 그랑 리제르바 샤르도네](https://dailyshot.co/m/item/12553) | 2026-12-01 |
+| `santa-rita-medalla-real-gold-cabernet` | 산타 리타 메달야 레알 골드 까베르네 소비뇽 | ./assets/images/santa-rita-medalla-real-gold-cabernet.webp | [Dailyshot - 산타 리타 메달야 레알 골드 까베르네 소비뇽](https://dailyshot.co/m/item/28458) | 2026-12-01 |
+| `ampelos-cellars-santa-rita-hills-pinot` | 암펠로스 셀러 산타 리타 힐스 피노 누아 로 | ./assets/images/ampelos-cellars-santa-rita-hills-pinot.webp | [Dailyshot - 암펠로스 셀러 산타 리타 힐스 피노 누아 로](https://dailyshot.co/m/item/29590) | 2026-12-01 |
+| `leyda-reserva-chardonnay` | 레이다 리제르바 샤르도네 | ./assets/images/leyda-reserva-chardonnay.webp | [Dailyshot - 레이다 리제르바 샤르도네](https://dailyshot.co/m/item/33321) | 2026-12-01 |
+| `santa-rita-b1-bodega-uno` | 산타리타 비원 보데가 우노 | ./assets/images/santa-rita-b1-bodega-uno.webp | [Dailyshot - 산타리타 비원 보데가 우노](https://dailyshot.co/m/item/11938) | 2026-12-01 |
+| `santa-rita-reserva-cabernet-sauvignon` | 산타리타 리제르바 까베르네 소비뇽 | ./assets/images/santa-rita-reserva-cabernet-sauvignon.webp | [Dailyshot - 산타리타 리제르바 까베르네 소비뇽](https://dailyshot.co/m/item/16902) | 2026-12-01 |
+| `leyda-reserva-sauvignon-blanc` | 레이다, 레세르바 소비뇽 블랑 | ./assets/images/leyda-reserva-sauvignon-blanc.webp | [Dailyshot - 레이다, 레세르바 소비뇽 블랑](https://dailyshot.co/m/item/12398) | 2026-12-01 |
+| `santa-rita-120-cabernet-sauvignon` | 산타리타 120 까베르네 소비뇽 | ./assets/images/santa-rita-120-cabernet-sauvignon.webp | [Dailyshot - 산타리타 120 까베르네 소비뇽](https://dailyshot.co/m/item/10455) | 2026-12-01 |
+| `dominio-de-pingus-flor-de-pingus` | 도미니오 드 핑구스, 플로 드 핑구스 2019 | ./assets/images/dominio-de-pingus-flor-de-pingus.webp | [Dailyshot - 도미니오 드 핑구스, 플로 드 핑구스 2019](https://dailyshot.co/m/item/19748) | 2026-12-01 |
+| `undurraga-non-alcohol-rose` | 운두라가 논 알콜 로제 | ./assets/images/undurraga-non-alcohol-rose.webp | [Dailyshot - 운두라가 논 알콜 로제](https://dailyshot.co/m/item/38972) | 2026-12-01 |
+| `wyndham-estate-bin-222-chardonnay` | 윈담 에스테이트, 빈 222 샤르도네 | ./assets/images/wyndham-estate-bin-222-chardonnay.webp | [Dailyshot - 윈담 에스테이트, 빈 222 샤르도네](https://dailyshot.co/m/item/9175) | 2026-12-01 |
+| `tarapaca-reserva-chardonnay` | 타라파카, 리제르바 샤르도네 | ./assets/images/tarapaca-reserva-chardonnay.webp | [Dailyshot - 타라파카, 리제르바 샤르도네](https://dailyshot.co/m/item/24272) | 2026-12-01 |
+| `undurraga-founders-collection-cabernet-sauvignon` | 운드라가 파운더스 컬렉션 까베르네 소비뇽 | ./assets/images/undurraga-founders-collection-cabernet-sauvignon.webp | [Dailyshot - 운드라가 파운더스 컬렉션 까베르네 소비뇽](https://dailyshot.co/m/item/11948) | 2026-12-01 |
+| `portie-fine-tawny-port` | 포티 파인 토니 포트 | ./assets/images/portie-fine-tawny-port.webp | [Dailyshot - 포티 파인 토니 포트](https://dailyshot.co/m/item/21190) | 2026-12-01 |
+| `faustino-art-collection-crianza` | 파우스티노 아트 컬렉션 크리안자 | ./assets/images/faustino-art-collection-crianza.webp | [Dailyshot - 파우스티노 아트 컬렉션 크리안자](https://dailyshot.co/m/item/36651) | 2026-12-01 |
+| `penfolds-koonunga-hill-cabernet-sauvignon` | 펜폴즈 쿠능가 힐 까베르네 소비뇽 | ./assets/images/penfolds-koonunga-hill-cabernet-sauvignon.webp | [Dailyshot - 펜폴즈 쿠능가 힐 까베르네 소비뇽](https://dailyshot.co/m/item/15061) | 2026-12-01 |
+| `undurraga-non-alcohol-brut` | 운두라가 논 알콜 브뤼 | ./assets/images/undurraga-non-alcohol-brut.webp | [Dailyshot - 운두라가 논 알콜 브뤼](https://dailyshot.co/m/item/38973) | 2026-12-01 |
+| `penfolds-bin-407-cabernet-sauvignon` | 펜폴즈 빈 407 까베르네 소비뇽 | ./assets/images/penfolds-bin-407-cabernet-sauvignon.webp | [Dailyshot - 펜폴즈 빈 407 까베르네 소비뇽](https://dailyshot.co/m/item/16815) | 2026-12-01 |
+| `tarapaca-gran-reserva-syrah` | 타라파카 그랑 리제르바 시라 | ./assets/images/tarapaca-gran-reserva-syrah.webp | [Dailyshot - 타라파카 그랑 리제르바 시라](https://dailyshot.co/m/item/13508) | 2026-12-01 |
+| `santa-rita-reserva-merlot` | 산타 리타 리제르바 메를로 | ./assets/images/santa-rita-reserva-merlot.webp | [Dailyshot - 산타 리타 리제르바 메를로](https://dailyshot.co/m/item/21332) | 2026-12-01 |
+| `tarapaca-gran-reserva-carmenere` | 타라파카 그랑 리제르바 까르미네르 | ./assets/images/tarapaca-gran-reserva-carmenere.webp | [Dailyshot - 타라파카 그랑 리제르바 까르미네르](https://dailyshot.co/m/item/10530) | 2026-12-01 |
+| `tarapaca-cabernet-sauvignon` | 타라파카 까베르네 소비뇽 | ./assets/images/tarapaca-cabernet-sauvignon.webp | [Dailyshot - 타라파카 까베르네 소비뇽](https://dailyshot.co/m/item/10571) | 2026-12-01 |
+| `tarapaca-reserva-carmenere` | 타라파카, 리제르바 까르미네르 | ./assets/images/tarapaca-reserva-carmenere.webp | [Dailyshot - 타라파카, 리제르바 까르미네르](https://dailyshot.co/m/item/14124) | 2026-12-01 |
+| `penfolds-bin-2-shiraz-mataro` | 펜폴즈 빈 2 쉬라즈 마타로 | ./assets/images/penfolds-bin-2-shiraz-mataro.webp | [Dailyshot - 펜폴즈 빈 2 쉬라즈 마타로](https://dailyshot.co/m/item/16816) | 2026-12-01 |
+| `vega-sicilia-valbuena-no-5-reserva` | 베가 시실리아, 발부에나 넘버5 리제르바 | ./assets/images/vega-sicilia-valbuena-no-5-reserva.webp | [Dailyshot - 베가 시실리아, 발부에나 넘버5 리제르바](https://dailyshot.co/m/item/7721) | 2026-12-01 |
+| `carmen-tolten-chardonnay` | 카르멘 톨텐 샤르도네 | ./assets/images/carmen-tolten-chardonnay.webp | [Dailyshot - 카르멘 톨텐 샤르도네](https://dailyshot.co/m/item/4026) | 2026-12-01 |
+| `carmen-tolten-merlot` | 카르멘 톨텐 메를로 | ./assets/images/carmen-tolten-merlot.webp | [Dailyshot - 카르멘 톨텐 메를로](https://dailyshot.co/m/item/21286) | 2026-12-01 |
+| `carmen-insigne-cabernet-sauvignon` | 카르멘 인시그네 까베르네 소비뇽 | ./assets/images/carmen-insigne-cabernet-sauvignon.webp | [Dailyshot - 카르멘 인시그네 까베르네 소비뇽](https://dailyshot.co/m/item/4025) | 2026-12-01 |
+| `carmen-winemakers-reserve-red` | 카르멘 와인 메이커스 리저브 레드 | ./assets/images/carmen-winemakers-reserve-red.webp | [Dailyshot - 카르멘 와인 메이커스 리저브 레드](https://dailyshot.co/m/item/39929) | 2026-12-01 |
+| `giuseppe-cortese-langhe-dolcetto` | 쥬세뻬 코르테제 랑게 돌체또 20 | ./assets/images/giuseppe-cortese-langhe-dolcetto.webp | [Dailyshot - 쥬세뻬 코르테제 랑게 돌체또 20](https://dailyshot.co/m/item/34251) | 2026-12-01 |
+| `carmen-gran-reserva-carmenere` | 카르멘, 그랑 리제르바 까르미네르 | ./assets/images/carmen-gran-reserva-carmenere.webp | [Dailyshot - 카르멘, 그랑 리제르바 까르미네르](https://dailyshot.co/m/item/11069) | 2026-12-01 |
+| `carmen-delanz-apalta` | 카르멘 들랑쥬 아팔타 | ./assets/images/carmen-delanz-apalta.webp | [Dailyshot - 카르멘 들랑쥬 아팔타](https://dailyshot.co/m/item/39928) | 2026-12-01 |
+| `carmen-gran-reserva-cabernet-sauvignon` | 카르멘, 그란 리제르바 까베르네 소비뇽 | ./assets/images/carmen-gran-reserva-cabernet-sauvignon.webp | [Dailyshot - 카르멘, 그란 리제르바 까베르네 소비뇽](https://dailyshot.co/m/item/12556) | 2026-12-01 |
+| `faustino-art-collection-verdejo` | 파우스티노 아트 컬렉션 베르데호 | ./assets/images/faustino-art-collection-verdejo.webp | [Dailyshot - 파우스티노 아트 컬렉션 베르데호](https://dailyshot.co/m/item/36652) | 2026-12-01 |
+| `balduzzi-reserva-carmen-re` | 발두지 리제르바 까르미네르 | ./assets/images/balduzzi-reserva-carmen-re.webp | [Dailyshot - 발두지 리제르바 까르미네르](https://dailyshot.co/m/item/16045) | 2026-12-01 |
+| `mount-langi-ghiran-langi-shiraz` | 마운트 랑기 기란 랑기 쉬라즈 2021 | ./assets/images/mount-langi-ghiran-langi-shiraz.webp | [Dailyshot - 마운트 랑기 기란 랑기 쉬라즈 2021](https://dailyshot.co/m/item/38908) | 2026-12-01 |
+| `la-nerthe-chateauneuf-du-pape-cuvee` | 라 네르트 샤또네프 뒤 파프 까데트 1996 | ./assets/images/la-nerthe-chateauneuf-du-pape-cuvee.webp | [Dailyshot - 라 네르트 샤또네프 뒤 파프 까데트 1996](https://dailyshot.co/m/item/37391) | 2026-12-01 |
+| `cono-sur-bicicleta-carmenere` | 코노 수르 비씨클레타 까르미네르 | ./assets/images/cono-sur-bicicleta-carmenere.webp | [Dailyshot - 코노 수르 비씨클레타 까르미네르](https://dailyshot.co/m/item/26430) | 2026-12-01 |
+| `carmen-tolten-cabernet-sauvignon` | 카르멘 톨텐 까베르네 소비뇽 | ./assets/images/carmen-tolten-cabernet-sauvignon.webp | [Dailyshot - 카르멘 톨텐 까베르네 소비뇽](https://dailyshot.co/m/item/1698) | 2026-12-01 |
+| `balduzzi-balduzzi-b-cabernet-sauvignon-carmenere` | 발두지 B 까베르네 소비뇽 까르미네르 | ./assets/images/balduzzi-balduzzi-b-cabernet-sauvignon-carmenere.webp | [Dailyshot - 발두지 B 까베르네 소비뇽 까르미네르](https://dailyshot.co/m/item/16317) | 2026-12-01 |
+| `cono-sur-single-vineyard-carmenere` | 코노 수르, 싱글 빈야드 까르미네르 | ./assets/images/cono-sur-single-vineyard-carmenere.webp | [Dailyshot - 코노 수르, 싱글 빈야드 까르미네르](https://dailyshot.co/m/item/21587) | 2026-12-01 |
+| `marques-de-murrieta-reserva` | 마르케스 데 무리에타 리제르바 | ./assets/images/marques-de-murrieta-reserva.webp | [Dailyshot - 마르케스 데 무리에타 리제르바](https://dailyshot.co/m/item/11993) | 2026-12-01 |
+| `jolly-pumpkin-oro` | 졸리 펌킨 오로 | ./assets/images/jolly-pumpkin-oro.webp | [Dailyshot - 졸리 펌킨 오로](https://dailyshot.co/m/item/40311) | 2026-12-01 |
+| `diablo-devils-carnaval-sweet` | 디아블로 데블스 카나발 스위트 | ./assets/images/diablo-devils-carnaval-sweet.webp | [Dailyshot - 디아블로 데블스 카나발 스위트](https://dailyshot.co/m/item/28400) | 2026-12-01 |
+| `diablo-black-cabernet-sauvignon` | 디아블로 블랙 까베르네 소비뇽 | ./assets/images/diablo-black-cabernet-sauvignon.webp | [Dailyshot - 디아블로 블랙 까베르네 소비뇽](https://dailyshot.co/m/item/29826) | 2026-12-01 |
+| `sagamore-spirit-signature-rye` | 사가모어 스피릿 시그니처 라이 750ml | ./assets/images/sagamore-spirit-signature-rye.webp | [Dailyshot - 사가모어 스피릿 시그니처 라이 750ml](https://dailyshot.co/m/item/22794) | 2026-12-01 |
+| `racine-sainte-rose-santa-rita-hills` | 라씬 세인트 로제 산타 리타 힐스 피노 누아 | ./assets/images/racine-sainte-rose-santa-rita-hills.webp | [Dailyshot - 라씬 세인트 로제 산타 리타 힐스 피노 누아](https://dailyshot.co/m/item/26724) | 2026-12-01 |
+| `diablo-devils-brut` | 디아블로 데블스 브뤼 | ./assets/images/diablo-devils-brut.webp | [Dailyshot - 디아블로 데블스 브뤼](https://dailyshot.co/m/item/15450) | 2026-12-01 |
+| `kaze-no-mori-nanatsuyu-657` | 카제노모리 나나츠유 657 | ./assets/images/kaze-no-mori-nanatsuyu-657.webp | [Dailyshot - 카제노모리 나나츠유 657](https://dailyshot.co/m/item/33914) | 2026-12-01 |
+| `carmen-insigne-chardonnay` | 카르멘, 인시그네 샤르도네 | ./assets/images/carmen-insigne-chardonnay.webp | [Dailyshot - 카르멘, 인시그네 샤르도네](https://dailyshot.co/m/item/24271) | 2026-12-01 |
+| `andr-clouet-champagne-brut-ros-landers` | 앙드레 끌루에 상파뉴 브뤼 로제 랜더스 | ./assets/images/andr-clouet-champagne-brut-ros-landers.webp | [Dailyshot - 앙드레 끌루에 상파뉴 브뤼 로제 랜더스](https://dailyshot.co/m/item/31121) | 2026-12-01 |
+| `carmen-reserva-premier-merlot` | 카르멘 리제르바 프리미어 메를로 | ./assets/images/carmen-reserva-premier-merlot.webp | [Dailyshot - 카르멘 리제르바 프리미어 메를로](https://dailyshot.co/m/item/12378) | 2026-12-01 |
+| `bodegas-muga-reserva-selection-especial` | 보데가스 무가 리제르바 셀렉시옹 에스페시알 | ./assets/images/bodegas-muga-reserva-selection-especial.webp | [Dailyshot - 보데가스 무가 리제르바 셀렉시옹 에스페시알](https://dailyshot.co/m/item/8205) | 2026-12-01 |
+| `langpae-teukgok-t6-38` | 랑패특곡T6 38% 500ml | ./assets/images/langpae-teukgok-t6-38.webp | [Dailyshot - 랑패특곡T6 38% 500ml](https://dailyshot.co/m/item/31577) | 2026-12-01 |
+| `diablo-sauvignon-blanc` | 디아블로 소비뇽 블랑 | ./assets/images/diablo-sauvignon-blanc.webp | [Dailyshot - 디아블로 소비뇽 블랑](https://dailyshot.co/m/item/13698) | 2026-12-01 |
+| `diablo-red-blend` | 디아블로 레드 블렌드 | ./assets/images/diablo-red-blend.webp | [Dailyshot - 디아블로 레드 블렌드](https://dailyshot.co/m/item/11039) | 2026-12-01 |
+| `bodegas-muga-blanco` | 보데가스 무가 블랑코 | ./assets/images/bodegas-muga-blanco.webp | [Dailyshot - 보데가스 무가 블랑코](https://dailyshot.co/m/item/8629) | 2026-12-01 |
+| `protos-verdejo` | 프로토스 베르데호 | ./assets/images/protos-verdejo.webp | [Dailyshot - 프로토스 베르데호](https://dailyshot.co/m/item/5253) | 2026-12-01 |
+| `vega-sicilia-unico-reserva-especial` | 베가 시실리아 우니코 리제르바 에스페샬 | ./assets/images/vega-sicilia-unico-reserva-especial.webp | [Dailyshot - 베가 시실리아 우니코 리제르바 에스페샬](https://dailyshot.co/m/item/7722) | 2026-12-01 |
+| `whiskynavi-korean-seasonal-festival-chuseok-caol` | 위스키내비 한국세시 추석 쿨일라 2014 12년 | ./assets/images/whiskynavi-korean-seasonal-festival-chuseok-caol.webp | [Dailyshot - 위스키내비 한국세시 추석 쿨일라 2014 12년](https://dailyshot.co/m/item/39926) | 2026-12-01 |
+| `benoit-ente-bourgogne-aligote-antichtone` | 브누아 엉뜨 부르고뉴 알리고떼 안티슈톤 | ./assets/images/benoit-ente-bourgogne-aligote-antichtone.webp | [Dailyshot - 브누아 엉뜨 부르고뉴 알리고떼 안티슈톤](https://dailyshot.co/m/item/31655) | 2026-12-01 |
+| `arnaud-ente-bourgogne-chardonnay` | 아르노 엉뜨,부르고뉴 샤르도네 2018 | ./assets/images/arnaud-ente-bourgogne-chardonnay.webp | [Dailyshot - 아르노 엉뜨,부르고뉴 샤르도네 2018](https://dailyshot.co/m/item/34456) | 2026-12-01 |
+| `mollydooker-the-violinist-verdelho` | 몰리두커, 바이올리니스트 | ./assets/images/mollydooker-the-violinist-verdelho.webp | [Dailyshot - 몰리두커, 바이올리니스트](https://dailyshot.co/m/item/36880) | 2026-12-01 |
+| `molly-dooker-carnival-of-love-shiraz` | 몰리두커 카니발 오브 러브 쉬라즈 2021 | ./assets/images/molly-dooker-carnival-of-love-shiraz.webp | [Dailyshot - 몰리두커 카니발 오브 러브 쉬라즈 2021](https://dailyshot.co/m/item/38021) | 2026-12-01 |
+| `diablo-purple-malbec` | 디아블로 퍼플 말벡 | ./assets/images/diablo-purple-malbec.webp | [Dailyshot - 디아블로 퍼플 말벡](https://dailyshot.co/m/item/36940) | 2026-12-01 |
+| `benoit-ente-bourgogne-chardonnay-golden-jubilee` | 브누아 엉뜨 부르고뉴 샤르도네 골든 주빌레 | ./assets/images/benoit-ente-bourgogne-chardonnay-golden-jubilee.webp | [Dailyshot - 브누아 엉뜨 부르고뉴 샤르도네 골든 주빌레](https://dailyshot.co/m/item/37681) | 2026-12-01 |
+| `vina-vik-a-cabernet-sauvignon` | 비냐 빅 에이 까베르네 소비뇽 | ./assets/images/vina-vik-a-cabernet-sauvignon.webp | [Dailyshot - 비냐 빅 에이 까베르네 소비뇽](https://dailyshot.co/m/item/28999) | 2026-12-01 |
+| `mollydooker-the-maitre-d` | 몰리두커, 더 메이터 디 | ./assets/images/mollydooker-the-maitre-d.webp | [Dailyshot - 몰리두커, 더 메이터 디](https://dailyshot.co/m/item/13131) | 2026-12-01 |
+| `benoit-ente-puligny-montrachet` | 브누아 엉뜨, 퓔리니 몽라쉐 | ./assets/images/benoit-ente-puligny-montrachet.webp | [Dailyshot - 브누아 엉뜨, 퓔리니 몽라쉐](https://dailyshot.co/m/item/28326) | 2026-12-01 |
+| `lapostolle-cuvee-alexandre-carmenere` | 라포스톨, 뀌베 알렉상드르 까르미네르 | ./assets/images/lapostolle-cuvee-alexandre-carmenere.webp | [Dailyshot - 라포스톨, 뀌베 알렉상드르 까르미네르](https://dailyshot.co/m/item/12687) | 2026-12-01 |
+| `lapostolle-grand-selection-merlot` | 라포스톨 그랑 셀렉션 메를로 | ./assets/images/lapostolle-grand-selection-merlot.webp | [Dailyshot - 라포스톨 그랑 셀렉션 메를로](https://dailyshot.co/m/item/13214) | 2026-12-01 |
+| `whiskynavi-kim-chang-soo-choice-1` | 위스키내비 김창수 초이스 #1 아드모어 | ./assets/images/whiskynavi-kim-chang-soo-choice-1.webp | [Dailyshot - 위스키내비 김창수 초이스 #1 아드모어](https://dailyshot.co/m/item/7568) | 2026-12-01 |
+| `whiskynavi-korean-seasonal-festival-the-sixth` | 위스키내비 한국세시 유둣날 하이랜드 파크 2014 11년 | ./assets/images/whiskynavi-korean-seasonal-festival-the-sixth.webp | [Dailyshot - 위스키내비 한국세시 유둣날 하이랜드 파크 2014 11년](https://dailyshot.co/m/item/30385) | 2026-12-01 |
+| `lapostolle-grand-selection-carmenere` | 라포스톨, 그랑 셀렉션 까르미네르 | ./assets/images/lapostolle-grand-selection-carmenere.webp | [Dailyshot - 라포스톨, 그랑 셀렉션 까르미네르](https://dailyshot.co/m/item/17029) | 2026-12-01 |
+| `lapostolle-dalamel-cabernet-sauvignon` | 라포스톨, 달라멜 까베르네 소비뇽 | ./assets/images/lapostolle-dalamel-cabernet-sauvignon.webp | [Dailyshot - 라포스톨, 달라멜 까베르네 소비뇽](https://dailyshot.co/m/item/17030) | 2026-12-01 |
+| `casas-del-toqui-court-rollan-genus` | 까사 델 토키, 코트 롤란 제누스 까르미네르 시라 | ./assets/images/casas-del-toqui-court-rollan-genus.webp | [Dailyshot - 까사 델 토키, 코트 롤란 제누스 까르미네르 시라](https://dailyshot.co/m/item/14341) | 2026-12-01 |
+| `casas-del-toqui-court-rollan-mater` | 까사 델 토키, 코트 롤란 마터 까르미네르 | ./assets/images/casas-del-toqui-court-rollan-mater.webp | [Dailyshot - 까사 델 토키, 코트 롤란 마터 까르미네르](https://dailyshot.co/m/item/14241) | 2026-12-01 |
+| `disena-spumante-moscato-dolce` | 디세냐 스푸만테 모스카토 돌체 | ./assets/images/disena-spumante-moscato-dolce.webp | [Dailyshot - 디세냐 스푸만테 모스카토 돌체](https://dailyshot.co/m/item/36398) | 2026-12-01 |
+| `leeuwin-estate-prelude-vineyards-chardonnay` | 르윈 에스테이트, 프렐류드 빈야드 샤르도네 | ./assets/images/leeuwin-estate-prelude-vineyards-chardonnay.webp | [Dailyshot - 르윈 에스테이트, 프렐류드 빈야드 샤르도네](https://dailyshot.co/m/item/13602) | 2026-12-01 |
+| `molly-dooker-summer-of-69` | 몰리두커 썸머 오브 69 | ./assets/images/molly-dooker-summer-of-69.webp | [Dailyshot - 몰리두커 썸머 오브 69](https://dailyshot.co/m/item/31213) | 2026-12-01 |
+| `almaviva-epu` | 알미비바 에푸 | ./assets/images/almaviva-epu.webp | [Dailyshot - 알미비바 에푸](https://dailyshot.co/m/item/32045) | 2026-12-01 |
+| `juve-y-camps-reserva-de-la` | 후베 이 깜프스 레세르바 데 라 파밀리아 | ./assets/images/juve-y-camps-reserva-de-la.webp | [Dailyshot - 후베 이 깜프스 레세르바 데 라 파밀리아](https://dailyshot.co/m/item/39176) | 2026-12-01 |
+| `arnaud-ente-volnay-1er-santenots-du` | 아르노 엉뜨 볼네이 1er 상트로 뒤 밀리우 | ./assets/images/arnaud-ente-volnay-1er-santenots-du.webp | [Dailyshot - 아르노 엉뜨 볼네이 1er 상트로 뒤 밀리우](https://dailyshot.co/m/item/29600) | 2026-12-01 |
+| `faustino-1-gran-reserva` | 파우스티노 1세 그랑 리제르바 | ./assets/images/faustino-1-gran-reserva.webp | [Dailyshot - 파우스티노 1세 그랑 리제르바](https://dailyshot.co/m/item/4005) | 2026-12-01 |
+| `lapostolle-clos-apalta` | 라포스톨, 끌로 아팔타 | ./assets/images/lapostolle-clos-apalta.webp | [Dailyshot - 라포스톨, 끌로 아팔타](https://dailyshot.co/m/item/13145) | 2026-12-01 |
+| `jonata-fenix` | 호나타 페닉스 | ./assets/images/jonata-fenix.webp | [Dailyshot - 호나타 페닉스](https://dailyshot.co/m/item/30674) | 2026-12-01 |
+| `vina-vik` | 비냐 빅 | ./assets/images/vina-vik.webp | [Dailyshot - 비냐 빅](https://dailyshot.co/m/item/14166) | 2026-12-01 |
+| `benoit-ente-bourgogne-pinot-noir-mathilde` | 브누아 엉뜨 부르고뉴 피노 누아 마틸드 | ./assets/images/benoit-ente-bourgogne-pinot-noir-mathilde.webp | [Dailyshot - 브누아 엉뜨 부르고뉴 피노 누아 마틸드](https://dailyshot.co/m/item/32636) | 2026-12-01 |
+| `domaine-comte-senard-corton-grand-cru` | 도멘 콩트 세나르 코르통 그랑크뤼 모노폴 클로 데 메 | ./assets/images/domaine-comte-senard-corton-grand-cru.webp | [Dailyshot - 도멘 콩트 세나르 코르통 그랑크뤼 모노폴 클로 데 메](https://dailyshot.co/m/item/30005) | 2026-12-01 |
+| `molly-dooker-enchanted-path-shiraz-cabernet` | 몰리두커 엔찬티드 패스 쉬라즈 까베르네 2021 | ./assets/images/molly-dooker-enchanted-path-shiraz-cabernet.webp | [Dailyshot - 몰리두커 엔찬티드 패스 쉬라즈 까베르네 2021](https://dailyshot.co/m/item/38018) | 2026-12-01 |
+| `molly-dooker-velvet-glove-shiraz` | 몰리두커 벨벳 글러브 쉬라즈 2018 | ./assets/images/molly-dooker-velvet-glove-shiraz.webp | [Dailyshot - 몰리두커 벨벳 글러브 쉬라즈 2018](https://dailyshot.co/m/item/38019) | 2026-12-01 |
+| `domaine-comte-senard-ana-bourgogne-blanc` | 도멘 콩트 세나르 아나 부르고뉴 블랑 | ./assets/images/domaine-comte-senard-ana-bourgogne-blanc.webp | [Dailyshot - 도멘 콩트 세나르 아나 부르고뉴 블랑](https://dailyshot.co/m/item/22523) | 2026-12-01 |
+| `undurraga-brut` | 운두라가, 브뤼 | ./assets/images/undurraga-brut.webp | [Dailyshot - 운두라가, 브뤼](https://dailyshot.co/m/item/21596) | 2026-12-01 |
+| `juan-gil-bruto-monastrell` | 후안 길, 브루토 모나스트렐 | ./assets/images/juan-gil-bruto-monastrell.webp | [Dailyshot - 후안 길, 브루토 모나스트렐](https://dailyshot.co/m/item/25086) | 2026-12-01 |
+| `vega-sicilia-alion` | 베가 시실리아 알리온 2021 | ./assets/images/vega-sicilia-alion.webp | [Dailyshot - 베가 시실리아 알리온 2021](https://dailyshot.co/m/item/34517) | 2026-12-01 |
+| `vega-sicilia-pintia` | 베가 시실리아 핀티아 | ./assets/images/vega-sicilia-pintia.webp | [Dailyshot - 베가 시실리아 핀티아](https://dailyshot.co/m/item/34386) | 2026-12-01 |
+| `juan-gil-rosado` | 후안길 로사도 | ./assets/images/juan-gil-rosado.webp | [Dailyshot - 후안길 로사도](https://dailyshot.co/m/item/8630) | 2026-12-01 |
+| `juan-gil-blanco` | 후안길 블랑코 | ./assets/images/juan-gil-blanco.webp | [Dailyshot - 후안길 블랑코](https://dailyshot.co/m/item/7753) | 2026-12-01 |
+| `diablo-pinot-noir` | 디아블로 피노 누아 | ./assets/images/diablo-pinot-noir.webp | [Dailyshot - 디아블로 피노 누아](https://dailyshot.co/m/item/21306) | 2026-12-01 |
+| `san-pedro-9-lives-reserve-cabernet` | 산 페드로, 9 라이브스 리저브 까베르네 소비뇽 | ./assets/images/san-pedro-9-lives-reserve-cabernet.webp | [Dailyshot - 산 페드로, 9 라이브스 리저브 까베르네 소비뇽](https://dailyshot.co/m/item/17001) | 2026-12-01 |
+| `portie-tawny-reserva` | 포티 토니 리제르바 | ./assets/images/portie-tawny-reserva.webp | [Dailyshot - 포티 토니 리제르바](https://dailyshot.co/m/item/7123) | 2026-12-01 |
+| `penfolds-rawsons-retreat-private-release-chardonnay` | 펜폴즈 로손 리트리트 프라이빗 릴리즈 샤르도네 | ./assets/images/penfolds-rawsons-retreat-private-release-chardonnay.webp | [Dailyshot - 펜폴즈 로손 리트리트 프라이빗 릴리즈 샤르도네](https://dailyshot.co/m/item/27678) | 2026-12-01 |
+| `loa-portoa` | 로아 포르토 | ./assets/images/loa-portoa.webp | [Dailyshot - 로아 포르토](https://dailyshot.co/m/item/15180) | 2026-12-01 |
+| `portie-tawny-10` | 포티 토니 10년 | ./assets/images/portie-tawny-10.webp | [Dailyshot - 포티 토니 10년](https://dailyshot.co/m/item/10490) | 2026-12-01 |
+| `undurraga-th-sauvignon-blanc` | 운두라가 떼루아 헌터 소비뇽 블랑 | ./assets/images/undurraga-th-sauvignon-blanc.webp | [Dailyshot - 운두라가 떼루아 헌터 소비뇽 블랑](https://dailyshot.co/m/item/34213) | 2026-12-01 |
+| `portie-ruby-reserva-port` | 포티 루비 리제르바 포트 | ./assets/images/portie-ruby-reserva-port.webp | [Dailyshot - 포티 루비 리제르바 포트](https://dailyshot.co/m/item/21191) | 2026-12-01 |
+| `undurraga-sparkling-demi-sec` | 운두라가, 스파클링 드미 섹 | ./assets/images/undurraga-sparkling-demi-sec.webp | [Dailyshot - 운두라가, 스파클링 드미 섹](https://dailyshot.co/m/item/14150) | 2026-12-01 |
+| `zardetto-porta-monticano` | 자르데또 포르타 몬티카노 | ./assets/images/zardetto-porta-monticano.webp | [Dailyshot - 자르데또 포르타 몬티카노](https://dailyshot.co/m/item/16856) | 2026-12-01 |
+| `juan-gil-red-blend` | 후안길 레드 블렌드 | ./assets/images/juan-gil-red-blend.webp | [Dailyshot - 후안길 레드 블렌드](https://dailyshot.co/m/item/7768) | 2026-12-01 |
+| `mollydooker-gigglepot` | 몰리두커, 기글팟 | ./assets/images/mollydooker-gigglepot.webp | [Dailyshot - 몰리두커, 기글팟](https://dailyshot.co/m/item/9129) | 2026-12-01 |
+| `mollydooker-velvet-glove` | 몰리두커, 벨벳 글로브 | ./assets/images/mollydooker-velvet-glove.webp | [Dailyshot - 몰리두커, 벨벳 글로브](https://dailyshot.co/m/item/19775) | 2026-12-01 |
+| `san-pedro-gato-negro-cabernet-sauvignon` | 산 페드로, 가또 네그로 까베르네 소비뇽 | ./assets/images/san-pedro-gato-negro-cabernet-sauvignon.webp | [Dailyshot - 산 페드로, 가또 네그로 까베르네 소비뇽](https://dailyshot.co/m/item/16984) | 2026-12-01 |
+| `san-pedro-signature-carmenere` | 산 페드로, 시그니처 까르미네르 | ./assets/images/san-pedro-signature-carmenere.webp | [Dailyshot - 산 페드로, 시그니처 까르미네르](https://dailyshot.co/m/item/21588) | 2026-12-01 |
+| `lapostolle-la-parcelle-8` | 라포스톨 라 팔셀 8 2015 | ./assets/images/lapostolle-la-parcelle-8.webp | [Dailyshot - 라포스톨 라 팔셀 8 2015](https://dailyshot.co/m/item/17078) | 2026-12-01 |
+| `mollydooker-enchanted-path` | 몰리두커, 인챈티드 패스 | ./assets/images/mollydooker-enchanted-path.webp | [Dailyshot - 몰리두커, 인챈티드 패스](https://dailyshot.co/m/item/9130) | 2026-12-01 |
+| `lapostolle-grand-selection-cabernet-sauvignon` | 라포스톨 그랑 셀렉션 까베르네 소비뇽 | ./assets/images/lapostolle-grand-selection-cabernet-sauvignon.webp | [Dailyshot - 라포스톨 그랑 셀렉션 까베르네 소비뇽](https://dailyshot.co/m/item/12667) | 2026-12-01 |
+| `lapostolle-apalta` | 라포스톨 아팔타 | ./assets/images/lapostolle-apalta.webp | [Dailyshot - 라포스톨 아팔타](https://dailyshot.co/m/item/8234) | 2026-12-01 |
+| `kyeryong-paegilju-cheongja-horibyeong` | 계룡백일주 청자 호리병 | ./assets/images/kyeryong-paegilju-cheongja-horibyeong.webp | [Dailyshot - 계룡백일주 청자 호리병](https://dailyshot.co/m/item/32717) | 2026-12-01 |
+| `kyeryong-paegilju-baekhwa-myeongju` | 계룡 백일주 백화명주 | ./assets/images/kyeryong-paegilju-baekhwa-myeongju.webp | [Dailyshot - 계룡 백일주 백화명주](https://dailyshot.co/m/item/29511) | 2026-12-01 |
+| `faustino-art-collection-reserva` | 파우스티노 아트 컬렉션 리제르바 | ./assets/images/faustino-art-collection-reserva.webp | [Dailyshot - 파우스티노 아트 컬렉션 리제르바](https://dailyshot.co/m/item/36650) | 2026-12-01 |
+| `juan-gil-parcelas-selectas-petit-verdot` | 후안길 파르셀라스 셀렉따스 쁘띠 베르도 | ./assets/images/juan-gil-parcelas-selectas-petit-verdot.webp | [Dailyshot - 후안길 파르셀라스 셀렉따스 쁘띠 베르도](https://dailyshot.co/m/item/7767) | 2026-12-01 |
+| `yeongilman-soju-41` | 영일만 소주 41% | ./assets/images/yeongilman-soju-41.webp | [Dailyshot - 영일만 소주 41%](https://dailyshot.co/m/item/18908) | 2026-12-01 |
+| `benoit-ente-bourgogne-chardonnay` | 브누아 엉뜨 부르고뉴 샤르도네 | ./assets/images/benoit-ente-bourgogne-chardonnay.webp | [Dailyshot - 브누아 엉뜨 부르고뉴 샤르도네](https://dailyshot.co/m/item/30562) | 2026-12-01 |
+| `yeongilman-soju-51` | 영일만 소주 51% | ./assets/images/yeongilman-soju-51.webp | [Dailyshot - 영일만 소주 51%](https://dailyshot.co/m/item/23921) | 2026-12-01 |
+| `penfolds-rawsons-retreat-private-release-shiraz` | 펜폴즈 로손 리트리트 프라이빗 릴리즈 쉬라즈 까베르네 | ./assets/images/penfolds-rawsons-retreat-private-release-shiraz.webp | [Dailyshot - 펜폴즈 로손 리트리트 프라이빗 릴리즈 쉬라즈 까베르네](https://dailyshot.co/m/item/10623) | 2026-12-01 |
+| `vietti-barolo-cru-cerequio` | 비에티 바롤로 크뤼 체레퀴오 | ./assets/images/vietti-barolo-cru-cerequio.webp | [Dailyshot - 비에티 바롤로 크뤼 체레퀴오](https://dailyshot.co/m/item/39478) | 2026-12-01 |
+| `apothic-rose` | 아포틱 로제 | ./assets/images/apothic-rose.webp | [Dailyshot - 아포틱 로제](https://dailyshot.co/m/item/21341) | 2026-12-01 |
+| `apothic-inferno` | 아포틱 인페르노 | ./assets/images/apothic-inferno.webp | [Dailyshot - 아포틱 인페르노](https://dailyshot.co/m/item/28504) | 2026-12-01 |
+| `apothic-cabernet-sauvignon` | 아포틱, 까베르네 소비뇽 | ./assets/images/apothic-cabernet-sauvignon.webp | [Dailyshot - 아포틱, 까베르네 소비뇽](https://dailyshot.co/m/item/10941) | 2026-12-01 |
+| `apothic-red` | 아포틱 레드 | ./assets/images/apothic-red.webp | [Dailyshot - 아포틱 레드](https://dailyshot.co/m/item/11922) | 2026-12-01 |
+| `meiomi-cabernet-sauvignon` | 메이오미 까베르네 소비뇽 | ./assets/images/meiomi-cabernet-sauvignon.webp | [Dailyshot - 메이오미 까베르네 소비뇽](https://dailyshot.co/m/item/26966) | 2026-12-01 |
+| `meiomi-chardonnay` | 메이오미, 샤르도네 | ./assets/images/meiomi-chardonnay.webp | [Dailyshot - 메이오미, 샤르도네](https://dailyshot.co/m/item/12739) | 2026-12-01 |
+| `apothic-white` | 아포틱 화이트 | ./assets/images/apothic-white.webp | [Dailyshot - 아포틱 화이트](https://dailyshot.co/m/item/10942) | 2026-12-01 |
+| `josh-cellars-seaswept` | 조쉬 셀러스 씨스웹트 | ./assets/images/josh-cellars-seaswept.webp | [Dailyshot - 조쉬 셀러스 씨스웹트](https://dailyshot.co/m/item/23214) | 2026-12-01 |
+| `josh-cellars-chardonnay` | 조쉬 셀라스 조셉 칼 나파 샤르도네 | ./assets/images/josh-cellars-chardonnay.webp | [Dailyshot - 조쉬 셀라스 조셉 칼 나파 샤르도네](https://dailyshot.co/m/item/34244) | 2026-12-01 |
+| `beringer-napa-valley-cabernet-sauvignon-black` | 베린저 나파 밸리 까베르네 소비뇽 블랙 라벨 | ./assets/images/beringer-napa-valley-cabernet-sauvignon-black.webp | [Dailyshot - 베린저 나파 밸리 까베르네 소비뇽 블랙 라벨](https://dailyshot.co/m/item/18356) | 2026-12-01 |
+| `josh-cellars-sauvignon-blanc` | 조쉬 셀러스 소비뇽 블랑 | ./assets/images/josh-cellars-sauvignon-blanc.webp | [Dailyshot - 조쉬 셀러스 소비뇽 블랑](https://dailyshot.co/m/item/31108) | 2026-12-01 |
+| `josh-cellars-north-coast-reserve-cabernet` | 조쉬 셀러스 노스 코스트 리저브 까베르네 소비뇽 | ./assets/images/josh-cellars-north-coast-reserve-cabernet.webp | [Dailyshot - 조쉬 셀러스 노스 코스트 리저브 까베르네 소비뇽](https://dailyshot.co/m/item/5983) | 2026-12-01 |
+| `josh-cellars-north-coast-reserve-chardonnay` | 조쉬 셀러스 노스 코스트 리저브 샤르도네 | ./assets/images/josh-cellars-north-coast-reserve-chardonnay.webp | [Dailyshot - 조쉬 셀러스 노스 코스트 리저브 샤르도네](https://dailyshot.co/m/item/9244) | 2026-12-01 |
+| `josh-cellars-legacy-red-blend` | 조쉬 셀러스 레거시 레드 블렌드 | ./assets/images/josh-cellars-legacy-red-blend.webp | [Dailyshot - 조쉬 셀러스 레거시 레드 블렌드](https://dailyshot.co/m/item/9626) | 2026-12-01 |
+| `montes-taita` | 몬테스 타이타 | ./assets/images/montes-taita.webp | [Dailyshot - 몬테스 타이타](https://dailyshot.co/m/item/4382) | 2026-12-01 |
+| `montes-muse` | 몬테스 뮤즈 | ./assets/images/montes-muse.webp | [Dailyshot - 몬테스 뮤즈](https://dailyshot.co/m/item/34809) | 2026-12-01 |
+| `montes-wings` | 몬테스 윙스 | ./assets/images/montes-wings.webp | [Dailyshot - 몬테스 윙스](https://dailyshot.co/m/item/36332) | 2026-12-01 |
+| `montes-kepuche-carmenere` | 몬테스 케푸체 까르미네르 | ./assets/images/montes-kepuche-carmenere.webp | [Dailyshot - 몬테스 케푸체 까르미네르](https://dailyshot.co/m/item/36351) | 2026-12-01 |
+| `montes-folly-syrah` | 몬테스 폴리 시라 | ./assets/images/montes-folly-syrah.webp | [Dailyshot - 몬테스 폴리 시라](https://dailyshot.co/m/item/18649) | 2026-12-01 |
+| `montes-classic-malbec` | 몬테스 클래식 말벡 | ./assets/images/montes-classic-malbec.webp | [Dailyshot - 몬테스 클래식 말벡](https://dailyshot.co/m/item/26046) | 2026-12-01 |
+| `montes-classic-merlot` | 몬테스 클래식 메를로 | ./assets/images/montes-classic-merlot.webp | [Dailyshot - 몬테스 클래식 메를로](https://dailyshot.co/m/item/34807) | 2026-12-01 |
+| `concha-y-toro-gran-reserva-carmenere` | 콘차이토로 그란 리제르바 까르미네르 | ./assets/images/concha-y-toro-gran-reserva-carmenere.webp | [Dailyshot - 콘차이토로 그란 리제르바 까르미네르](https://dailyshot.co/m/item/34208) | 2026-12-01 |
+| `concha-y-toro-reservado-chardonnay` | 콘차 이 토로, 리제르바도 샤르도네 | ./assets/images/concha-y-toro-reservado-chardonnay.webp | [Dailyshot - 콘차 이 토로, 리제르바도 샤르도네](https://dailyshot.co/m/item/11073) | 2026-12-01 |
+| `concha-y-toro-pudu-sparkling` | 콘차 이 토로, 푸두 스파클링 | ./assets/images/concha-y-toro-pudu-sparkling.webp | [Dailyshot - 콘차 이 토로, 푸두 스파클링](https://dailyshot.co/m/item/11102) | 2026-12-01 |
+| `concha-y-toro-reservado-cabernet-sauvignon` | 콘차이 토로, 리제르바도 까베르네 소비뇽 | ./assets/images/concha-y-toro-reservado-cabernet-sauvignon.webp | [Dailyshot - 콘차이 토로, 리제르바도 까베르네 소비뇽](https://dailyshot.co/m/item/11074) | 2026-12-01 |
+| `bosio-piemonte-spumante` | 보시오 피에몬테 스푸만테 | ./assets/images/bosio-piemonte-spumante.webp | [Dailyshot - 보시오 피에몬테 스푸만테](https://dailyshot.co/m/item/18166) | 2026-12-01 |
+| `montes-alpha-black-label-chardonnay` | 몬테스 알파 블랙 라벨 샤르도네 | ./assets/images/montes-alpha-black-label-chardonnay.webp | [Dailyshot - 몬테스 알파 블랙 라벨 샤르도네](https://dailyshot.co/m/item/27253) | 2026-12-01 |
+| `jean-marc-boillot-macon-chardonnay` | 쟝 마크 부아요 마콩 샤르도네 | ./assets/images/jean-marc-boillot-macon-chardonnay.webp | [Dailyshot - 쟝 마크 부아요 마콩 샤르도네](https://dailyshot.co/m/item/28195) | 2026-12-01 |
+| `kilchoman-the-sister-casks-9` | 킬호만 시스터 캐스크 9년(653/2014) | ./assets/images/kilchoman-the-sister-casks-9.webp | [Dailyshot - 킬호만 시스터 캐스크 9년(653/2014)](https://dailyshot.co/m/item/23702) | 2026-12-01 |
+| `kilchoman-100-islay` | 킬호만 100% 아일라 | ./assets/images/kilchoman-100-islay.webp | [Dailyshot - 킬호만 100% 아일라](https://dailyshot.co/m/item/9185) | 2026-12-01 |
+| `kilchoman-coull-point` | 킬호만 쿨 포인트 | ./assets/images/kilchoman-coull-point.webp | [Dailyshot - 킬호만 쿨 포인트](https://dailyshot.co/m/item/29927) | 2026-12-01 |
+| `kilchoman-the-sister-casks-13` | 킬호만 시스터 캐스크 13년(478/2010) | ./assets/images/kilchoman-the-sister-casks-13.webp | [Dailyshot - 킬호만 시스터 캐스크 13년(478/2010)](https://dailyshot.co/m/item/23699) | 2026-12-01 |
+| `torres-vina-esmeralda-sparkling` | 토레스, 비냐 에스메랄다 스파클링 | ./assets/images/torres-vina-esmeralda-sparkling.webp | [Dailyshot - 토레스, 비냐 에스메랄다 스파클링](https://dailyshot.co/m/item/18230) | 2026-12-01 |
+| `kilchoman-genesis-malting-stage-2` | 킬호만 제네시스 몰팅 스테이지 2 | ./assets/images/kilchoman-genesis-malting-stage-2.webp | [Dailyshot - 킬호만 제네시스 몰팅 스테이지 2](https://dailyshot.co/m/item/13688) | 2026-12-01 |
+| `kilchoman-small-batch-fino-cask` | 킬호만 스몰 배치 피노 캐스크 | ./assets/images/kilchoman-small-batch-fino-cask.webp | [Dailyshot - 킬호만 스몰 배치 피노 캐스크](https://dailyshot.co/m/item/17043) | 2026-12-01 |
+| `gaja-camarcanda` | 가야 카마르칸다 | ./assets/images/gaja-camarcanda.webp | [Dailyshot - 가야 카마르칸다](https://dailyshot.co/m/item/39240) | 2026-12-01 |
+| `gaja-magari` | 가야, 마가리 | ./assets/images/gaja-magari.webp | [Dailyshot - 가야, 마가리](https://dailyshot.co/m/item/13085) | 2026-12-01 |
+| `ruffino-modus` | 루피노, 모두스 | ./assets/images/ruffino-modus.webp | [Dailyshot - 루피노, 모두스](https://dailyshot.co/m/item/16944) | 2026-12-01 |
+| `gaja-25` | 가야 25% | ./assets/images/gaja-25.webp | [Dailyshot - 가야 25%](https://dailyshot.co/m/item/15633) | 2026-12-01 |
+| `kilchoman-rockside-11` | 킬호만 락사이드 11년 | ./assets/images/kilchoman-rockside-11.webp | [Dailyshot - 킬호만 락사이드 11년](https://dailyshot.co/m/item/41876) | 2026-12-01 |
+| `kilchoman-casado` | 킬호만 카사도 | ./assets/images/kilchoman-casado.webp | [Dailyshot - 킬호만 카사도](https://dailyshot.co/m/item/9186) | 2026-12-01 |
+| `gaja-camarcanda-magari` | 가야 카마르칸다 마가리 375ml | ./assets/images/gaja-camarcanda-magari.webp | [Dailyshot - 가야 카마르칸다 마가리 375ml](https://dailyshot.co/m/item/37160) | 2026-12-01 |
+| `beringer-founders-estate-merlot` | 베린저, 파운더스 메를로 | ./assets/images/beringer-founders-estate-merlot.webp | [Dailyshot - 베린저, 파운더스 메를로](https://dailyshot.co/m/item/8461) | 2026-12-01 |
+| `beringer-napa-valley-merlot` | 베린저, 나파 밸리 메를로 | ./assets/images/beringer-napa-valley-merlot.webp | [Dailyshot - 베린저, 나파 밸리 메를로](https://dailyshot.co/m/item/16918) | 2026-12-01 |
+| `vecchia-torre-syrah-primitivo` | 베끼아 토레 시라 프리미티보 | ./assets/images/vecchia-torre-syrah-primitivo.webp | [Dailyshot - 베끼아 토레 시라 프리미티보](https://dailyshot.co/m/item/10749) | 2026-12-01 |
+| `beringer-founders-estate-pinot-noir` | 베린저 파운더스 피노 누아 | ./assets/images/beringer-founders-estate-pinot-noir.webp | [Dailyshot - 베린저 파운더스 피노 누아](https://dailyshot.co/m/item/34247) | 2026-12-01 |
+| `beringer-tunnel-of-elms-cabernet-sauvignon` | 베린저 터널 오브 엘름 까베르네 소비뇽 | ./assets/images/beringer-tunnel-of-elms-cabernet-sauvignon.webp | [Dailyshot - 베린저 터널 오브 엘름 까베르네 소비뇽](https://dailyshot.co/m/item/31212) | 2026-12-01 |
+| `beringer-bros-tequila-barrel-sauvignon-blanc` | 베린저, 브로스 데킬라 배럴 소비뇽 블랑 | ./assets/images/beringer-bros-tequila-barrel-sauvignon-blanc.webp | [Dailyshot - 베린저, 브로스 데킬라 배럴 소비뇽 블랑](https://dailyshot.co/m/item/12402) | 2026-12-01 |
+| `beringer-bros-bourbon-barrel-cahrdonnay` | 베린저, 브로스 버번 배럴 샤르도네 | ./assets/images/beringer-bros-bourbon-barrel-cahrdonnay.webp | [Dailyshot - 베린저, 브로스 버번 배럴 샤르도네](https://dailyshot.co/m/item/12486) | 2026-12-01 |
+| `miguel-torres-chile-cordillera-brut` | 미구엘 토레스 칠레, 코디렐라 브뤼 | ./assets/images/miguel-torres-chile-cordillera-brut.webp | [Dailyshot - 미구엘 토레스 칠레, 코디렐라 브뤼](https://dailyshot.co/m/item/18228) | 2026-12-01 |
+| `torres-celeste-crianza` | 토레스 셀레스테 크리안자 | ./assets/images/torres-celeste-crianza.webp | [Dailyshot - 토레스 셀레스테 크리안자](https://dailyshot.co/m/item/16890) | 2026-12-01 |
+| `torres-sangre-de-toro-original` | 토레스, 상그레 데 토로 오리지널 | ./assets/images/torres-sangre-de-toro-original.webp | [Dailyshot - 토레스, 상그레 데 토로 오리지널](https://dailyshot.co/m/item/11998) | 2026-12-01 |
+| `miguel-torres-chile-cordillera-chardonnay` | 미구엘 토레스 칠레, 코디렐라 샤르도네 | ./assets/images/miguel-torres-chile-cordillera-chardonnay.webp | [Dailyshot - 미구엘 토레스 칠레, 코디렐라 샤르도네](https://dailyshot.co/m/item/18227) | 2026-12-01 |
+| `torresella-cabernet-sauvignon` | 토레셀라 까베르네 소비뇽 | ./assets/images/torresella-cabernet-sauvignon.webp | [Dailyshot - 토레셀라 까베르네 소비뇽](https://dailyshot.co/m/item/32004) | 2026-12-01 |
+| `torresella-merlot` | 토레셀라 메를로 | ./assets/images/torresella-merlot.webp | [Dailyshot - 토레셀라 메를로](https://dailyshot.co/m/item/33120) | 2026-12-01 |
+| `miguel-torres-manso-de-velasco` | 미구엘 토레스, 만소 데 벨라스코 | ./assets/images/miguel-torres-manso-de-velasco.webp | [Dailyshot - 미구엘 토레스, 만소 데 벨라스코](https://dailyshot.co/m/item/13138) | 2026-12-01 |
+| `santa-carolina-premio-white-chile` | 산타 캐롤리나 프레미오 화이트 | ./assets/images/santa-carolina-premio-white-chile.webp | [Dailyshot - 산타 캐롤리나 프레미오 화이트](https://dailyshot.co/m/item/2713) | 2026-12-01 |
+| `torbreck-old-vines-gsm` | 토브렉, 올드 바인즈 GSM | ./assets/images/torbreck-old-vines-gsm.webp | [Dailyshot - 토브렉, 올드 바인즈 GSM](https://dailyshot.co/m/item/16857) | 2026-12-01 |
+| `torbreck-runrig` | 토브렉 런릭 2022 | ./assets/images/torbreck-runrig.webp | [Dailyshot - 토브렉 런릭 2022](https://dailyshot.co/m/item/33678) | 2026-12-01 |
+| `jacobs-creek-classic-shiraz-cabernet` | 제이콥스 크릭 클래식 쉬라즈 까베르네 | ./assets/images/jacobs-creek-classic-shiraz-cabernet.webp | [Dailyshot - 제이콥스 크릭 클래식 쉬라즈 까베르네](https://dailyshot.co/m/item/15680) | 2026-12-01 |
+| `torbreck-the-struie` | 토브렉 더 스트루이 | ./assets/images/torbreck-the-struie.webp | [Dailyshot - 토브렉 더 스트루이](https://dailyshot.co/m/item/19020) | 2026-12-01 |
+| `babich-black-label-pinot-noir` | 배비치 블랙 라벨 피노 누아 | ./assets/images/babich-black-label-pinot-noir.webp | [Dailyshot - 배비치 블랙 라벨 피노 누아](https://dailyshot.co/m/item/8664) | 2026-12-01 |
+| `torbreck-the-factor` | 토브렉 더 팩터 2021 | ./assets/images/torbreck-the-factor.webp | [Dailyshot - 토브렉 더 팩터 2021](https://dailyshot.co/m/item/35454) | 2026-12-01 |
+| `torbreck-cuvee-juveniles-gsm` | 토브렉 뀌베 쥬브나일스 GSM | ./assets/images/torbreck-cuvee-juveniles-gsm.webp | [Dailyshot - 토브렉 뀌베 쥬브나일스 GSM](https://dailyshot.co/m/item/39185) | 2026-12-01 |
+| `jacobs-creek-classic-cabernet-sauvignon` | 제이콥스 크릭 클래식 까베르네 소비뇽 | ./assets/images/jacobs-creek-classic-cabernet-sauvignon.webp | [Dailyshot - 제이콥스 크릭 클래식 까베르네 소비뇽](https://dailyshot.co/m/item/16138) | 2026-12-01 |
+| `jacobs-creek-double-barrel-chardonnay` | 제이콥스 크릭, 더블 배럴 샤르도네 | ./assets/images/jacobs-creek-double-barrel-chardonnay.webp | [Dailyshot - 제이콥스 크릭, 더블 배럴 샤르도네](https://dailyshot.co/m/item/16133) | 2026-12-01 |
+| `jacobs-creek-classic-pinot-noir` | 제이콥스 크릭 클래식 피노 누아 | ./assets/images/jacobs-creek-classic-pinot-noir.webp | [Dailyshot - 제이콥스 크릭 클래식 피노 누아](https://dailyshot.co/m/item/16143) | 2026-12-01 |
+| `jacobs-creek-reserve-cabernet-sauvignon` | 제이콥스 크릭, 리저브 까베르네 소비뇽 | ./assets/images/jacobs-creek-reserve-cabernet-sauvignon.webp | [Dailyshot - 제이콥스 크릭, 리저브 까베르네 소비뇽](https://dailyshot.co/m/item/16136) | 2026-12-01 |
+| `jacobs-creek-1847-cabernet-sauvignon` | 제이콥스 크릭, 1847 까베르네 소비뇽 | ./assets/images/jacobs-creek-1847-cabernet-sauvignon.webp | [Dailyshot - 제이콥스 크릭, 1847 까베르네 소비뇽](https://dailyshot.co/m/item/16130) | 2026-12-01 |
+| `jacobs-creek-1847-pinot-noir` | 제이콥스 크릭, 1847 피노누아 | ./assets/images/jacobs-creek-1847-pinot-noir.webp | [Dailyshot - 제이콥스 크릭, 1847 피노누아](https://dailyshot.co/m/item/16132) | 2026-12-01 |
+| `jacobs-creek-le-petit-rose` | 제이콥스 크릭, 르 쁘띠 로제 | ./assets/images/jacobs-creek-le-petit-rose.webp | [Dailyshot - 제이콥스 크릭, 르 쁘띠 로제](https://dailyshot.co/m/item/16135) | 2026-12-01 |
+| `billecart-salmon-inspiration-1818-brut` | 빌까르 살몽, 인스퍼레이션 1818 브뤼 | ./assets/images/billecart-salmon-inspiration-1818-brut.webp | [Dailyshot - 빌까르 살몽, 인스퍼레이션 1818 브뤼](https://dailyshot.co/m/item/24120) | 2026-12-01 |
+| `champagne-billecart-salmon-le-reserve` | 샴페인 빌까르 살몽 르 리저브 | ./assets/images/champagne-billecart-salmon-le-reserve.webp | [Dailyshot - 샴페인 빌까르 살몽 르 리저브](https://dailyshot.co/m/item/27685) | 2026-12-01 |
+| `champagne-billecart-salmon-brut-reserve` | 샴페인 빌까르 살몽 브뤼 리저브 | ./assets/images/champagne-billecart-salmon-brut-reserve.webp | [Dailyshot - 샴페인 빌까르 살몽 브뤼 리저브](https://dailyshot.co/m/item/28706) | 2026-12-01 |
+| `champagne-billecart-salmon-le-sous-bois` | 샴페인 빌까르 살몽 르 수 부아 | ./assets/images/champagne-billecart-salmon-le-sous-bois.webp | [Dailyshot - 샴페인 빌까르 살몽 르 수 부아](https://dailyshot.co/m/item/28714) | 2026-12-01 |
+| `champagne-billecart-salmon-elisabeth-salmon-brut` | 샴페인 빌까르 살몽 엘리자베스 살몽 브뤼 밀레짐 로제 | ./assets/images/champagne-billecart-salmon-elisabeth-salmon-brut.webp | [Dailyshot - 샴페인 빌까르 살몽 엘리자베스 살몽 브뤼 밀레짐 로제](https://dailyshot.co/m/item/28712) | 2026-12-01 |
+| `champagne-billecart-salmon-brut-clos-saint` | 샴페인 빌까르 살몽 브뤼 끌로 생 힐레르 2007 | ./assets/images/champagne-billecart-salmon-brut-clos-saint.webp | [Dailyshot - 샴페인 빌까르 살몽 브뤼 끌로 생 힐레르 2007](https://dailyshot.co/m/item/28713) | 2026-12-01 |
+| `champagne-billecart-salmon-nicolas-francois-brut` | 샴페인 빌까르 살몽 니콜라 프랑수아 브뤼 2012 | ./assets/images/champagne-billecart-salmon-nicolas-francois-brut.webp | [Dailyshot - 샴페인 빌까르 살몽 니콜라 프랑수아 브뤼 2012](https://dailyshot.co/m/item/28710) | 2026-12-01 |
+| `brancott-estate-marlborough-letter-t-pinot` | 브란콧 에스테이트, 말보로 레터 'T' 피노 누아 | ./assets/images/brancott-estate-marlborough-letter-t-pinot.webp | [Dailyshot - 브란콧 에스테이트, 말보로 레터 'T' 피노 누아](https://dailyshot.co/m/item/13553) | 2026-12-01 |
+| `brancott-estate-sparkling-sauvignon-blanc` | 브란콧 에스테이트, 스파클링 소비뇽 블랑 | ./assets/images/brancott-estate-sparkling-sauvignon-blanc.webp | [Dailyshot - 브란콧 에스테이트, 스파클링 소비뇽 블랑](https://dailyshot.co/m/item/32837) | 2026-12-01 |
+| `brancott-estate-flight-sauvignon-blanc` | 브란콧 에스테이트, 플라이트 소비뇽 블랑 | ./assets/images/brancott-estate-flight-sauvignon-blanc.webp | [Dailyshot - 브란콧 에스테이트, 플라이트 소비뇽 블랑](https://dailyshot.co/m/item/32839) | 2026-12-01 |
+| `brancott-estate-marlborough-letter-b-sauvignon` | 브란콧 에스테이트, 말보로 레터 'B' 소비뇽 블랑 | ./assets/images/brancott-estate-marlborough-letter-b-sauvignon.webp | [Dailyshot - 브란콧 에스테이트, 말보로 레터 'B' 소비뇽 블랑](https://dailyshot.co/m/item/13552) | 2026-12-01 |
+| `champagne-billecart-salmon-le-rose` | 샴페인 빌까르 살몽 르 로제 | ./assets/images/champagne-billecart-salmon-le-rose.webp | [Dailyshot - 샴페인 빌까르 살몽 르 로제](https://dailyshot.co/m/item/28717) | 2026-12-01 |
+| `billecart-salmon-brut-nature` | 빌까르 살몽 브뤼 나뚜르 | ./assets/images/billecart-salmon-brut-nature.webp | [Dailyshot - 빌까르 살몽 브뤼 나뚜르](https://dailyshot.co/m/item/8278) | 2026-12-01 |
+| `billecart-salmon-demi-sec` | 빌까르 살몽 드미 섹 | ./assets/images/billecart-salmon-demi-sec.webp | [Dailyshot - 빌까르 살몽 드미 섹](https://dailyshot.co/m/item/26001) | 2026-12-01 |
+| `catena-zapata-nicolas-catena-zapata` | 까테나 자파타, 니콜라스 까테나 자파타 | ./assets/images/catena-zapata-nicolas-catena-zapata.webp | [Dailyshot - 까테나 자파타, 니콜라스 까테나 자파타](https://dailyshot.co/m/item/18396) | 2026-12-01 |
+| `catena-zapata-catena-chardonnay` | 까테나 자파타 까테나 샤르도네 | ./assets/images/catena-zapata-catena-chardonnay.webp | [Dailyshot - 까테나 자파타 까테나 샤르도네](https://dailyshot.co/m/item/26351) | 2026-12-01 |
+| `1865-selected-blend-heritage-blend` | 1865 셀렉티드 블렌드 헤리티지 블렌드 | ./assets/images/1865-selected-blend-heritage-blend.webp | [Dailyshot - 1865 셀렉티드 블렌드 헤리티지 블렌드](https://dailyshot.co/m/item/20362) | 2026-12-01 |
+| `catena-zapata-catena-cabernet-sauvignon` | 까테나 자파타, 까테나 까베르네 소비뇽 | ./assets/images/catena-zapata-catena-cabernet-sauvignon.webp | [Dailyshot - 까테나 자파타, 까테나 까베르네 소비뇽](https://dailyshot.co/m/item/17721) | 2026-12-01 |
+| `catena-zapata-adrianna-vineyard-white-bones` | 까테나 자파타 아드리아나 화이트 본즈 샤르도네 | ./assets/images/catena-zapata-adrianna-vineyard-white-bones.webp | [Dailyshot - 까테나 자파타 아드리아나 화이트 본즈 샤르도네](https://dailyshot.co/m/item/39962) | 2026-12-01 |
+| `catena-zapata-alamos-torrontes` | 까테나 자파타 알라모스 토론테스 | ./assets/images/catena-zapata-alamos-torrontes.webp | [Dailyshot - 까테나 자파타 알라모스 토론테스](https://dailyshot.co/m/item/26355) | 2026-12-01 |
+| `catena-zapata-catena-alta-cabernet-sauvignon` | 까테나 자파타 까테나 알타 까베르네 소비뇽 | ./assets/images/catena-zapata-catena-alta-cabernet-sauvignon.webp | [Dailyshot - 까테나 자파타 까테나 알타 까베르네 소비뇽](https://dailyshot.co/m/item/26740) | 2026-12-01 |
+| `1865-master-blend` | 1865 마스터 블렌드 | ./assets/images/1865-master-blend.webp | [Dailyshot - 1865 마스터 블렌드](https://dailyshot.co/m/item/22051) | 2026-12-01 |
+| `santa-carolina-reserva-de-familia-cabernet` | 산타 캐롤리나, 리제르바 드 파밀리아 까베르네 소비뇽 | ./assets/images/santa-carolina-reserva-de-familia-cabernet.webp | [Dailyshot - 산타 캐롤리나, 리제르바 드 파밀리아 까베르네 소비뇽](https://dailyshot.co/m/item/21580) | 2026-12-01 |
+| `santa-carolina-reserva-de-familia-carmenere` | 산타 캐롤리나, 리제르바 드 파밀리아 까르미네르 | ./assets/images/santa-carolina-reserva-de-familia-carmenere.webp | [Dailyshot - 산타 캐롤리나, 리제르바 드 파밀리아 까르미네르](https://dailyshot.co/m/item/21581) | 2026-12-01 |
+| `1865-cabernet-sauvignon` | 1865 까베르네 소비뇽 | ./assets/images/1865-cabernet-sauvignon.webp | [Dailyshot - 1865 까베르네 소비뇽](https://dailyshot.co/m/item/4073) | 2026-12-01 |
+| `1865-voyager-collection-20-vine` | 1865 보이저 콜렉션 20년 바인 | ./assets/images/1865-voyager-collection-20-vine.webp | [Dailyshot - 1865 보이저 콜렉션 20년 바인](https://dailyshot.co/m/item/35359) | 2026-12-01 |
+| `1865-voyager-collection-40-vine` | 1865 보이저 콜렉션 40년 바인 | ./assets/images/1865-voyager-collection-40-vine.webp | [Dailyshot - 1865 보이저 콜렉션 40년 바인](https://dailyshot.co/m/item/35360) | 2026-12-01 |
+| `1865-selected-vineyard-chardonnay` | 1865 셀렉티드 빈야드 샤르도네 | ./assets/images/1865-selected-vineyard-chardonnay.webp | [Dailyshot - 1865 셀렉티드 빈야드 샤르도네](https://dailyshot.co/m/item/21582) | 2026-12-01 |
+| `jacobs-creek-classic-riesling` | 제이콥스 크릭 클래식 리슬링 | ./assets/images/jacobs-creek-classic-riesling.webp | [Dailyshot - 제이콥스 크릭 클래식 리슬링](https://dailyshot.co/m/item/16142) | 2026-12-01 |
+| `jacobs-creek-reserve-chardonnay` | 제이콥스 크릭, 리저브 샤르도네 | ./assets/images/jacobs-creek-reserve-chardonnay.webp | [Dailyshot - 제이콥스 크릭, 리저브 샤르도네](https://dailyshot.co/m/item/16144) | 2026-12-01 |
+| `jacobs-creek-classic-moscato` | 제이콥스 크릭 클래식 모스카토 | ./assets/images/jacobs-creek-classic-moscato.webp | [Dailyshot - 제이콥스 크릭 클래식 모스카토](https://dailyshot.co/m/item/16841) | 2026-12-01 |
+| `jacobs-creek-classic-merlot` | 제이콥스 크릭 클래식 메를로 | ./assets/images/jacobs-creek-classic-merlot.webp | [Dailyshot - 제이콥스 크릭 클래식 메를로](https://dailyshot.co/m/item/16139) | 2026-12-01 |
+| `jacobs-creek-sparkling-rose` | 제이콥스 크릭, 스파클링 로제 | ./assets/images/jacobs-creek-sparkling-rose.webp | [Dailyshot - 제이콥스 크릭, 스파클링 로제](https://dailyshot.co/m/item/9170) | 2026-12-01 |
+| `jacobs-creek-1847-shiraz` | 제이콥스 크릭, 1847 쉬라즈 | ./assets/images/jacobs-creek-1847-shiraz.webp | [Dailyshot - 제이콥스 크릭, 1847 쉬라즈](https://dailyshot.co/m/item/13515) | 2026-12-01 |
+| `jacobs-creek-reserve-shiraz` | 제이콥스 크릭, 리저브 쉬라즈 | ./assets/images/jacobs-creek-reserve-shiraz.webp | [Dailyshot - 제이콥스 크릭, 리저브 쉬라즈](https://dailyshot.co/m/item/16137) | 2026-12-01 |
+| `norton-privada` | 노통 프리바다 | ./assets/images/norton-privada.webp | [Dailyshot - 노통 프리바다](https://dailyshot.co/m/item/11937) | 2026-12-01 |
+| `catena-zapata-adrianna-vineyard-fortuna-terrae` | 까테나 자파타 아드리아나 포르투나 테라에 말벡 | ./assets/images/catena-zapata-adrianna-vineyard-fortuna-terrae.webp | [Dailyshot - 까테나 자파타 아드리아나 포르투나 테라에 말벡](https://dailyshot.co/m/item/39953) | 2026-12-01 |
+| `catena-zapata-adrianna-vineyard-white-stones` | 까테나 자파타 아드리아나 화이트 스톤즈 샤르도네 | ./assets/images/catena-zapata-adrianna-vineyard-white-stones.webp | [Dailyshot - 까테나 자파타 아드리아나 화이트 스톤즈 샤르도네](https://dailyshot.co/m/item/39961) | 2026-12-01 |
+| `norton-barrel-select-malbec` | 노통 배럴 셀렉트 말벡 | ./assets/images/norton-barrel-select-malbec.webp | [Dailyshot - 노통 배럴 셀렉트 말벡](https://dailyshot.co/m/item/29383) | 2026-12-01 |
+| `yellow-tail-shiraz-reserve` | 옐로우 테일 쉬라즈 리저브 | ./assets/images/yellow-tail-shiraz-reserve.webp | [Dailyshot - 옐로우 테일 쉬라즈 리저브](https://dailyshot.co/m/item/29118) | 2026-12-01 |
+| `yellow-tail-moscato` | 옐로우 테일, 모스카토 | ./assets/images/yellow-tail-moscato.webp | [Dailyshot - 옐로우 테일, 모스카토](https://dailyshot.co/m/item/21594) | 2026-12-01 |
+| `trivento-tribu-malbec` | 트리벤토, 트리부 말벡 | ./assets/images/trivento-tribu-malbec.webp | [Dailyshot - 트리벤토, 트리부 말벡](https://dailyshot.co/m/item/27752) | 2026-12-01 |
+| `lecole-no-41-columbia-valley-cabernet` | 레꼴 넘버 41 콜롬비아 밸리 까베르네 소비뇽 | ./assets/images/lecole-no-41-columbia-valley-cabernet.webp | [Dailyshot - 레꼴 넘버 41 콜롬비아 밸리 까베르네 소비뇽](https://dailyshot.co/m/item/28739) | 2026-12-01 |
+| `chateau-ste-michelle-columbia-valley-sauvignon` | 샤또 생 미쉘 콜롬비아 밸리 소비뇽 블랑 | ./assets/images/chateau-ste-michelle-columbia-valley-sauvignon.webp | [Dailyshot - 샤또 생 미쉘 콜롬비아 밸리 소비뇽 블랑](https://dailyshot.co/m/item/37957) | 2026-12-01 |
+| `chateau-ste-michelle-columbia-valley-merlot` | 샤또 생 미셸, 콜롬비아 밸리 메를로 | ./assets/images/chateau-ste-michelle-columbia-valley-merlot.webp | [Dailyshot - 샤또 생 미셸, 콜롬비아 밸리 메를로](https://dailyshot.co/m/item/16898) | 2026-12-01 |
+| `chateau-ste-michelle-columbia-valley-cabernet` | 샤또 생 미셸 콜롬비아 밸리 까베르네 소비뇽 | ./assets/images/chateau-ste-michelle-columbia-valley-cabernet.webp | [Dailyshot - 샤또 생 미셸 콜롬비아 밸리 까베르네 소비뇽](https://dailyshot.co/m/item/26513) | 2026-12-01 |
+| `chris-ringland-barossa-shiraz` | 크리스 링랜드 바로사 쉬라즈 | ./assets/images/chris-ringland-barossa-shiraz.webp | [Dailyshot - 크리스 링랜드 바로사 쉬라즈](https://dailyshot.co/m/item/16318) | 2026-12-01 |
+| `smallfry-joven-barossa` | 스몰프라이 바로사 호벤 | ./assets/images/smallfry-joven-barossa.webp | [Dailyshot - 스몰프라이 바로사 호벤](https://dailyshot.co/m/item/13588) | 2026-12-01 |
+| `yalumba-barossa-shiraz` | 얄룸바 바로사 쉬라즈 | ./assets/images/yalumba-barossa-shiraz.webp | [Dailyshot - 얄룸바 바로사 쉬라즈](https://dailyshot.co/m/item/26064) | 2026-12-01 |
+| `a-to-z-oregon-bubbles-rose` | 에이 투 지 오레곤 버블스 로제 | ./assets/images/a-to-z-oregon-bubbles-rose.webp | [Dailyshot - 에이 투 지 오레곤 버블스 로제](https://dailyshot.co/m/item/5528) | 2026-12-01 |
+| `a-to-z-oregon-pinot-noir` | 에이 투 지, 오리건 피노 누아 | ./assets/images/a-to-z-oregon-pinot-noir.webp | [Dailyshot - 에이 투 지, 오리건 피노 누아](https://dailyshot.co/m/item/21375) | 2026-12-01 |
+| `a-to-z-oregon-chardonnay` | 에이 투 지 오리건 샤르도네 | ./assets/images/a-to-z-oregon-chardonnay.webp | [Dailyshot - 에이 투 지 오리건 샤르도네](https://dailyshot.co/m/item/10936) | 2026-12-01 |
+| `lecole-no-41-columbia-valley-merlot` | 레꼴 넘버 41 콜롬비아 벨리 메를로 | ./assets/images/lecole-no-41-columbia-valley-merlot.webp | [Dailyshot - 레꼴 넘버 41 콜롬비아 벨리 메를로](https://dailyshot.co/m/item/28758) | 2026-12-01 |
+| `lecole-no-41-columbia-valley-syrah` | 레꼴 넘버 41 콜럼비아 밸리 시라 | ./assets/images/lecole-no-41-columbia-valley-syrah.webp | [Dailyshot - 레꼴 넘버 41 콜럼비아 밸리 시라](https://dailyshot.co/m/item/28740) | 2026-12-01 |
+| `lecole-no-41-columbia-valley-chardonnay` | 레꼴 넘버 41 콜럼비아 밸리 샤르도네 | ./assets/images/lecole-no-41-columbia-valley-chardonnay.webp | [Dailyshot - 레꼴 넘버 41 콜럼비아 밸리 샤르도네](https://dailyshot.co/m/item/28741) | 2026-12-01 |
+| `lecole-no-41-columbia-valley-semillon` | 레꼴 넘버 41 콜럼비아 밸리 세미용 | ./assets/images/lecole-no-41-columbia-valley-semillon.webp | [Dailyshot - 레꼴 넘버 41 콜럼비아 밸리 세미용](https://dailyshot.co/m/item/28742) | 2026-12-01 |
+| `pianissimo-marlborough-sauvignon-blanc` | 피아니시모 말보로 소비뇽 블랑 | ./assets/images/pianissimo-marlborough-sauvignon-blanc.webp | [Dailyshot - 피아니시모 말보로 소비뇽 블랑](https://dailyshot.co/m/item/39695) | 2026-12-01 |
+| `loveblock-marlborough-tee-sauvignon-blanc` | 러브블록 말보로 티 소비뇽 블랑 | ./assets/images/loveblock-marlborough-tee-sauvignon-blanc.webp | [Dailyshot - 러브블록 말보로 티 소비뇽 블랑](https://dailyshot.co/m/item/5985) | 2026-12-01 |
+| `matt-wenk-mclaren-vale-shiraz` | 맷 웽크, 맥라렌 베일 쉬라즈 | ./assets/images/matt-wenk-mclaren-vale-shiraz.webp | [Dailyshot - 맷 웽크, 맥라렌 베일 쉬라즈](https://dailyshot.co/m/item/16412) | 2026-12-01 |
+| `tohu-marlborough-pinot-noir` | 토후 말보로 피노 누아 | ./assets/images/tohu-marlborough-pinot-noir.webp | [Dailyshot - 토후 말보로 피노 누아](https://dailyshot.co/m/item/28251) | 2026-12-01 |
+| `vi-a-maipo-classic-sauvignon-blanc` | 비냐 마이포 클래식 소비뇽 블랑 | ./assets/images/vi-a-maipo-classic-sauvignon-blanc.webp | [Dailyshot - 비냐 마이포 클래식 소비뇽 블랑](https://dailyshot.co/m/item/20992) | 2026-12-01 |
+| `falconhead-marlborough-sauvignon-blanc` | 팔콘헤드 말보로 소비뇽 블랑 | ./assets/images/falconhead-marlborough-sauvignon-blanc.webp | [Dailyshot - 팔콘헤드 말보로 소비뇽 블랑](https://dailyshot.co/m/item/14336) | 2026-12-01 |
+| `marlborough-vines-sauvignon-blanc` | 말보로 바인즈 소비뇽 블랑 | ./assets/images/marlborough-vines-sauvignon-blanc.webp | [Dailyshot - 말보로 바인즈 소비뇽 블랑](https://dailyshot.co/m/item/18335) | 2026-12-01 |
+| `chappy-bros-sinonymus-barossa-shiraz` | 채피브로스 시노니무스 바로사 쉬라즈 | ./assets/images/chappy-bros-sinonymus-barossa-shiraz.webp | [Dailyshot - 채피브로스 시노니무스 바로사 쉬라즈](https://dailyshot.co/m/item/31184) | 2026-12-01 |
+| `grant-burgess-meshach-barossa-shiraz` | 그랜트 버지 미샥 바로사 쉬라즈 | ./assets/images/grant-burgess-meshach-barossa-shiraz.webp | [Dailyshot - 그랜트 버지 미샥 바로사 쉬라즈](https://dailyshot.co/m/item/31246) | 2026-12-01 |
+| `3-rings-barossa-valley-shiraz` | 쓰리 링스 바로사 밸리 쉬라즈 | ./assets/images/3-rings-barossa-valley-shiraz.webp | [Dailyshot - 쓰리 링스 바로사 밸리 쉬라즈](https://dailyshot.co/m/item/37239) | 2026-12-01 |
+| `grant-burge-miamba-barossa-shiraz` | 그랜트 버지 미암바 바로사 쉬라즈 | ./assets/images/grant-burge-miamba-barossa-shiraz.webp | [Dailyshot - 그랜트 버지 미암바 바로사 쉬라즈](https://dailyshot.co/m/item/12061) | 2026-12-01 |
+| `crimson-monster-mclaren-vale-shiraz` | 크림슨 몬스터 맥라렌 베일 쉬라즈 | ./assets/images/crimson-monster-mclaren-vale-shiraz.webp | [Dailyshot - 크림슨 몬스터 맥라렌 베일 쉬라즈](https://dailyshot.co/m/item/26800) | 2026-12-01 |
+| `hewitson-le-secateur-barossa-valley-shiraz` | 휴잇슨 레 세카투르 바로사밸리 쉬라즈 | ./assets/images/hewitson-le-secateur-barossa-valley-shiraz.webp | [Dailyshot - 휴잇슨 레 세카투르 바로사밸리 쉬라즈](https://dailyshot.co/m/item/33937) | 2026-12-01 |
+| `chris-ringland-north-barossa-shiraz` | 크리스 링랜드 노스 바로사 쉬라즈 2018 | ./assets/images/chris-ringland-north-barossa-shiraz.webp | [Dailyshot - 크리스 링랜드 노스 바로사 쉬라즈 2018](https://dailyshot.co/m/item/38023) | 2026-12-01 |
+| `cakebread-napa-valley-merlot` | 케익브레드 나파 밸리 메를로 | ./assets/images/cakebread-napa-valley-merlot.webp | [Dailyshot - 케익브레드 나파 밸리 메를로](https://dailyshot.co/m/item/28039) | 2026-12-01 |
+| `duckhorn-discussion-napa-valley` | 덕혼 디스커션 나파 밸리 | ./assets/images/duckhorn-discussion-napa-valley.webp | [Dailyshot - 덕혼 디스커션 나파 밸리](https://dailyshot.co/m/item/34715) | 2026-12-01 |
+| `larkmead-firebelle-napa-valley` | 라크미드 파이어벨 나파 밸리 | ./assets/images/larkmead-firebelle-napa-valley.webp | [Dailyshot - 라크미드 파이어벨 나파 밸리](https://dailyshot.co/m/item/39285) | 2026-12-01 |
+| `sonoma-cutrer-les-pierres-chardonnay` | 소노마-커트러 레 피에르 샤르도네 | ./assets/images/sonoma-cutrer-les-pierres-chardonnay.webp | [Dailyshot - 소노마-커트러 레 피에르 샤르도네](https://dailyshot.co/m/item/39641) | 2026-12-01 |
+| `amici-sonoma-coast-chardonnay` | 아미치 소노마 코스트 샤르도네 | ./assets/images/amici-sonoma-coast-chardonnay.webp | [Dailyshot - 아미치 소노마 코스트 샤르도네](https://dailyshot.co/m/item/18366) | 2026-12-01 |
+| `vivier-chardonnay-sonoma-coast` | 비비에 샤르도네 소노마 코스트 | ./assets/images/vivier-chardonnay-sonoma-coast.webp | [Dailyshot - 비비에 샤르도네 소노마 코스트](https://dailyshot.co/m/item/31475) | 2026-12-01 |
+| `elyse-sonoma-chardonnay` | 엘리즈 소노마 샤르도네 | ./assets/images/elyse-sonoma-chardonnay.webp | [Dailyshot - 엘리즈 소노마 샤르도네](https://dailyshot.co/m/item/28997) | 2026-12-01 |
+| `la-rioja-alta-torre-de-o` | 라 리오하 알타 토레 드 오나 리제르바 | ./assets/images/la-rioja-alta-torre-de-o.webp | [Dailyshot - 라 리오하 알타 토레 드 오나 리제르바](https://dailyshot.co/m/item/17365) | 2026-12-01 |
+| `la-rioja-alta-finca-san-mart` | 라 리오하 알타 핀카 산 마르틴 크리안자 | ./assets/images/la-rioja-alta-finca-san-mart.webp | [Dailyshot - 라 리오하 알타 핀카 산 마르틴 크리안자](https://dailyshot.co/m/item/18684) | 2026-12-01 |
+| `la-rioja-alta-gran-reserva-890` | 라 리오하 알타 그랑 리제르바 890 | ./assets/images/la-rioja-alta-gran-reserva-890.webp | [Dailyshot - 라 리오하 알타 그랑 리제르바 890](https://dailyshot.co/m/item/12276) | 2026-12-01 |
+| `la-rioja-alta-pazo-de-seoane` | 라 리오하 알타 빠죠 데 세오안 로살 | ./assets/images/la-rioja-alta-pazo-de-seoane.webp | [Dailyshot - 라 리오하 알타 빠죠 데 세오안 로살](https://dailyshot.co/m/item/5257) | 2026-12-01 |
+| `ulysses-napa-valley` | 율리시스 나파 밸리 2019 | ./assets/images/ulysses-napa-valley.webp | [Dailyshot - 율리시스 나파 밸리 2019](https://dailyshot.co/m/item/39479) | 2026-12-01 |
+| `tamaral-ribera-del-duero-reserva` | 타마랄, 리베라 델 듀에로 리제르바 | ./assets/images/tamaral-ribera-del-duero-reserva.webp | [Dailyshot - 타마랄, 리베라 델 듀에로 리제르바](https://dailyshot.co/m/item/16616) | 2026-12-01 |
+| `riojana-bonarda-malbec` | 리오하나 보나르다 말벡 | ./assets/images/riojana-bonarda-malbec.webp | [Dailyshot - 리오하나 보나르다 말벡](https://dailyshot.co/m/item/39467) | 2026-12-01 |
+| `wine-spots-sonoma-coast-pinot-noir` | 와인 스팟스, 소노마 코스트 피노 누아 | ./assets/images/wine-spots-sonoma-coast-pinot-noir.webp | [Dailyshot - 와인 스팟스, 소노마 코스트 피노 누아](https://dailyshot.co/m/item/14354) | 2026-12-01 |
+| `chalk-hill-sonoma-coast-pinot-noir` | 초크 힐, 소노마 코스트 피노 누아 | ./assets/images/chalk-hill-sonoma-coast-pinot-noir.webp | [Dailyshot - 초크 힐, 소노마 코스트 피노 누아](https://dailyshot.co/m/item/19915) | 2026-12-01 |
+| `la-crema-sonoma-coast-pinot-noir` | 라 크레마 소노마 코스트 피노 누아 | ./assets/images/la-crema-sonoma-coast-pinot-noir.webp | [Dailyshot - 라 크레마 소노마 코스트 피노 누아](https://dailyshot.co/m/item/20340) | 2026-12-01 |
+| `broadside-paso-robles-cabernet-sauvignon` | 브로드사이드, 파소 로블스 까베르네 소비뇽 | ./assets/images/broadside-paso-robles-cabernet-sauvignon.webp | [Dailyshot - 브로드사이드, 파소 로블스 까베르네 소비뇽](https://dailyshot.co/m/item/18850) | 2026-12-01 |
+| `dough-oregon-pinot-noir` | 도우, 오리건 피노 누아 | ./assets/images/dough-oregon-pinot-noir.webp | [Dailyshot - 도우, 오리건 피노 누아](https://dailyshot.co/m/item/4854) | 2026-12-01 |
+| `broadside-santa-margarita-ranch-paso-robles` | 브로드 사이드 산타 마가리타 랜치 파소 로블스 까베르네 소비뇽 | ./assets/images/broadside-santa-margarita-ranch-paso-robles.webp | [Dailyshot - 브로드 사이드 산타 마가리타 랜치 파소 로블스 까베르네 소비뇽](https://dailyshot.co/m/item/24186) | 2026-12-01 |
+| `broadside-margarita-vineyard-paso-robles-merlot` | 브로드사이드, 마가리타 빈야드 파소 로블스 메를로 | ./assets/images/broadside-margarita-vineyard-paso-robles-merlot.webp | [Dailyshot - 브로드사이드, 마가리타 빈야드 파소 로블스 메를로](https://dailyshot.co/m/item/18851) | 2026-12-01 |
+| `duckhorn-postmark-sonoma-county-chardonnay` | 덕혼 포스트마크 샤르도네 | ./assets/images/duckhorn-postmark-sonoma-county-chardonnay.webp | [Dailyshot - 덕혼 포스트마크 샤르도네](https://dailyshot.co/m/item/26061) | 2026-12-01 |
+| `kistler-sonoma-coast-pinot-noir` | 키슬러 소노마 코스트 피노 누아 | ./assets/images/kistler-sonoma-coast-pinot-noir.webp | [Dailyshot - 키슬러 소노마 코스트 피노 누아](https://dailyshot.co/m/item/29112) | 2026-12-01 |
+| `flowers-sonoma-coast-pinot-noir` | 플라워스 소노마 코스트 피노 누아 | ./assets/images/flowers-sonoma-coast-pinot-noir.webp | [Dailyshot - 플라워스 소노마 코스트 피노 누아](https://dailyshot.co/m/item/39643) | 2026-12-01 |
+| `glenmorangie-25-sonoma-cutrer-reserve` | 글렌모렌지 25년 소노마-커트러 리저브 | ./assets/images/glenmorangie-25-sonoma-cutrer-reserve.webp | [Dailyshot - 글렌모렌지 25년 소노마-커트러 리저브](https://dailyshot.co/m/item/23370) | 2026-12-01 |
+| `duckhorn-decoy-limited-sonoma-coast-chardonnay` | 덕혼 디코이 리미티드 소노마 코스트 샤르도네 | ./assets/images/duckhorn-decoy-limited-sonoma-coast-chardonnay.webp | [Dailyshot - 덕혼 디코이 리미티드 소노마 코스트 샤르도네](https://dailyshot.co/m/item/30671) | 2026-12-01 |
+| `kosta-browne-sonoma-coast-pinot-noir` | 코스타 브라운 소노마 코스트 피노 누아 | ./assets/images/kosta-browne-sonoma-coast-pinot-noir.webp | [Dailyshot - 코스타 브라운 소노마 코스트 피노 누아](https://dailyshot.co/m/item/34713) | 2026-12-01 |
+| `chalk-hill-sonoma-coast-chardonnay` | 초크 힐, 소노마 코스트 샤르도네 | ./assets/images/chalk-hill-sonoma-coast-chardonnay.webp | [Dailyshot - 초크 힐, 소노마 코스트 샤르도네](https://dailyshot.co/m/item/19914) | 2026-12-01 |
+| `vina-maipo-bi-varietal-cabernet-sauvignon` | 비냐 마이포 바이 버라이어탈 까베르네 메를로 | ./assets/images/vina-maipo-bi-varietal-cabernet-sauvignon.webp | [Dailyshot - 비냐 마이포 바이 버라이어탈 까베르네 메를로](https://dailyshot.co/m/item/4023) | 2026-12-01 |
+| `m-chapoutier-marius-blanc` | 엠 샤푸티에, 마리우스 블랑 | ./assets/images/m-chapoutier-marius-blanc.webp | [Dailyshot - 엠 샤푸티에, 마리우스 블랑](https://dailyshot.co/m/item/7872) | 2026-12-01 |
+| `m-chapoutier-vaqueras` | 엠 샤푸티에, 바케라스 | ./assets/images/m-chapoutier-vaqueras.webp | [Dailyshot - 엠 샤푸티에, 바케라스](https://dailyshot.co/m/item/21566) | 2026-12-01 |
+| `domaine-drouhin-laroze-gevrey-chambertin-1er` | 도멘 드루앙 라로즈, 쥬브레 샹베르땅 프리미에 크뤼 라보 쌩 자끄 | ./assets/images/domaine-drouhin-laroze-gevrey-chambertin-1er.webp | [Dailyshot - 도멘 드루앙 라로즈, 쥬브레 샹베르땅 프리미에 크뤼 라보 쌩 자끄](https://dailyshot.co/m/item/17352) | 2026-12-01 |
+| `m-chapoutier-cotes-du-roussillon-villages` | 엠 샤푸티에 꼬뜨 뒤 루시옹 빌라쥐 | ./assets/images/m-chapoutier-cotes-du-roussillon-villages.webp | [Dailyshot - 엠 샤푸티에 꼬뜨 뒤 루시옹 빌라쥐](https://dailyshot.co/m/item/26352) | 2026-12-01 |
+| `antinori-villa-antinori-bianco` | 안티노리, 빌라 안티노리 비앙코 | ./assets/images/antinori-villa-antinori-bianco.webp | [Dailyshot - 안티노리, 빌라 안티노리 비앙코](https://dailyshot.co/m/item/8377) | 2026-12-01 |
+| `antinori-cervaro` | 안티노리 체르바로 2024 | ./assets/images/antinori-cervaro.webp | [Dailyshot - 안티노리 체르바로 2024](https://dailyshot.co/m/item/38924) | 2026-12-01 |
+| `m-chapoutier-marius-rouge` | 엠 샤푸티에, 마리우스 루즈 | ./assets/images/m-chapoutier-marius-rouge.webp | [Dailyshot - 엠 샤푸티에, 마리우스 루즈](https://dailyshot.co/m/item/26284) | 2026-12-01 |
+| `domaine-drouhin-dundee-hill-pinot-noir` | 도멘 드루앙 던디 힐 피노 누아 | ./assets/images/domaine-drouhin-dundee-hill-pinot-noir.webp | [Dailyshot - 도멘 드루앙 던디 힐 피노 누아](https://dailyshot.co/m/item/30371) | 2026-12-01 |
+| `domaine-drouhin-laroze-gevrey-chambertin` | 드루앙 라로즈 쥐브리 샹베르탱 | ./assets/images/domaine-drouhin-laroze-gevrey-chambertin.webp | [Dailyshot - 드루앙 라로즈 쥐브리 샹베르탱](https://dailyshot.co/m/item/14710) | 2026-12-01 |
+| `joseph-drouhin-chablis-premier-cru` | 조셉 드루앙 샤블리 프리미에 크뤼 | ./assets/images/joseph-drouhin-chablis-premier-cru.webp | [Dailyshot - 조셉 드루앙 샤블리 프리미에 크뤼](https://dailyshot.co/m/item/40401) | 2026-12-01 |
+| `domaine-drouhin-laroze-chambolle-musigny` | 도멘 드루앙 라로즈, 샹볼 뮈지니 2020 | ./assets/images/domaine-drouhin-laroze-chambolle-musigny.webp | [Dailyshot - 도멘 드루앙 라로즈, 샹볼 뮈지니 2020](https://dailyshot.co/m/item/22519) | 2026-12-01 |
+| `domaine-drouhin-laroze-bonnes-mares-grand` | 도멘 드루앙 라로즈 본 마르 그랑 크뤼 2020 | ./assets/images/domaine-drouhin-laroze-bonnes-mares-grand.webp | [Dailyshot - 도멘 드루앙 라로즈 본 마르 그랑 크뤼 2020](https://dailyshot.co/m/item/22520) | 2026-12-01 |
+| `joseph-drouhin-cote-de-nuits-villages` | 조셉 드루앙 꼬뜨 드 뉘 빌라쥬 2021 | ./assets/images/joseph-drouhin-cote-de-nuits-villages.webp | [Dailyshot - 조셉 드루앙 꼬뜨 드 뉘 빌라쥬 2021](https://dailyshot.co/m/item/40393) | 2026-12-01 |
+| `joseph-drouhin-chablis-reserve-de-vaudon` | 조셉 드루앙, 샤블리 리저브 드 보동 | ./assets/images/joseph-drouhin-chablis-reserve-de-vaudon.webp | [Dailyshot - 조셉 드루앙, 샤블리 리저브 드 보동](https://dailyshot.co/m/item/15902) | 2026-12-01 |
+| `frescobaldi-nipozzano-chianti-riserva-gold` | 프레스코발디, 니포짜노 끼안티 리제르바 골드 | ./assets/images/frescobaldi-nipozzano-chianti-riserva-gold.webp | [Dailyshot - 프레스코발디, 니포짜노 끼안티 리제르바 골드](https://dailyshot.co/m/item/35983) | 2026-12-01 |
+| `frescobaldi-remole-bianco` | 프레스코발디, 레몰레 비앙코 | ./assets/images/frescobaldi-remole-bianco.webp | [Dailyshot - 프레스코발디, 레몰레 비앙코](https://dailyshot.co/m/item/14099) | 2026-12-01 |
+| `marchese-antinori-donna-cora-saten` | 마르케제 안티노리 돈나 코라 사텐 | ./assets/images/marchese-antinori-donna-cora-saten.webp | [Dailyshot - 마르케제 안티노리 돈나 코라 사텐](https://dailyshot.co/m/item/40540) | 2026-12-01 |
+| `frescobaldi-perano-chianti-classico-docg` | 프레스코발디 페라노 끼안티 클라시코 | ./assets/images/frescobaldi-perano-chianti-classico-docg.webp | [Dailyshot - 프레스코발디 페라노 끼안티 클라시코](https://dailyshot.co/m/item/34830) | 2026-12-01 |
+| `frescobaldi-attems-chardonnay` | 프레스코발디 아템스 샤르도네 | ./assets/images/frescobaldi-attems-chardonnay.webp | [Dailyshot - 프레스코발디 아템스 샤르도네](https://dailyshot.co/m/item/29891) | 2026-12-01 |
+| `frescobaldi-nipozzano-chianti-rufina-riserva` | 프레스코발디, 니포짜노 끼안티 루피나 리제르바 | ./assets/images/frescobaldi-nipozzano-chianti-rufina-riserva.webp | [Dailyshot - 프레스코발디, 니포짜노 끼안티 루피나 리제르바](https://dailyshot.co/m/item/4406) | 2026-12-01 |
+| `frescobaldi-castelgiocondo-rosso-di-montalcino` | 프레스코발디, 카스텔지오콘도 로쏘 디 몬탈치노 | ./assets/images/frescobaldi-castelgiocondo-rosso-di-montalcino.webp | [Dailyshot - 프레스코발디, 카스텔지오콘도 로쏘 디 몬탈치노](https://dailyshot.co/m/item/32984) | 2026-12-01 |
+| `antinori-brunello-di-montalcino-pian-delle` | 안티노리, 브루넬로 디 몬탈치노 피안 델레 비네 | ./assets/images/antinori-brunello-di-montalcino-pian-delle.webp | [Dailyshot - 안티노리, 브루넬로 디 몬탈치노 피안 델레 비네](https://dailyshot.co/m/item/28074) | 2026-12-01 |
+| `antinori-castello-della-sala-pinot-nero` | 안티노리, 카스텔로 델라 살라 피노 네로 | ./assets/images/antinori-castello-della-sala-pinot-nero.webp | [Dailyshot - 안티노리, 카스텔로 델라 살라 피노 네로](https://dailyshot.co/m/item/21386) | 2026-12-01 |
+| `antinori-peppoli-chianti-classico` | 안티노리, 페폴리 끼안티 클라시코 | ./assets/images/antinori-peppoli-chianti-classico.webp | [Dailyshot - 안티노리, 페폴리 끼안티 클라시코](https://dailyshot.co/m/item/7752) | 2026-12-01 |
+| `antinori-solaia` | 안티노리 솔라이아 | ./assets/images/antinori-solaia.webp | [Dailyshot - 안티노리 솔라이아](https://dailyshot.co/m/item/7714) | 2026-12-01 |
+| `solaia-antinori-igt-toscana` | 솔라이아 안티노리 IGT 토스카나 2022 | ./assets/images/solaia-antinori-igt-toscana.webp | [Dailyshot - 솔라이아 안티노리 IGT 토스카나 2022](https://dailyshot.co/m/item/42309) | 2026-12-01 |
+| `marchese-antinori-contessa-maggi` | 마르케제 안티노리 콘테사 마지 | ./assets/images/marchese-antinori-contessa-maggi.webp | [Dailyshot - 마르케제 안티노리 콘테사 마지](https://dailyshot.co/m/item/8937) | 2026-12-01 |
+| `antinori-a-rosato` | 안티노리 A 로사토 | ./assets/images/antinori-a-rosato.webp | [Dailyshot - 안티노리 A 로사토](https://dailyshot.co/m/item/32673) | 2026-12-01 |
+| `e-guigal-saint-joseph` | 이기갈, 생 조셉 레드 | ./assets/images/e-guigal-saint-joseph.webp | [Dailyshot - 이기갈, 생 조셉 레드](https://dailyshot.co/m/item/21567) | 2026-12-01 |
+| `e-guigal-saintes-pierres-de-nalys` | 이기갈 생 피에르 드 날리스 샤또네프 뒤 빠쁘 루즈 | ./assets/images/e-guigal-saintes-pierres-de-nalys.webp | [Dailyshot - 이기갈 생 피에르 드 날리스 샤또네프 뒤 빠쁘 루즈](https://dailyshot.co/m/item/26146) | 2026-12-01 |
+| `e-guigal-condrieu` | 이기갈 꽁드리유 | ./assets/images/e-guigal-condrieu.webp | [Dailyshot - 이기갈 꽁드리유](https://dailyshot.co/m/item/34833) | 2026-12-01 |
+| `carruades-de-lafite` | 까뤼아드 드 라피트 2013 | ./assets/images/carruades-de-lafite.webp | [Dailyshot - 까뤼아드 드 라피트 2013](https://dailyshot.co/m/item/20550) | 2026-12-01 |
+| `mouton-cadet-bio-rose` | 무똥 까데 비오 로제 | ./assets/images/mouton-cadet-bio-rose.webp | [Dailyshot - 무똥 까데 비오 로제](https://dailyshot.co/m/item/17101) | 2026-12-01 |
+| `le-petit-mouton-de-mouton-rothschild` | 르 쁘띠 무똥 드 무똥 로칠드 | ./assets/images/le-petit-mouton-de-mouton-rothschild.webp | [Dailyshot - 르 쁘띠 무똥 드 무똥 로칠드](https://dailyshot.co/m/item/11761) | 2026-12-01 |
+| `mouton-cadet-cuvee-heritage` | 무똥 까데 뀌베 헤리티지 | ./assets/images/mouton-cadet-cuvee-heritage.webp | [Dailyshot - 무똥 까데 뀌베 헤리티지](https://dailyshot.co/m/item/13738) | 2026-12-01 |
+| `e-guigal-hermitage-rouge` | 이기갈 에르미타쥬 루즈 | ./assets/images/e-guigal-hermitage-rouge.webp | [Dailyshot - 이기갈 에르미타쥬 루즈](https://dailyshot.co/m/item/29379) | 2026-12-01 |
+| `e-guigal-cote-rotie` | 이기갈 꼬뜨 로띠 | ./assets/images/e-guigal-cote-rotie.webp | [Dailyshot - 이기갈 꼬뜨 로띠](https://dailyshot.co/m/item/39175) | 2026-12-01 |
+| `allan-scott-stellenbosch-marlborough-sauvignon-blanc` | 앨런 스콧 스텔렌보쉬 말보로 소비뇽 블랑 | ./assets/images/allan-scott-stellenbosch-marlborough-sauvignon-blanc.webp | [Dailyshot - 앨런 스콧 스텔렌보쉬 말보로 소비뇽 블랑](https://dailyshot.co/m/item/26326) | 2026-12-01 |
+| `e-guigal-hermitage-blanc` | 이기갈 에르미타쥬 블랑 | ./assets/images/e-guigal-hermitage-blanc.webp | [Dailyshot - 이기갈 에르미타쥬 블랑](https://dailyshot.co/m/item/29305) | 2026-12-01 |
+| `e-guigal-cote-rotie-chateau-dampuis` | 이기갈, 꼬뜨 로띠 샤또 당퓌 | ./assets/images/e-guigal-cote-rotie-chateau-dampuis.webp | [Dailyshot - 이기갈, 꼬뜨 로띠 샤또 당퓌](https://dailyshot.co/m/item/38583) | 2026-12-01 |
+| `e-guigal-cote-rotie-la-mouline` | 이기갈 꼬뜨 로띠 라 믈린 | ./assets/images/e-guigal-cote-rotie-la-mouline.webp | [Dailyshot - 이기갈 꼬뜨 로띠 라 믈린](https://dailyshot.co/m/item/39287) | 2026-12-01 |
+| `e-guigal-crozes-hermitage-rouge` | 이기갈 크로즈 에르미타쥐 루즈 | ./assets/images/e-guigal-crozes-hermitage-rouge.webp | [Dailyshot - 이기갈 크로즈 에르미타쥐 루즈](https://dailyshot.co/m/item/37159) | 2026-12-01 |
+| `louis-jadot-chablis-1er-cru-fourchaume` | 루이 자도 샤블리 프리미에 크뤼 푸르숌 | ./assets/images/louis-jadot-chablis-1er-cru-fourchaume.webp | [Dailyshot - 루이 자도 샤블리 프리미에 크뤼 푸르숌](https://dailyshot.co/m/item/27746) | 2026-12-01 |
+| `louis-jadot-chateau-des-jacques-fleurie` | 루이 자도 샤또 데 자크 플뢰리 | ./assets/images/louis-jadot-chateau-des-jacques-fleurie.webp | [Dailyshot - 루이 자도 샤또 데 자크 플뢰리](https://dailyshot.co/m/item/30550) | 2026-12-01 |
+| `louis-jadot-chablis-1er-cru-vaillens` | 루이 자도 샤블리 프리미에 크뤼 바이용 | ./assets/images/louis-jadot-chablis-1er-cru-vaillens.webp | [Dailyshot - 루이 자도 샤블리 프리미에 크뤼 바이용](https://dailyshot.co/m/item/34832) | 2026-12-01 |
+| `louis-jadot-chablis-1er-cru-mont` | 루이자도 샤블리 프리미에 크뤼 몽테 드 토네르 | ./assets/images/louis-jadot-chablis-1er-cru-mont.webp | [Dailyshot - 루이자도 샤블리 프리미에 크뤼 몽테 드 토네르](https://dailyshot.co/m/item/35739) | 2026-12-01 |
+| `joseph-drouhin-gevrey-chambertin` | 조셉 드루앙 제브리 샹베르땡 | ./assets/images/joseph-drouhin-gevrey-chambertin.webp | [Dailyshot - 조셉 드루앙 제브리 샹베르땡](https://dailyshot.co/m/item/12455) | 2026-12-01 |
+| `domaine-drouhin-laroze-laroze-de-drouhin` | 도멘 드루앙 라로즈 라로즈 드 드루앙 부르고뉴 샤르도네 | ./assets/images/domaine-drouhin-laroze-laroze-de-drouhin.webp | [Dailyshot - 도멘 드루앙 라로즈 라로즈 드 드루앙 부르고뉴 샤르도네](https://dailyshot.co/m/item/14644) | 2026-12-01 |
+| `louis-jadot-chateau-des-jacques-moulin` | 루이 자도 샤또 데 자크 물랭 아 방 | ./assets/images/louis-jadot-chateau-des-jacques-moulin.webp | [Dailyshot - 루이 자도 샤또 데 자크 물랭 아 방](https://dailyshot.co/m/item/30549) | 2026-12-01 |
+| `les-forts-de-latour` | 레 포드 드 라뚜르 | ./assets/images/les-forts-de-latour.webp | [Dailyshot - 레 포드 드 라뚜르](https://dailyshot.co/m/item/11759) | 2026-12-01 |
+| `champagne-legrand-latour-ypr-sien` | 샴페인 르그랑 라뚜르 이프레지앙 | ./assets/images/champagne-legrand-latour-ypr-sien.webp | [Dailyshot - 샴페인 르그랑 라뚜르 이프레지앙](https://dailyshot.co/m/item/14664) | 2026-12-01 |
+| `champagne-legrand-latour-eocene` | 샴페인 르그랑 라뚜르 에오센 | ./assets/images/champagne-legrand-latour-eocene.webp | [Dailyshot - 샴페인 르그랑 라뚜르 에오센](https://dailyshot.co/m/item/14665) | 2026-12-01 |
+| `vincent-latour-macon-lorigine-chardonnay` | 뱅상 라뚜르 마꽁 로리진 샤르도네 | ./assets/images/vincent-latour-macon-lorigine-chardonnay.webp | [Dailyshot - 뱅상 라뚜르 마꽁 로리진 샤르도네](https://dailyshot.co/m/item/35642) | 2026-12-01 |
+| `louis-jadot-coteaux-bourguignons-rose` | 루이 자도 꼬또 부르기뇽 로제 | ./assets/images/louis-jadot-coteaux-bourguignons-rose.webp | [Dailyshot - 루이 자도 꼬또 부르기뇽 로제](https://dailyshot.co/m/item/26346) | 2026-12-01 |
+| `louis-jadot-gevery-chambertin` | 루이 자도 쥬브레 샹베르탱 | ./assets/images/louis-jadot-gevery-chambertin.webp | [Dailyshot - 루이 자도 쥬브레 샹베르탱](https://dailyshot.co/m/item/31228) | 2026-12-01 |
+| `louis-latour-m-con-villages-chameroy` | 루이 라뚜르 마콩 빌라쥬 샤므르와 | ./assets/images/louis-latour-m-con-villages-chameroy.webp | [Dailyshot - 루이 라뚜르 마콩 빌라쥬 샤므르와](https://dailyshot.co/m/item/16363) | 2026-12-01 |
+| `bouchard-pere-et-fils-volnay-caillerets` | 부샤르 뻬레 에 피스 볼네 까이에레 프리미에 크뤼 | ./assets/images/bouchard-pere-et-fils-volnay-caillerets.webp | [Dailyshot - 부샤르 뻬레 에 피스 볼네 까이에레 프리미에 크뤼](https://dailyshot.co/m/item/37782) | 2026-12-01 |
+| `bouchard-pere-et-fils-aloxe-corton` | 부샤르 뻬레 에 피스 알록스 꼬르통 2020 | ./assets/images/bouchard-pere-et-fils-aloxe-corton.webp | [Dailyshot - 부샤르 뻬레 에 피스 알록스 꼬르통 2020](https://dailyshot.co/m/item/37815) | 2026-12-01 |
+| `maison-louis-latour-domaine-de-valmoissine` | 메종 루이 라뚜르, 도멘 드 발무아신 피노누아 | ./assets/images/maison-louis-latour-domaine-de-valmoissine.webp | [Dailyshot - 메종 루이 라뚜르, 도멘 드 발무아신 피노누아](https://dailyshot.co/m/item/11105) | 2026-12-01 |
+| `bouchard-pere-et-fils-clos-de` | 부샤르 뻬레 에 피스 끌로 부조 그랑 크뤼 | ./assets/images/bouchard-pere-et-fils-clos-de.webp | [Dailyshot - 부샤르 뻬레 에 피스 끌로 부조 그랑 크뤼](https://dailyshot.co/m/item/37781) | 2026-12-01 |
+| `domaine-faiveley-mercurey-blanc` | 도멘 페블레 메르퀴레 블랑 | ./assets/images/domaine-faiveley-mercurey-blanc.webp | [Dailyshot - 도멘 페블레 메르퀴레 블랑](https://dailyshot.co/m/item/37816) | 2026-12-01 |
+| `faiveley-mercurey-rouge` | 페블레, 메르퀴레 루즈 | ./assets/images/faiveley-mercurey-rouge.webp | [Dailyshot - 페블레, 메르퀴레 루즈](https://dailyshot.co/m/item/19023) | 2026-12-01 |
+| `bouchard-pere-et-fils-beaune-clos` | 부샤르 뻬레 에 피스 끌로 생 랑드히 프리미에 크뤼 | ./assets/images/bouchard-pere-et-fils-beaune-clos.webp | [Dailyshot - 부샤르 뻬레 에 피스 끌로 생 랑드히 프리미에 크뤼](https://dailyshot.co/m/item/37779) | 2026-12-01 |
+| `heritage-du-pic-st-loup-tour` | 에리타쥬 뒤 픽생 루 뚜르 드 피에르 2024 | ./assets/images/heritage-du-pic-st-loup-tour.webp | [Dailyshot - 에리타쥬 뒤 픽생 루 뚜르 드 피에르 2024](https://dailyshot.co/m/item/35899) | 2026-12-01 |
+| `columbia-crest-grand-estates-chardonnay` | 콜롬비아 크레스트, 그랜드 에스테이트 샤르도네 | ./assets/images/columbia-crest-grand-estates-chardonnay.webp | [Dailyshot - 콜롬비아 크레스트, 그랜드 에스테이트 샤르도네](https://dailyshot.co/m/item/9809) | 2026-12-01 |
+| `columbia-crest-grand-estate-syrah` | 콜롬비아 크레스트 그랜드 에스테이트 시라 | ./assets/images/columbia-crest-grand-estate-syrah.webp | [Dailyshot - 콜롬비아 크레스트 그랜드 에스테이트 시라](https://dailyshot.co/m/item/27066) | 2026-12-01 |
+| `lee-gang-ju-black-38` | 이강주 블랙 38% 500ml | ./assets/images/lee-gang-ju-black-38.webp | [Dailyshot - 이강주 블랙 38% 500ml](https://dailyshot.co/m/item/39106) | 2026-12-01 |
+| `louis-latour-corton-charlemagne-grand-cru` | 루이 라뚜르, 꼬르똥 샤를마뉴 그랑 크뤼 2018 | ./assets/images/louis-latour-corton-charlemagne-grand-cru.webp | [Dailyshot - 루이 라뚜르, 꼬르똥 샤를마뉴 그랑 크뤼 2018](https://dailyshot.co/m/item/12772) | 2026-12-01 |
+| `louis-latour-chablis-premier-cru` | 루이 라뚜르, 샤블리 프리미에 크루 | ./assets/images/louis-latour-chablis-premier-cru.webp | [Dailyshot - 루이 라뚜르, 샤블리 프리미에 크루](https://dailyshot.co/m/item/10188) | 2026-12-01 |
+| `heritage-du-pic-st-loup-guilhem` | 에리타쥬 뒤 픽생 루 기욤 고셈 2023 | ./assets/images/heritage-du-pic-st-loup-guilhem.webp | [Dailyshot - 에리타쥬 뒤 픽생 루 기욤 고셈 2023](https://dailyshot.co/m/item/37286) | 2026-12-01 |
+| `perrin-peyre-blanche-cairanne` | 파미유 페랑 캐랑 페이르 블랑쉬 | ./assets/images/perrin-peyre-blanche-cairanne.webp | [Dailyshot - 파미유 페랑 캐랑 페이르 블랑쉬](https://dailyshot.co/m/item/34182) | 2026-12-01 |
+| `william-fevre-chablis-1er-cru-fourchaume` | 윌리엄 페브르 샤블리 프리미에 크뤼 푸르숌 | ./assets/images/william-fevre-chablis-1er-cru-fourchaume.webp | [Dailyshot - 윌리엄 페브르 샤블리 프리미에 크뤼 푸르숌](https://dailyshot.co/m/item/33051) | 2026-12-01 |
+| `william-fevre-chablis-1er-cru-montmains` | 윌리엄 페브르 샤블리 프리미에 크뤼 몽멩 | ./assets/images/william-fevre-chablis-1er-cru-montmains.webp | [Dailyshot - 윌리엄 페브르 샤블리 프리미에 크뤼 몽멩](https://dailyshot.co/m/item/26333) | 2026-12-01 |
+| `famille-perrin-ventoux-rouge` | 파미유 페랑 벙뚜 루즈 | ./assets/images/famille-perrin-ventoux-rouge.webp | [Dailyshot - 파미유 페랑 벙뚜 루즈](https://dailyshot.co/m/item/18865) | 2026-12-01 |
+| `grosperrin-cuv-e-abel-mestreau-grande` | 그로페랑 뀌베 아벨 메스트로 그랑 상파뉴 엑스트라 셀렉션 | ./assets/images/grosperrin-cuv-e-abel-mestreau-grande.webp | [Dailyshot - 그로페랑 뀌베 아벨 메스트로 그랑 상파뉴 엑스트라 셀렉션](https://dailyshot.co/m/item/32758) | 2026-12-01 |
+| `ch-teau-de-beaucastel-hommage-a` | 샤또 드 보카스텔, 오마주 아 자크 페렝 | ./assets/images/ch-teau-de-beaucastel-hommage-a.webp | [Dailyshot - 샤또 드 보카스텔, 오마주 아 자크 페렝](https://dailyshot.co/m/item/30368) | 2026-12-01 |
+| `famille-perrin-la-vieille-ferme-rouge` | 파미유 페랑, 라 비에이 페름 루즈 | ./assets/images/famille-perrin-la-vieille-ferme-rouge.webp | [Dailyshot - 파미유 페랑, 라 비에이 페름 루즈](https://dailyshot.co/m/item/6560) | 2026-12-01 |
+| `albert-bichot-chardonnay-bourgogne-secret-de` | 알베르 비쇼 부르고뉴 샤르도네 스크레 드 파미 | ./assets/images/albert-bichot-chardonnay-bourgogne-secret-de.webp | [Dailyshot - 알베르 비쇼 부르고뉴 샤르도네 스크레 드 파미](https://dailyshot.co/m/item/24698) | 2026-12-01 |
+| `domaine-faiveley-clos-de-vougeot-grand` | 도멘 페블리 끌로 드 부조 그랑 크뤼 | ./assets/images/domaine-faiveley-clos-de-vougeot-grand.webp | [Dailyshot - 도멘 페블리 끌로 드 부조 그랑 크뤼](https://dailyshot.co/m/item/37347) | 2026-12-01 |
+| `faiveley-nuits-st-georges` | 페블레 뉘 쌩 죠르쥐 | ./assets/images/faiveley-nuits-st-georges.webp | [Dailyshot - 페블레 뉘 쌩 죠르쥐](https://dailyshot.co/m/item/6081) | 2026-12-01 |
+| `albert-bichot-chablis-1er-cru-les` | 알베르 비쇼, 샤블리 프리미에 크뤼 레 보꼬뱅 | ./assets/images/albert-bichot-chablis-1er-cru-les.webp | [Dailyshot - 알베르 비쇼, 샤블리 프리미에 크뤼 레 보꼬뱅](https://dailyshot.co/m/item/17000) | 2026-12-01 |
+| `domaine-laroche-chablis-st-martin` | 도멘 라로쉬 샤블리 생마르땡 | ./assets/images/domaine-laroche-chablis-st-martin.webp | [Dailyshot - 도멘 라로쉬 샤블리 생마르땡](https://dailyshot.co/m/item/9678) | 2026-12-01 |
+| `laroche-chardonnay-r-serve` | 라로쉬 샤르도네 리저브 | ./assets/images/laroche-chardonnay-r-serve.webp | [Dailyshot - 라로쉬 샤르도네 리저브](https://dailyshot.co/m/item/15597) | 2026-12-01 |
+| `albert-bichot-mr-no-sulfite-beaujolais` | 알베르 비쇼, 미스터 노 쉴피트 보졸레 빌라쥐 | ./assets/images/albert-bichot-mr-no-sulfite-beaujolais.webp | [Dailyshot - 알베르 비쇼, 미스터 노 쉴피트 보졸레 빌라쥐](https://dailyshot.co/m/item/10682) | 2026-12-01 |
+| `robert-mondavi-estate-fume-blanc` | 로버트 몬다비, 에스테이트 퓌메 블랑 | ./assets/images/robert-mondavi-estate-fume-blanc.webp | [Dailyshot - 로버트 몬다비, 에스테이트 퓌메 블랑](https://dailyshot.co/m/item/28034) | 2026-12-01 |
+| `robert-mondavi-estate-pinot-noir` | 로버트 몬다비, 에스테이트 피노 누아 | ./assets/images/robert-mondavi-estate-pinot-noir.webp | [Dailyshot - 로버트 몬다비, 에스테이트 피노 누아](https://dailyshot.co/m/item/28037) | 2026-12-01 |
+| `robert-mondavi-california-cabernet-sauvignon` | 로버트 몬다비 캘리포니아 까베르네 소비뇽 | ./assets/images/robert-mondavi-california-cabernet-sauvignon.webp | [Dailyshot - 로버트 몬다비 캘리포니아 까베르네 소비뇽](https://dailyshot.co/m/item/37796) | 2026-12-01 |
+| `robert-mondavi-woodbridge-pinot-noir` | 로버트 몬다비, 우드브릿지 피노 누아 | ./assets/images/robert-mondavi-woodbridge-pinot-noir.webp | [Dailyshot - 로버트 몬다비, 우드브릿지 피노 누아](https://dailyshot.co/m/item/26016) | 2026-12-01 |
+| `robert-mondavi-estate-cabernet-sauvignon-oakville` | 로버트 몬다비 에스테이트 까베르네 소비뇽 오크빌 | ./assets/images/robert-mondavi-estate-cabernet-sauvignon-oakville.webp | [Dailyshot - 로버트 몬다비 에스테이트 까베르네 소비뇽 오크빌](https://dailyshot.co/m/item/28942) | 2026-12-01 |
+| `robert-mondavi-woodbridge-cabernet-sauvignon` | 로버트 몬다비, 우드브릿지 까베르네 소비뇽 | ./assets/images/robert-mondavi-woodbridge-cabernet-sauvignon.webp | [Dailyshot - 로버트 몬다비, 우드브릿지 까베르네 소비뇽](https://dailyshot.co/m/item/16951) | 2026-12-01 |
+| `robert-mondavi-woodbridge-sauvignon-blanc` | 로버트 몬다비, 우드브릿지 소비뇽 블랑 | ./assets/images/robert-mondavi-woodbridge-sauvignon-blanc.webp | [Dailyshot - 로버트 몬다비, 우드브릿지 소비뇽 블랑](https://dailyshot.co/m/item/26015) | 2026-12-01 |
+| `peanut-butter-chocolate-milk-stout` | 피넛 버터 초콜릿 밀크 스타우트 | ./assets/images/peanut-butter-chocolate-milk-stout.webp | [Dailyshot - 피넛 버터 초콜릿 밀크 스타우트](https://dailyshot.co/m/item/23437) | 2026-12-01 |
+| `read-holland-pinot-noir-deep-end` | 리드 홀랜드, 피노 누아 '딥 엔드' | ./assets/images/read-holland-pinot-noir-deep-end.webp | [Dailyshot - 리드 홀랜드, 피노 누아 '딥 엔드'](https://dailyshot.co/m/item/14923) | 2026-12-01 |
+| `orin-swift-blank-stare-sauvignon-blanc` | 오린 스위프트 블랭크 스테어 소비뇽 블랑 2023 | ./assets/images/orin-swift-blank-stare-sauvignon-blanc.webp | [Dailyshot - 오린 스위프트 블랭크 스테어 소비뇽 블랑 2023](https://dailyshot.co/m/item/39651) | 2026-12-01 |
+| `j-lohr-bay-mist-riesling` | 제이 로어 베이 미스트 리슬링 | ./assets/images/j-lohr-bay-mist-riesling.webp | [Dailyshot - 제이 로어 베이 미스트 리슬링](https://dailyshot.co/m/item/15530) | 2026-12-01 |
+| `robert-mondavi-woodbridge-chardonnay` | 로버트 몬다비, 우드브릿지 샤르도네 | ./assets/images/robert-mondavi-woodbridge-chardonnay.webp | [Dailyshot - 로버트 몬다비, 우드브릿지 샤르도네](https://dailyshot.co/m/item/16950) | 2026-12-01 |
+| `robert-mondavi-woodbridge-merlot` | 로버트 몬다비, 우드브릿지 메를로 | ./assets/images/robert-mondavi-woodbridge-merlot.webp | [Dailyshot - 로버트 몬다비, 우드브릿지 메를로](https://dailyshot.co/m/item/26014) | 2026-12-01 |
+| `robert-mondavi-estate-chardonnay` | 로버트 몬다비 에스테이트 샤르도네 | ./assets/images/robert-mondavi-estate-chardonnay.webp | [Dailyshot - 로버트 몬다비 에스테이트 샤르도네](https://dailyshot.co/m/item/27741) | 2026-12-01 |
+| `chateau-ste-michelle-canoe-ridge-estate` | 샤또 생 미셸, 카누 릿지 에스테이트 샤르도네 | ./assets/images/chateau-ste-michelle-canoe-ridge-estate.webp | [Dailyshot - 샤또 생 미셸, 카누 릿지 에스테이트 샤르도네](https://dailyshot.co/m/item/24695) | 2026-12-01 |
+| `sutter-home-sweet-peach` | 셔터 홈, 스위트 피치 | ./assets/images/sutter-home-sweet-peach.webp | [Dailyshot - 셔터 홈, 스위트 피치](https://dailyshot.co/m/item/8508) | 2026-12-01 |
+| `domaine-gallois-charmes-chambertin-grand-cru` | 도멘 갈루아 샤름므 샹베르땅 그랑 크뤼 | ./assets/images/domaine-gallois-charmes-chambertin-grand-cru.webp | [Dailyshot - 도멘 갈루아 샤름므 샹베르땅 그랑 크뤼](https://dailyshot.co/m/item/19727) | 2026-12-01 |
+| `chateau-ste-michelle-canoe-ridge-cabernet` | 샤또 생 미셀 카누 릿지 까베르네 소비뇽 | ./assets/images/chateau-ste-michelle-canoe-ridge-cabernet.webp | [Dailyshot - 샤또 생 미셀 카누 릿지 까베르네 소비뇽](https://dailyshot.co/m/item/24676) | 2026-12-01 |
+| `columbia-crest-reserve-cabernet-sauvignon` | 콜럼비아 크레스트 리저브 까베르네 소비뇽 | ./assets/images/columbia-crest-reserve-cabernet-sauvignon.webp | [Dailyshot - 콜럼비아 크레스트 리저브 까베르네 소비뇽](https://dailyshot.co/m/item/32266) | 2026-12-01 |
+| `columbia-crest-h3-merlot` | 콜롬비아 크레스트 H3 메를로 | ./assets/images/columbia-crest-h3-merlot.webp | [Dailyshot - 콜롬비아 크레스트 H3 메를로](https://dailyshot.co/m/item/8188) | 2026-12-01 |
+| `columbia-crest-tubain-shiraz` | 콜럼비아 크레스트 투바인 쉬라즈 | ./assets/images/columbia-crest-tubain-shiraz.webp | [Dailyshot - 콜럼비아 크레스트 투바인 쉬라즈](https://dailyshot.co/m/item/31179) | 2026-12-01 |
+| `barefoot-pinot-noir` | 베어풋 피노 누아 | ./assets/images/barefoot-pinot-noir.webp | [Dailyshot - 베어풋 피노 누아](https://dailyshot.co/m/item/24245) | 2026-12-01 |
+| `barefoot-moscato` | 베어풋 모스카토 | ./assets/images/barefoot-moscato.webp | [Dailyshot - 베어풋 모스카토](https://dailyshot.co/m/item/10716) | 2026-12-01 |
+| `barefoot-rose` | 베어풋 로제 | ./assets/images/barefoot-rose.webp | [Dailyshot - 베어풋 로제](https://dailyshot.co/m/item/24712) | 2026-12-01 |
+| `barefoot-cabernet-sauvignon` | 베어풋 까베르네 소비뇽 | ./assets/images/barefoot-cabernet-sauvignon.webp | [Dailyshot - 베어풋 까베르네 소비뇽](https://dailyshot.co/m/item/24244) | 2026-12-01 |
+| `domaine-gallois-gevrey-chambertin-1er-cru` | 도멘 갈루아 쥬브레 샹베르땅 프리미에 크뤼 콩브 아 모아 | ./assets/images/domaine-gallois-gevrey-chambertin-1er-cru.webp | [Dailyshot - 도멘 갈루아 쥬브레 샹베르땅 프리미에 크뤼 콩브 아 모아](https://dailyshot.co/m/item/19728) | 2026-12-01 |
+| `menade-verdejo-gallo` | 메나데 베르데호 갤로 | ./assets/images/menade-verdejo-gallo.webp | [Dailyshot - 메나데 베르데호 갤로](https://dailyshot.co/m/item/27402) | 2026-12-01 |
+| `barefoot-bubbly-pink-moscato` | 베어풋 버블리 핑크 모스카토 | ./assets/images/barefoot-bubbly-pink-moscato.webp | [Dailyshot - 베어풋 버블리 핑크 모스카토](https://dailyshot.co/m/item/6565) | 2026-12-01 |
+| `delas-ventoux` | 들라스, 벙뚜 | ./assets/images/delas-ventoux.webp | [Dailyshot - 들라스, 벙뚜](https://dailyshot.co/m/item/9926) | 2026-12-01 |
+| `yokoyama-silver-7-junmai-ginjo-nama` | 요코야마 실버 7 준마이 긴죠 나마 | ./assets/images/yokoyama-silver-7-junmai-ginjo-nama.webp | [Dailyshot - 요코야마 실버 7 준마이 긴죠 나마](https://dailyshot.co/m/item/40196) | 2026-12-01 |
+| `yokoyama-silver-1814-junmai-ginjo-muroka` | 요코야마 실버 1814 준마이 긴죠 무로카 나마겐슈 | ./assets/images/yokoyama-silver-1814-junmai-ginjo-muroka.webp | [Dailyshot - 요코야마 실버 1814 준마이 긴죠 무로카 나마겐슈](https://dailyshot.co/m/item/40635) | 2026-12-01 |
+| `masi-masianco` | 마시, 마시앙코 | ./assets/images/masi-masianco.webp | [Dailyshot - 마시, 마시앙코](https://dailyshot.co/m/item/5977) | 2026-12-01 |
+| `tommasi-de-buris-amarone-della-valpolicella` | 토마시 데 부리스 아마로네 델라 발폴리첼라 클라시코 리제르바 | ./assets/images/tommasi-de-buris-amarone-della-valpolicella.webp | [Dailyshot - 토마시 데 부리스 아마로네 델라 발폴리첼라 클라시코 리제르바](https://dailyshot.co/m/item/39277) | 2026-12-01 |
+| `tommasi-ripasso-valpolicella-classico-superiore` | 토마시 리빠소 발폴리첼라 클라시코 수페리오레 | ./assets/images/tommasi-ripasso-valpolicella-classico-superiore.webp | [Dailyshot - 토마시 리빠소 발폴리첼라 클라시코 수페리오레](https://dailyshot.co/m/item/16825) | 2026-12-01 |
+| `tommasi-i-pianeti-valpolicella-doc` | 토마시 이 피아네티 발폴리첼라 DOC | ./assets/images/tommasi-i-pianeti-valpolicella-doc.webp | [Dailyshot - 토마시 이 피아네티 발폴리첼라 DOC](https://dailyshot.co/m/item/24691) | 2026-12-01 |
+| `tommasi-arele-rosso` | 토마시 아렐레 로쏘 | ./assets/images/tommasi-arele-rosso.webp | [Dailyshot - 토마시 아렐레 로쏘](https://dailyshot.co/m/item/34261) | 2026-12-01 |
+| `amiral-de-beychevelle` | 아미랄 드 베이슈벨 | ./assets/images/amiral-de-beychevelle.webp | [Dailyshot - 아미랄 드 베이슈벨](https://dailyshot.co/m/item/11762) | 2026-12-01 |
+| `domaine-montrose-solis-lumen-rose` | 도멘 몽로즈, 솔리스 루멍 로제 | ./assets/images/domaine-montrose-solis-lumen-rose.webp | [Dailyshot - 도멘 몽로즈, 솔리스 루멍 로제](https://dailyshot.co/m/item/9608) | 2026-12-01 |
+| `chateau-montrose` | 샤또 몽로즈 | ./assets/images/chateau-montrose.webp | [Dailyshot - 샤또 몽로즈](https://dailyshot.co/m/item/7296) | 2026-12-01 |
+| `domaine-henri-delagrange-volnay-vieilles-vignes` | 앙리 들라그랑주 볼네 비에이비뉴 | ./assets/images/domaine-henri-delagrange-volnay-vieilles-vignes.webp | [Dailyshot - 앙리 들라그랑주 볼네 비에이비뉴](https://dailyshot.co/m/item/37191) | 2026-12-01 |
+| `tignanello` | 티냐넬로 2022 | ./assets/images/tignanello.webp | [Dailyshot - 티냐넬로 2022](https://dailyshot.co/m/item/34539) | 2026-12-01 |
+| `ornellaia-magnum` | 오르넬라이아 2018 매그넘 | ./assets/images/ornellaia-magnum.webp | [Dailyshot - 오르넬라이아 2018 매그넘](https://dailyshot.co/m/item/13657) | 2026-12-01 |
+| `la-sirene-de-giscours` | 라 시렌 드 지스꾸르 375ml | ./assets/images/la-sirene-de-giscours.webp | [Dailyshot - 라 시렌 드 지스꾸르 375ml](https://dailyshot.co/m/item/37174) | 2026-12-01 |
+| `pio-cesare-barbera-dalba` | 피오 체사레, 바르베라 달바 | ./assets/images/pio-cesare-barbera-dalba.webp | [Dailyshot - 피오 체사레, 바르베라 달바](https://dailyshot.co/m/item/14773) | 2026-12-01 |
+| `pio-cesare-moscato-dasti` | 피오 체사레, 모스카토 다스티 | ./assets/images/pio-cesare-moscato-dasti.webp | [Dailyshot - 피오 체사레, 모스카토 다스티](https://dailyshot.co/m/item/18112) | 2026-12-01 |
+| `pio-cesare-barolo-mosconi` | 피오 체사레, 바롤로 "모스코니" | ./assets/images/pio-cesare-barolo-mosconi.webp | [Dailyshot - 피오 체사레, 바롤로 "모스코니"](https://dailyshot.co/m/item/19960) | 2026-12-01 |
+| `pio-cesare-dolcetto-dalba` | 피오 체사레, 돌체토 달바 | ./assets/images/pio-cesare-dolcetto-dalba.webp | [Dailyshot - 피오 체사레, 돌체토 달바](https://dailyshot.co/m/item/13409) | 2026-12-01 |
+| `vietti-barbera-dasti-tre-vigne` | 비에티, 바르베라 다스티 트레 비그네 | ./assets/images/vietti-barbera-dasti-tre-vigne.webp | [Dailyshot - 비에티, 바르베라 다스티 트레 비그네](https://dailyshot.co/m/item/26136) | 2026-12-01 |
+| `prunotto-costamiole-nizza-riserva` | 프루노토 코스타미올레 니짜 리제르바 | ./assets/images/prunotto-costamiole-nizza-riserva.webp | [Dailyshot - 프루노토 코스타미올레 니짜 리제르바](https://dailyshot.co/m/item/35479) | 2026-12-01 |
+| `prunotto-langhe-arneis` | 프루노토 랑게 아르네이스 | ./assets/images/prunotto-langhe-arneis.webp | [Dailyshot - 프루노토 랑게 아르네이스](https://dailyshot.co/m/item/11005) | 2026-12-01 |
+| `allegrini-valpolicella-superiore` | 알레그리니 발폴리첼라 19 | ./assets/images/allegrini-valpolicella-superiore.webp | [Dailyshot - 알레그리니 발폴리첼라 19](https://dailyshot.co/m/item/34260) | 2026-12-01 |
+| `allegrini-palazzo-della-torre` | 알레그리니, 팔라쪼 델라 토레 | ./assets/images/allegrini-palazzo-della-torre.webp | [Dailyshot - 알레그리니, 팔라쪼 델라 토레](https://dailyshot.co/m/item/20348) | 2026-12-01 |
+| `masion-castel-cuvee-blanche-brut` | 메종 카스텔, 뀌베 블랑쉬 브뤼 | ./assets/images/masion-castel-cuvee-blanche-brut.webp | [Dailyshot - 메종 카스텔, 뀌베 블랑쉬 브뤼](https://dailyshot.co/m/item/9169) | 2026-12-01 |
+| `allegrini-la-poja` | 알레그리니 라 포야 2015 | ./assets/images/allegrini-la-poja.webp | [Dailyshot - 알레그리니 라 포야 2015](https://dailyshot.co/m/item/39284) | 2026-12-01 |
+| `pio-cesare-gavi` | 피오 체사레, 가비 | ./assets/images/pio-cesare-gavi.webp | [Dailyshot - 피오 체사레, 가비](https://dailyshot.co/m/item/12046) | 2026-12-01 |
+| `bertani-valpolicella-ripasso-classico-catullo` | 베르타니, 발폴리첼라 리파소 클라시코 카툴로 | ./assets/images/bertani-valpolicella-ripasso-classico-catullo.webp | [Dailyshot - 베르타니, 발폴리첼라 리파소 클라시코 카툴로](https://dailyshot.co/m/item/30792) | 2026-12-01 |
+| `bertani-valpolicella-ripasso` | 베르타니, 발폴리첼라 리파소 | ./assets/images/bertani-valpolicella-ripasso.webp | [Dailyshot - 베르타니, 발폴리첼라 리파소](https://dailyshot.co/m/item/16920) | 2026-12-01 |
+| `rue-de-la-soif-blanc` | 뤼 들라 수와프 블랑 | ./assets/images/rue-de-la-soif-blanc.webp | [Dailyshot - 뤼 들라 수와프 블랑](https://dailyshot.co/m/item/7521) | 2026-12-01 |
+| `brendan-tracey-rue-de-la-soif` | 브렌단 트레이시 루 드 라 스와프 루즈 | ./assets/images/brendan-tracey-rue-de-la-soif.webp | [Dailyshot - 브렌단 트레이시 루 드 라 스와프 루즈](https://dailyshot.co/m/item/18317) | 2026-12-01 |
+| `delas-vin-de-pays-doc-viognier` | 들라스 뱅 드 페이 비오니에 | ./assets/images/delas-vin-de-pays-doc-viognier.webp | [Dailyshot - 들라스 뱅 드 페이 비오니에](https://dailyshot.co/m/item/36321) | 2026-12-01 |
+| `paul-jaboulet-aine-hermitage-la-chapelle` | 폴 자불레 애네 에르미타쥬 라 샤펠 | ./assets/images/paul-jaboulet-aine-hermitage-la-chapelle.webp | [Dailyshot - 폴 자불레 애네 에르미타쥬 라 샤펠](https://dailyshot.co/m/item/39482) | 2026-12-01 |
+| `paul-jaboulet-aine-crozes-hermitage-domaine` | 폴 자불레 애네 크로제 에르미타쥬 도멘 드 탈라베 | ./assets/images/paul-jaboulet-aine-crozes-hermitage-domaine.webp | [Dailyshot - 폴 자불레 애네 크로제 에르미타쥬 도멘 드 탈라베](https://dailyshot.co/m/item/18697) | 2026-12-01 |
+| `paul-jaboulet-aine-crozes-hermitage-mule` | 폴 자불레 애네 크로제 에르미타쥬 뮬 블랑쉬 | ./assets/images/paul-jaboulet-aine-crozes-hermitage-mule.webp | [Dailyshot - 폴 자불레 애네 크로제 에르미타쥬 뮬 블랑쉬](https://dailyshot.co/m/item/27153) | 2026-12-01 |
+| `paul-jaboulet-aine-hermitage-la-maison` | 폴 자불레 애네 에르미타쥬 라 메종 블루 | ./assets/images/paul-jaboulet-aine-hermitage-la-maison.webp | [Dailyshot - 폴 자불레 애네 에르미타쥬 라 메종 블루](https://dailyshot.co/m/item/28299) | 2026-12-01 |
+| `delas-condrieu-la-galopine` | 들라스 꽁드리유 라 갈로핀 | ./assets/images/delas-condrieu-la-galopine.webp | [Dailyshot - 들라스 꽁드리유 라 갈로핀](https://dailyshot.co/m/item/36317) | 2026-12-01 |
+| `delas-hermitage-les-bessards` | 들라스 에르미타쥬 레 베사르 | ./assets/images/delas-hermitage-les-bessards.webp | [Dailyshot - 들라스 에르미타쥬 레 베사르](https://dailyshot.co/m/item/36326) | 2026-12-01 |
+| `delas-hermitage-rouge-tourettes` | 들라스 에르미타쥬 루즈 투레트 | ./assets/images/delas-hermitage-rouge-tourettes.webp | [Dailyshot - 들라스 에르미타쥬 루즈 투레트](https://dailyshot.co/m/item/36327) | 2026-12-01 |
+| `delas-hermitage-domaine-des-tourettes` | 들라스 에르미따쥐 도멘 데 뚜레뜨 | ./assets/images/delas-hermitage-domaine-des-tourettes.webp | [Dailyshot - 들라스 에르미따쥐 도멘 데 뚜레뜨](https://dailyshot.co/m/item/8481) | 2026-12-01 |
+| `delas-cote-rotie-seigneur-de-maugiron` | 들라스 꼬뜨 로티 세뇨르 드 모지롱 | ./assets/images/delas-cote-rotie-seigneur-de-maugiron.webp | [Dailyshot - 들라스 꼬뜨 로티 세뇨르 드 모지롱](https://dailyshot.co/m/item/36322) | 2026-12-01 |
+| `delas-saint-joseph-francois-de-tournon` | 들라스 생 조셉 프랑수아 드 투르농 | ./assets/images/delas-saint-joseph-francois-de-tournon.webp | [Dailyshot - 들라스 생 조셉 프랑수아 드 투르농](https://dailyshot.co/m/item/36323) | 2026-12-01 |
+| `delas-croze-hermitage-les-launes-rouge` | 들라스 크로제 에르미타쥬 레 로느 루즈 | ./assets/images/delas-croze-hermitage-les-launes-rouge.webp | [Dailyshot - 들라스 크로제 에르미타쥬 레 로느 루즈](https://dailyshot.co/m/item/36324) | 2026-12-01 |
+| `champagne-palmer-amazone-de-palmer` | 샴페인 팔머 아마존 드 팔머 | ./assets/images/champagne-palmer-amazone-de-palmer.webp | [Dailyshot - 샴페인 팔머 아마존 드 팔머](https://dailyshot.co/m/item/39249) | 2026-12-01 |
+| `palmer-blanc-de-noir` | 팔머 블랑 드 누아 | ./assets/images/palmer-blanc-de-noir.webp | [Dailyshot - 팔머 블랑 드 누아](https://dailyshot.co/m/item/31835) | 2026-12-01 |
+| `pastourelle-de-clerc-milon` | 파스뚜렐르 드 끌레르 밀롱 뽀이약 2016 | ./assets/images/pastourelle-de-clerc-milon.webp | [Dailyshot - 파스뚜렐르 드 끌레르 밀롱 뽀이약 2016](https://dailyshot.co/m/item/26748) | 2026-12-01 |
+| `chateau-calon-segur-1` | 샤또 깔롱 세귀르 1.5L | ./assets/images/chateau-calon-segur-1.webp | [Dailyshot - 샤또 깔롱 세귀르 1.5L](https://dailyshot.co/m/item/16064) | 2026-12-01 |
+| `la-dame-de-montrose` | 라 담 드 몽로즈 | ./assets/images/la-dame-de-montrose.webp | [Dailyshot - 라 담 드 몽로즈](https://dailyshot.co/m/item/11766) | 2026-12-01 |
+| `chateau-cos-destournel` | 샤또 꼬스 데스투르넬 | ./assets/images/chateau-cos-destournel.webp | [Dailyshot - 샤또 꼬스 데스투르넬](https://dailyshot.co/m/item/11764) | 2026-12-01 |
+| `le-marquis-de-calon-segur` | 르 마르퀴스 드 깔롱 세귀르 | ./assets/images/le-marquis-de-calon-segur.webp | [Dailyshot - 르 마르퀴스 드 깔롱 세귀르](https://dailyshot.co/m/item/11740) | 2026-12-01 |
+| `grignan-les-adhemar-le-vieux-truffolier` | 그리뇽 레 아드마르, 르 뷔우 트루폴리에 | ./assets/images/grignan-les-adhemar-le-vieux-truffolier.webp | [Dailyshot - 그리뇽 레 아드마르, 르 뷔우 트루폴리에](https://dailyshot.co/m/item/5641) | 2026-12-01 |
+| `vieux-t-l-graphe-ch-teauneuf` | 비유 텔레그라프 샤또네프 뒤 파프 텔레그램 | ./assets/images/vieux-t-l-graphe-ch-teauneuf.webp | [Dailyshot - 비유 텔레그라프 샤또네프 뒤 파프 텔레그램](https://dailyshot.co/m/item/17379) | 2026-12-01 |
+| `dupont-fahn-auxey-duresses-les-vireux` | 뒤퐁 판 오쎄 뒤레스 레 비로 블랑 2024 | ./assets/images/dupont-fahn-auxey-duresses-les-vireux.webp | [Dailyshot - 뒤퐁 판 오쎄 뒤레스 레 비로 블랑 2024](https://dailyshot.co/m/item/40595) | 2026-12-01 |
+| `domaine-santa-duc-gigondas-aux-lieux` | 도멘 산타 덕 지공다스 오 리우 디 | ./assets/images/domaine-santa-duc-gigondas-aux-lieux.webp | [Dailyshot - 도멘 산타 덕 지공다스 오 리우 디](https://dailyshot.co/m/item/10083) | 2026-12-01 |
+| `ch-teau-clerc-milon` | 샤또 끌레르 밀롱 | ./assets/images/ch-teau-clerc-milon.webp | [Dailyshot - 샤또 끌레르 밀롱](https://dailyshot.co/m/item/30348) | 2026-12-01 |
+| `mouton-cadet-vin-bio` | 무똥 까데 뱅 비오 | ./assets/images/mouton-cadet-vin-bio.webp | [Dailyshot - 무똥 까데 뱅 비오](https://dailyshot.co/m/item/8737) | 2026-12-01 |
+| `domaine-de-la-vieille-julienne-chateauneuf` | 도멘 드 라 비에이유 줄리앙 샤또네프 뒤 빠쁘 레 오 리외 | ./assets/images/domaine-de-la-vieille-julienne-chateauneuf.webp | [Dailyshot - 도멘 드 라 비에이유 줄리앙 샤또네프 뒤 빠쁘 레 오 리외](https://dailyshot.co/m/item/39294) | 2026-12-01 |
+| `amour-de-deutz` | 아모르 드 도츠 | ./assets/images/amour-de-deutz.webp | [Dailyshot - 아모르 드 도츠](https://dailyshot.co/m/item/9002) | 2026-12-01 |
+| `champagne-deutz-william-deutz` | 샴페인 도츠 윌리엄 도츠 | ./assets/images/champagne-deutz-william-deutz.webp | [Dailyshot - 샴페인 도츠 윌리엄 도츠](https://dailyshot.co/m/item/36310) | 2026-12-01 |
+| `deutz-brut-millesime` | 도츠, 브뤼 밀레짐 | ./assets/images/deutz-brut-millesime.webp | [Dailyshot - 도츠, 브뤼 밀레짐](https://dailyshot.co/m/item/8277) | 2026-12-01 |
+| `champagne-deutz-brut-classic` | 샴페인 도츠 브뤼 클래식 | ./assets/images/champagne-deutz-brut-classic.webp | [Dailyshot - 샴페인 도츠 브뤼 클래식](https://dailyshot.co/m/item/36305) | 2026-12-01 |
+| `champagne-deutz-brut-classic-1` | 샴페인 도츠 브뤼 클래식 1.5L | ./assets/images/champagne-deutz-brut-classic-1.webp | [Dailyshot - 샴페인 도츠 브뤼 클래식 1.5L](https://dailyshot.co/m/item/36307) | 2026-12-01 |
+| `champagne-deutz-brut-vintage` | 샴페인 도츠 브뤼 빈티지 2019 | ./assets/images/champagne-deutz-brut-vintage.webp | [Dailyshot - 샴페인 도츠 브뤼 빈티지 2019](https://dailyshot.co/m/item/36308) | 2026-12-01 |
+| `champagne-deutz-blanc-de-blanc` | 샴페인 도츠 블랑 드 블랑 밀레짐 | ./assets/images/champagne-deutz-blanc-de-blanc.webp | [Dailyshot - 샴페인 도츠 블랑 드 블랑 밀레짐](https://dailyshot.co/m/item/36309) | 2026-12-01 |
+| `piper-heidsieck-essentiel-blanc-de-blancs` | 파이퍼 하이직 에센셜 블랑 드 블랑 | ./assets/images/piper-heidsieck-essentiel-blanc-de-blancs.webp | [Dailyshot - 파이퍼 하이직 에센셜 블랑 드 블랑](https://dailyshot.co/m/item/35458) | 2026-12-01 |
+| `piper-heidsieck-cuvee-brut-x6` | 파이퍼 하이직 뀌베 브뤼 x6 | ./assets/images/piper-heidsieck-cuvee-brut-x6.webp | [Dailyshot - 파이퍼 하이직 뀌베 브뤼 x6](https://dailyshot.co/m/item/21094) | 2026-12-01 |
+| `piper-heidsieck-essentiel-brut` | 파이퍼 하이직 에센셜 브뤼 | ./assets/images/piper-heidsieck-essentiel-brut.webp | [Dailyshot - 파이퍼 하이직 에센셜 브뤼](https://dailyshot.co/m/item/35640) | 2026-12-01 |
+| `piper-heidsieck-essentiel-blanc-de-noirs` | 파이퍼 하이직 에센셜 블랑 드 누아 | ./assets/images/piper-heidsieck-essentiel-blanc-de-noirs.webp | [Dailyshot - 파이퍼 하이직 에센셜 블랑 드 누아](https://dailyshot.co/m/item/35457) | 2026-12-01 |
