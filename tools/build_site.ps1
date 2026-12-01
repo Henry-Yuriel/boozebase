@@ -244,6 +244,8 @@ foreach ($sub in @("css", "js")) {
 $imgTo = Join-Path $OutDir "assets\images"
 New-Item -ItemType Directory -Path $imgTo -Force | Out-Null
 & robocopy (Join-Path $root "assets\images") $imgTo /E /NFL /NDL /NJH /NJS /NP | Out-Null
+$favIco = Join-Path $src "favicon.ico"
+if (Test-Path $favIco) { Copy-Item -LiteralPath $favIco -Destination (Join-Path $OutDir "favicon.ico") -Force }
 
 # search / quiz index
 $idx = foreach ($b in $bottles) {
@@ -350,7 +352,7 @@ $homeGuidesHtml = ($homeGuideList | ForEach-Object { GuideCard $_ }) -join ""
 $featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
 $homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
 $homeBody = Fill $T.home @{ TOTAL = $total; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
-$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 4 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; logo = ($siteUrl + "/assets/images/logo-mark.png") } })) + '</script>'
+$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 5 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png"); width = 512; height = 512 } } })) + '</script>'
 Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description; body = $homeBody; page = "home"; nav = "home"; jsonld = $siteLd }
 
 # ---------- guide hub & article pages ----------
@@ -618,6 +620,8 @@ $hd = @"
   Cache-Control: public, max-age=86400
 /assets/images/*
   Cache-Control: public, max-age=2592000
+/favicon.ico
+  Cache-Control: public, max-age=86400
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
@@ -629,7 +633,7 @@ WriteText (Join-Path $OutDir "_headers") $hd
 
 # ---------- sync generated files to project root & package deploy ZIP ----------
 if (-not $SkipRootSync) {
-    foreach ($rf in @("index.html", "404.html", "ads.txt", "sitemap.xml", "robots.txt", "_redirects", "_headers")) {
+    foreach ($rf in @("index.html", "404.html", "favicon.ico", "ads.txt", "sitemap.xml", "robots.txt", "_redirects", "_headers")) {
         Copy-Item -Path (Join-Path $OutDir $rf) -Destination (Join-Path $root $rf) -Force
     }
     $syncDirs = @("test", "category", "picks", "bottle") + $legalSlugs
