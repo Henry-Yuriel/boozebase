@@ -327,7 +327,12 @@ ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 .guide-body th, .guide-body td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .guide-body th { font-weight: 800; color: var(--ink); white-space: nowrap; }
 .guide-body tr:last-child td { border-bottom: 0; }
-.guide-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.guide-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.author-box { margin-top: 32px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); display: grid; grid-template-columns: 48px 1fr; gap: 14px; align-items: start; }
+.author-box img { width: 48px; height: 48px; object-fit: contain; }
+.author-box b { display: block; font-size: 14.5px; color: var(--ink); }
+.author-box p { margin-top: 4px; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
+.author-box a { color: var(--accent-ink); font-weight: 700; text-decoration: underline; }
 
 .bottle-guide-sec { padding: 24px 0 20px; }
 .bottle-guide-box { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px 28px; display: grid; gap: 20px; }

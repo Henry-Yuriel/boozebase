@@ -190,6 +190,12 @@ $adsenseHead = $(if ($hasAdClient) {
 } else { "" })
 $adTestSlot = $(if ($adCfg -and $adCfg.slots -and $adCfg.slots.test_result) { ([string]$adCfg.slots.test_result).Trim() } else { "" })
 $reviewMode = [bool]($adCfg -and $adCfg.review_mode)
+$catalogRobots = $(if ($reviewMode) { "noindex,follow" } else { "index,follow,max-image-preview:large" })
+$footerDisclosure = $(if ($reviewMode) {
+    '<p><strong>' + (H $S.ftr_disc_review_title) + '</strong> ' + (H $S.ftr_disc_review_body) + '</p>'
+} else {
+    '<p><strong>' + (H $S.ftr_disc_live_title) + '</strong> ' + (H $S.ftr_disc_live_body) + '</p>'
+})
 
 function AdSlot([string]$slotKey, [string]$nativeKey) {
     $slotId = $(if ($adCfg -and $adCfg.slots -and $adCfg.slots.$slotKey) { ([string]$adCfg.slots.$slotKey).Trim() } else { "" })
@@ -205,13 +211,21 @@ function AdSlot([string]$slotKey, [string]$nativeKey) {
 
 function Page([string]$relPath, [hashtable]$p) {
     $canon = $siteUrl + $p.path
+    $robotsVal = $(if ($p.robots) { [string]$p.robots } else { "index,follow,max-image-preview:large" })
+    $noAdPage = ($robotsVal -match "noindex") -or ($p.page -eq "404")
     $map = @{
-        TITLE = (H $p.title); DESC = (H $p.desc); CANONICAL = $canon; ROBOTS = $(if ($p.robots) { $p.robots } else { "index,follow,max-image-preview:large" })
+        TITLE = (H $p.title); DESC = (H $p.desc); CANONICAL = $canon; ROBOTS = $robotsVal
         NAVER_VERIFY = $site.naver_verification; GOOGLE_VERIFY = $site.google_verification
         OG_TYPE = $(if ($p.ogType) { $p.ogType } else { "website" })
         OG_IMAGE = $(if ($p.ogImage) { $p.ogImage } else { $siteUrl + "/assets/images/og-cover.png" })
-        BUILD = $build; ADSENSE_HEAD = $adsenseHead; ADSENSE_CLIENT = $(if ($hasAdClient) { (H $adClient) } else { "" }); ADSENSE_TEST_SLOT = (H $adTestSlot)
-        JSONLD = [string]$p.jsonld; PAGE = $p.page; ENDPOINT_ATTR = $(if ($p.page -eq "bottle" -and $site.reviews_endpoint) { ' data-endpoint="' + (H $site.reviews_endpoint) + '"' } else { "" })
+        BUILD = $build
+        ADSENSE_HEAD = $(if ($noAdPage) { "" } else { $adsenseHead })
+        ADSENSE_CLIENT = $(if (-not $noAdPage -and $hasAdClient) { (H $adClient) } else { "" })
+        ADSENSE_TEST_SLOT = $(if ($noAdPage) { "" } else { (H $adTestSlot) })
+        JSONLD = [string]$p.jsonld; PAGE = $p.page
+        ENDPOINT_ATTR = $(if ($p.page -eq "bottle" -and $site.reviews_endpoint) { ' data-endpoint="' + (H $site.reviews_endpoint) + '"' } else { "" })
+        REVIEW_ATTR = $(if ($reviewMode) { ' data-review-mode="1"' } else { "" })
+        FOOTER_DISCLOSURE = $footerDisclosure
         BODY = $p.body; TOTAL = $total; FOOTER_CATS = $footerCats; FOOTER_PICKS = $footerPicks; SCRIPTS = [string]$p.scripts
     }
     $map[("NAV_" + [string]$p.nav)] = "is-active"
@@ -264,10 +278,12 @@ function ReviewCard($r) {
 
 # ---------- guides load ----------
 $guideOrder = @(
-    "whisky-beginner-guide", "cask-guide", "peat-islay-guide", "japanese-whisky-guide", "whisky-tasting-method", "highball-guide",
-    "wine-label-guide", "red-wine-grapes", "white-sparkling-guide", "wine-serving-guide",
-    "sake-grade-guide", "sake-temperature-guide", "korean-spirits-guide",
-    "meat-pairing-guide", "seafood-pairing-guide", "glassware-guide", "gift-guide", "home-bar-budget"
+    "whisky-beginner-guide", "bourbon-rye-guide", "cask-guide", "scotch-regions-guide", "peat-islay-guide", "japanese-whisky-guide", "whisky-tasting-method", "whisky-storage-oxidation-guide",
+    "wine-label-guide", "old-vs-new-world-wine", "red-wine-grapes", "white-sparkling-guide", "champagne-dosage-style-guide", "dessert-fortified-wine-guide", "wine-serving-guide",
+    "sake-grade-guide", "sake-rice-yeast-guide", "sake-temperature-guide",
+    "korean-spirits-guide", "baijiu-aroma-guide", "cognac-brandy-guide", "gin-tequila-rum-guide",
+    "korean-dining-pairing-guide", "meat-pairing-guide", "seafood-pairing-guide", "cheese-charcuterie-pairing", "dessert-chocolate-pairing-guide",
+    "highball-guide", "home-bar-ice-cocktails", "glassware-guide", "gift-guide", "home-bar-budget"
 )
 $guidesDir = Join-Path $src "guides"
 $guidesRaw = @{}
@@ -339,11 +355,18 @@ $adListBottom = AdSlot "list_bottom" "list_bottom"
 $adBottleMid = AdSlot "bottle_mid" "home_mid"
 $adBottleBottom = AdSlot "bottle_bottom" ""
 
-$homeGuideSlugs = @("whisky-beginner-guide", "wine-label-guide", "sake-grade-guide", "highball-guide", "meat-pairing-guide", "glassware-guide")
+$homeGuideSlugs = @(
+    "whisky-beginner-guide", "bourbon-rye-guide",
+    "wine-label-guide", "old-vs-new-world-wine",
+    "champagne-dosage-style-guide", "sake-grade-guide",
+    "sake-rice-yeast-guide", "korean-spirits-guide",
+    "baijiu-aroma-guide", "korean-dining-pairing-guide",
+    "cheese-charcuterie-pairing", "home-bar-ice-cocktails"
+)
 $homeGuideList = @($homeGuideSlugs | Where-Object { $guidesRaw.ContainsKey($_) } | ForEach-Object { $guidesRaw[$_] })
-if ($homeGuideList.Count -lt 6) {
+if ($homeGuideList.Count -lt 12) {
     foreach ($g in $guides) {
-        if ($homeGuideList.Count -ge 6) { break }
+        if ($homeGuideList.Count -ge 12) { break }
         if (-not ($homeGuideList | Where-Object { $_.slug -eq $g.slug })) { $homeGuideList += $g }
     }
 }
@@ -351,7 +374,7 @@ $homeGuidesHtml = ($homeGuideList | ForEach-Object { GuideCard $_ }) -join ""
 
 $featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
 $homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
-$homeBody = Fill $T.home @{ TOTAL = $total; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
+$homeBody = Fill $T.home @{ TOTAL = $total; GUIDE_COUNT = $guides.Count; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
 $siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 5 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png"); width = 512; height = 512 } } })) + '</script>'
 Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description; body = $homeBody; page = "home"; nav = "home"; jsonld = $siteLd }
 
@@ -410,14 +433,14 @@ foreach ($c in $cfg.categories) {
     $sub = ($cfg.categories | ForEach-Object { '<a href="/category/' + $_.slug + '/"' + $(if ($_.key -eq $k) { ' class="is-active" aria-current="page"' } else { "" }) + '>' + $_.emoji + ' ' + (H $_.label) + '</a>' }) -join ""
     $body = Fill $T.list @{ CRUMB = (H $c.label); EMOJI = $c.emoji; H1 = (H $c.label); INTRO = (H $c.desc); SUBNAV = $sub; FLAVOR_BUTTONS = (FlavorButtons $members); COUNT = $members.Count; CARDS = (($members | ForEach-Object { Card $_ }) -join ""); TOTAL = $total; AD_LIST_TOP = $adListTop; AD_LIST_BOTTOM = $adListBottom }
     $vars = @{ label = $c.label; count = $members.Count; desc = $c.desc }
-    Page ("category\" + $c.slug + "\index.html") @{ path = ("/category/" + $c.slug + "/"); title = (Fmt $S.title_category $vars); desc = (Fmt $S.desc_category $vars); body = $body; page = "list"; nav = $c.slug; jsonld = (Crumbs @(@("Home", "/"), @($c.label, ("/category/" + $c.slug + "/")))) }
+    Page ("category\" + $c.slug + "\index.html") @{ path = ("/category/" + $c.slug + "/"); title = (Fmt $S.title_category $vars); desc = (Fmt $S.desc_category $vars); body = $body; page = "list"; nav = $c.slug; robots = $catalogRobots; jsonld = (Crumbs @(@("Home", "/"), @($c.label, ("/category/" + $c.slug + "/")))) }
 }
 foreach ($pk in $cfg.picks) {
     $members = @($pickMembers[$pk.slug])
     $sub = ($cfg.picks | ForEach-Object { '<a href="/picks/' + $_.slug + '/"' + $(if ($_.slug -eq $pk.slug) { ' class="is-active" aria-current="page"' } else { "" }) + '>' + $_.emoji + ' ' + (H $_.short) + '</a>' }) -join ""
     $body = Fill $T.list @{ CRUMB = (H $S.crumb_picks) + " &rsaquo; " + (H $pk.title); EMOJI = $pk.emoji; H1 = (H $pk.title); INTRO = (H $pk.desc); SUBNAV = $sub; FLAVOR_BUTTONS = (FlavorButtons $members); COUNT = $members.Count; CARDS = (($members | ForEach-Object { Card $_ }) -join ""); TOTAL = $total; AD_LIST_TOP = $adListTop; AD_LIST_BOTTOM = $adListBottom }
     $vars = @{ title = $pk.title; count = $members.Count; desc = $pk.desc }
-    Page ("picks\" + $pk.slug + "\index.html") @{ path = ("/picks/" + $pk.slug + "/"); title = (Fmt $S.title_pick $vars); desc = (Fmt $S.desc_pick $vars); body = $body; page = "list"; nav = "picks"; jsonld = (Crumbs @(@("Home", "/"), @($pk.title, ("/picks/" + $pk.slug + "/")))) }
+    Page ("picks\" + $pk.slug + "\index.html") @{ path = ("/picks/" + $pk.slug + "/"); title = (Fmt $S.title_pick $vars); desc = (Fmt $S.desc_pick $vars); body = $body; page = "list"; nav = "picks"; robots = $catalogRobots; jsonld = (Crumbs @(@("Home", "/"), @($pk.title, ("/picks/" + $pk.slug + "/")))) }
 }
 
 # ---------- bottle pages ----------
@@ -474,27 +497,37 @@ function BottleGuidesLinks($b) {
     if ($b.cat -eq "whisky") {
         if ($b.tags -contains "smoky") { & $addSlug "peat-islay-guide" }
         if ($b.tags -contains "sherry") { & $addSlug "cask-guide" }
+        if ($b.tags -contains "sweet") { & $addSlug "bourbon-rye-guide" }
         if ($b.tags -contains "highball") { & $addSlug "highball-guide" }
+        & $addSlug "scotch-regions-guide"
         & $addSlug "whisky-tasting-method"
+        & $addSlug "whisky-storage-oxidation-guide"
         & $addSlug "whisky-beginner-guide"
     } elseif ($b.cat -eq "red_wine") {
         & $addSlug "red-wine-grapes"
+        & $addSlug "old-vs-new-world-wine"
         & $addSlug "wine-label-guide"
         & $addSlug "wine-serving-guide"
     } elseif ($b.cat -eq "white_wine") {
+        if ($b.tags -contains "sparkling") { & $addSlug "champagne-dosage-style-guide" }
+        if ($b.tags -contains "sweet") { & $addSlug "dessert-fortified-wine-guide" }
         & $addSlug "white-sparkling-guide"
+        & $addSlug "old-vs-new-world-wine"
         & $addSlug "wine-serving-guide"
-        & $addSlug "wine-label-guide"
     } elseif ($b.cat -eq "sake") {
         & $addSlug "sake-grade-guide"
+        & $addSlug "sake-rice-yeast-guide"
         & $addSlug "sake-temperature-guide"
     } else {
+        if ($b.id -match "moutai|wuliang|fenjiu|yanghe|yantai|goryang|kaoliang|luzhou|xi-feng") { & $addSlug "baijiu-aroma-guide" }
+        if ($b.id -match "hennessy|remy|martell|courvoisier|camus|cognac|armagnac|calvados") { & $addSlug "cognac-brandy-guide" }
+        if ($b.id -match "gin|tequila|patron|don-julio|1800|rum|zacapa|diplomatico|bacardi") { & $addSlug "gin-tequila-rum-guide" }
         & $addSlug "korean-spirits-guide"
-        if ($b.tags -contains "highball") { & $addSlug "highball-guide" }
-        & $addSlug "glassware-guide"
+        if ($b.tags -contains "highball") { & $addSlug "home-bar-ice-cocktails" }
     }
-    if ($b.groups -contains "meat") { & $addSlug "meat-pairing-guide" }
+    if ($b.groups -contains "meat") { & $addSlug "meat-pairing-guide"; & $addSlug "korean-dining-pairing-guide" }
     elseif ($b.groups -contains "seafood") { & $addSlug "seafood-pairing-guide" }
+    elseif ($b.groups -contains "dessert") { & $addSlug "cheese-charcuterie-pairing"; & $addSlug "dessert-chocolate-pairing-guide" }
     & $addSlug "glassware-guide"
     & $addSlug "home-bar-budget"
 
@@ -534,25 +567,35 @@ foreach ($b in $bottles) {
     if ($o3) { $sim += $cardCache[$o3.id] }
     if ($o4) { $sim += $cardCache[$o4.id] }
 
-    $sourceHtml = $(if ($b.sourceUrl -match "^https?://") { '<a href="' + (H $b.sourceUrl) + '" target="_blank" rel="nofollow noopener noreferrer">' + (H $S.source_prefix) + ': ' + (H $b.listing) + '</a>' } else { (H $S.source_none) })
+    $sourceHtml = $(if ($reviewMode) {
+        if ($b.listing) { (H $S.source_prefix) + ': ' + (H $b.listing) } else { (H $S.source_none) }
+    } elseif ($b.sourceUrl -match "^https?://") {
+        '<a href="' + (H $b.sourceUrl) + '" target="_blank" rel="nofollow noopener noreferrer">' + (H $S.source_prefix) + ': ' + (H $b.listing) + '</a>'
+    } else {
+        (H $S.source_none)
+    })
     $priceNote = $(if ($b.isPriceNote) { (H $b.note) + ' ' + (H $S.price_note_default) } else { (H $S.price_note_default) })
     $tasting = $(if ($b.note -and -not $b.isPriceNote) { '<div class="note"><b>' + (H $S.tasting_label) + '</b> &middot; ' + (H $b.note) + '</div>' } else { "" })
     $seed = @($seedAll | Where-Object { $_.product_id -eq $b.id } | ForEach-Object { [ordered]@{ submitted_at = $_.submitted_at; product_id = $_.product_id; nickname = $_.nickname; rating = $_.rating; pairing_snack = $_.pairing_snack; comment = $_.comment } })
     $seedJson = $(if ($seed.Count -gt 0) { ConvertTo-Json -InputObject $seed -Depth 3 -Compress } else { "[]" })
     $tagText = ($b.tags | Select-Object -First 2 | ForEach-Object { $flavorLabel[$_] }) -join ", "
+    $snackRel = $(if ($b.snackPartner) { "sponsored nofollow noopener" } else { "nofollow noopener" })
+    $snackCtaHtml = $(if ($reviewMode) { "" } else { '<a class="btn btn-primary btn-sm" href="' + (H $b.snackUrl) + '" target="_blank" rel="' + $snackRel + '">' + (H $S.snack_cta) + '</a>' })
+    $barwareCtaHtml = $(if ($reviewMode) { "" } else { '<a class="btn btn-ghost btn-sm" href="' + (H $b.bw.url) + '" target="_blank" rel="sponsored nofollow noopener">' + (H $S.barware_cta) + '</a>' })
+    $affDiscHtml = $(if ($reviewMode) { "" } else { '<p class="disclosure">' + (H $S.affiliate_disclosure) + '</p>' })
 
     $body = Fill $T.bottle @{
         ID = (H $b.id); NAME = (H $b.name); IMG = (H $b.img); VOL = $b.vol; CAT_URL = ("/category/" + $b.catSlug + "/"); CAT_LABEL = (H $b.catLabel); CAT_EMOJI = $b.catEmoji; CAT_KEY = $b.cat
         TAG_CHIPS = (TagChips $b 4); PRICE = (Won $b.price); CHECKED = (H $b.checked); SOURCE_HTML = $sourceHtml; PRICE_BAND = (H (PriceBand $b.price)); PRICE_NOTE = $priceNote
-        TASTING_NOTE = $tasting; PAIRING = (H $b.pairing); SNACK_URL = (H $b.snackUrl); SNACK_REL = $(if ($b.snackPartner) { "sponsored nofollow noopener" } else { "nofollow noopener" })
-        BARWARE_LABEL = (H $b.bw.label); BARWARE_REASON = (H $b.bw.reason); BARWARE_URL = (H $b.bw.url)
+        TASTING_NOTE = $tasting; PAIRING = (H $b.pairing); SNACK_CTA = $snackCtaHtml
+        BARWARE_LABEL = (H $b.bw.label); BARWARE_REASON = (H $b.bw.reason); BARWARE_CTA = $barwareCtaHtml; AFFILIATE_DISCLOSURE = $affDiscHtml
         BOTTLE_GUIDE = (BottleGuideHtml $b); BOTTLE_GUIDES = (BottleGuidesLinks $b)
         SIMILAR_CARDS = $sim; SEED_JSON = $seedJson; AD_BOTTLE_MID = $adBottleMid; AD_BOTTLE_BOTTOM = $adBottleBottom
     }
     $vars = @{ name = $b.name; vol = $b.vol; price = (Won $b.price); tags = $tagText; cat = $b.catLabel; pairing = $b.pairing }
     Page ("bottle\" + $b.id + "\index.html") @{
         path = $b.url; title = (Fmt $S.title_bottle $vars); desc = (Fmt $S.desc_bottle $vars); body = $body; page = "bottle"; nav = $b.catSlug
-        ogType = "article"; ogImage = ($siteUrl + $b.img)
+        ogType = "article"; ogImage = ($siteUrl + $b.img); robots = $catalogRobots
         jsonld = (Crumbs @(@("Home", "/"), @($b.catLabel, ("/category/" + $b.catSlug + "/")), @($b.name, $b.url)))
     }
 }
@@ -593,12 +636,29 @@ $adsTxt = $(if ($hasAdClient) { "google.com, $pubNo, DIRECT, f08c47fec0942fa0`n"
 WriteText (Join-Path $OutDir "ads.txt") $adsTxt
 
 $today = Get-Date -Format "yyyy-MM-dd"
-$guideUrls = $(if ($guides.Count -gt 0) { @("/guide/") + @($guides | ForEach-Object { $_.url }) } else { @() })
-$urls = @("/", "/test/") + $guideUrls + @($legalSlugs | ForEach-Object { "/" + $_ + "/" }) + @($cfg.categories | ForEach-Object { "/category/" + $_.slug + "/" }) + @($cfg.picks | ForEach-Object { "/picks/" + $_.slug + "/" }) + @($bottles | ForEach-Object { $_.url })
+$smEntries = New-Object System.Collections.ArrayList
+[void]$smEntries.Add(@("/", $today))
+[void]$smEntries.Add(@("/test/", $today))
+if ($guides.Count -gt 0) {
+    [void]$smEntries.Add(@("/guide/", $today))
+    foreach ($g in $guides) {
+        $gMod = $(if ($g.updated -match "^\d{4}-\d{2}-\d{2}$") { $g.updated } else { $today })
+        [void]$smEntries.Add(@($g.url, $gMod))
+    }
+}
+foreach ($ls in $legalSlugs) { [void]$smEntries.Add(@(("/" + $ls + "/"), $today)) }
+if (-not $reviewMode) {
+    foreach ($c in $cfg.categories) { [void]$smEntries.Add(@(("/category/" + $c.slug + "/"), $today)) }
+    foreach ($pk in $cfg.picks) { [void]$smEntries.Add(@(("/picks/" + $pk.slug + "/"), $today)) }
+    foreach ($b in $bottles) {
+        $bMod = $(if ($b.checked -match "^\d{4}-\d{2}-\d{2}$") { $b.checked } else { $today })
+        [void]$smEntries.Add(@($b.url, $bMod))
+    }
+}
 $sm = New-Object System.Text.StringBuilder
 [void]$sm.AppendLine('<?xml version="1.0" encoding="UTF-8"?>')
 [void]$sm.AppendLine('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
-foreach ($u in $urls) { [void]$sm.AppendLine("  <url><loc>" + $siteUrl + $u + "</loc><lastmod>" + $today + "</lastmod></url>") }
+foreach ($ent in $smEntries) { [void]$sm.AppendLine("  <url><loc>" + $siteUrl + $ent[0] + "</loc><lastmod>" + $ent[1] + "</lastmod></url>") }
 [void]$sm.AppendLine('</urlset>')
 WriteText (Join-Path $OutDir "sitemap.xml") $sm.ToString()
 WriteText (Join-Path $OutDir "robots.txt") ("User-agent: *`nAllow: /`nSitemap: " + $siteUrl + "/sitemap.xml`n")

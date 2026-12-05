@@ -26,15 +26,15 @@
           <div class="pair">
             <span class="pair-ico" aria-hidden="true">🍴</span>
             <div class="pair-txt"><small>어울리는 안주</small><b>{{PAIRING}}</b><p>이 술의 풍미를 살려주는 추천 조합이에요.</p></div>
-            <a class="btn btn-primary btn-sm" href="{{SNACK_URL}}" target="_blank" rel="{{SNACK_REL}}">안주 보러가기 ↗</a>
+            {{SNACK_CTA}}
           </div>
           <div class="pair">
             <span class="pair-ico" aria-hidden="true">🥃</span>
             <div class="pair-txt"><small>추천 전용잔</small><b>{{BARWARE_LABEL}}</b><p>{{BARWARE_REASON}}</p></div>
-            <a class="btn btn-ghost btn-sm" href="{{BARWARE_URL}}" target="_blank" rel="sponsored nofollow noopener">잔 보러가기 ↗</a>
+            {{BARWARE_CTA}}
           </div>
         </div>
-        <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (주류가 아닌 안주·잔 상품 링크입니다.)</p>
+        {{AFFILIATE_DISCLOSURE}}
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:18px">
           <button type="button" class="btn btn-ghost btn-sm" data-share>🔗 링크 복사</button>
           <a class="btn btn-ghost btn-sm" href="/test/">✨ 나에게 맞는 술 찾기</a>

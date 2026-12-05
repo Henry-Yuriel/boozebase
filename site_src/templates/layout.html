@@ -28,18 +28,18 @@
 {{ADSENSE_HEAD}}
 {{JSONLD}}
 </head>
-<body data-page="{{PAGE}}"{{ENDPOINT_ATTR}} data-ad-client="{{ADSENSE_CLIENT}}" data-ad-test-slot="{{ADSENSE_TEST_SLOT}}">
+<body data-page="{{PAGE}}"{{ENDPOINT_ATTR}}{{REVIEW_ATTR}} data-ad-client="{{ADSENSE_CLIENT}}" data-ad-test-slot="{{ADSENSE_TEST_SLOT}}">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="hdr">
   <div class="wrap hdr-row">
-    <a class="logo" href="/" aria-label="Booze Base 홈"><img class="logo-img" src="/assets/images/logo.png" alt="Booze Base" width="164" height="36" decoding="async"><small class="logo-sub">LIQUOR ARCHIVE</small></a>
+    <a class="logo" href="/" aria-label="Booze Base 홈"><img class="logo-img" src="/assets/images/logo.png" alt="Booze Base" width="164" height="36" decoding="async"><small class="logo-sub">LIQUOR &amp; PAIRING MAGAZINE</small></a>
     <nav class="nav" aria-label="주 메뉴">
+      <a href="/guide/" data-ico="📖" class="{{NAV_guide}}">주류 가이드</a>
       <a href="/category/whisky/" data-ico="🥃" class="{{NAV_whisky}}">위스키</a>
       <a href="/category/red-wine/" data-ico="🍷" class="{{NAV_red-wine}}">와인</a>
       <a href="/category/white-wine/" data-ico="🥂" class="nav-hide-m {{NAV_white-wine}}">화이트</a>
       <a href="/category/sake/" data-ico="🍶" class="{{NAV_sake}}">사케</a>
       <a href="/category/spirits/" data-ico="🍸" class="nav-hide-m {{NAV_spirits}}">스피릿</a>
-      <a href="/guide/" data-ico="📖" class="{{NAV_guide}}">가이드</a>
       <a href="/test/" data-ico="✨" class="nav-cta {{NAV_test}}">취향 테스트</a>
     </nav>
     <button type="button" class="search-btn" data-search-open aria-label="술 검색">
@@ -55,7 +55,7 @@
     <div class="ftr-grid">
       <div>
         <a class="logo" href="/" aria-label="Booze Base 홈"><img class="logo-img logo-img-ftr" src="/assets/images/logo.png" alt="Booze Base" width="173" height="38" loading="lazy" decoding="async"></a>
-        <p style="margin-top:12px;max-width:380px">위스키·와인·사케·스피릿 {{TOTAL}}종의 판매처 확인 가격과 맛 특징, 어울리는 안주를 기록하는 주류 정보 아카이브입니다. 주류를 직접 판매하지 않습니다.</p>
+        <p style="margin-top:12px;max-width:380px">위스키·와인·사케·전통주의 양조·숙성 원리와 미식 페어링 가이드를 연재하고, {{TOTAL}}종의 테이스팅 아카이브를 기록하는 비판매 주류 교양 미디어입니다.</p>
       </div>
       <div>
         <h3>카테고리</h3>
@@ -76,8 +76,8 @@
       </div>
     </div>
     <div class="ftr-legal">
-      <p><strong>광고·제휴 안내</strong> 이 사이트에는 Google AdSense 광고 및 쿠팡 파트너스 제휴 링크(안주·잔 등 주류 외 상품)가 포함되어 있으며, 이를 통해 운영자가 일정액의 광고 수익 및 수수료를 제공받습니다.</p>
-      <p><strong>가격 안내</strong> 표시 가격은 확인일 기준 판매처 공개 가격으로 실시간 최저가·재고가 아닙니다. 구매 전 판매처에서 다시 확인하세요.</p>
+      {{FOOTER_DISCLOSURE}}
+      <p><strong>데이터 안내</strong> 아카이브에 수록된 시세 정보는 확인일 기준 공개 참고 자료이며 실시간 판매가·재고를 보증하지 않습니다. 주류 통신판매·중개·알선을 일체 수행하지 않습니다.</p>
       <p><strong>19세 미만 청소년 음주 금지</strong> 지나친 음주는 뇌졸중, 기억력 손상이나 치매를 유발합니다. 임신 중 음주는 기형아 출생 위험을 높입니다.</p>
       <p>© <span data-year>2026</span> Booze Base</p>
     </div>

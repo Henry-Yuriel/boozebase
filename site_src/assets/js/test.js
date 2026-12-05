@@ -145,6 +145,7 @@
         return '<div class="result-item"><img src="' + esc(safeUrl(it.i, "")) + '" alt="" width="88" height="88" loading="lazy"><div><b><a href="/bottle/' + esc(encodeURIComponent(String(it.id || ""))) + '/">' + esc(it.n) + "</a></b><small>" + esc(CAT[it.c]) + " · " + won(it.p) + " · 🍴 " + esc(it.a) + '</small></div><span class="match">' + pct + "% 일치</span></div>";
       }).join("");
       var top1Html = "";
+      var isReviewMode = document.body.getAttribute("data-review-mode") === "1";
       if (top.length) {
         var b1 = top[0].it;
         var snackFallback = "https://www.coupang.com/np/search?q=" + encodeURIComponent(b1.a || "");
@@ -152,6 +153,15 @@
         var glassHref = safeUrl(b1.bu, "https://link.coupang.com/a/imWxSqsElU");
         var glassLabel = b1.bl || "추천 전용 테이스팅 잔";
         var b1Url = "/bottle/" + esc(encodeURIComponent(String(b1.id || ""))) + "/";
+        var ctasHtml = isReviewMode
+          ? '<div class="result-top-ctas"><a class="btn btn-dark btn-sm" href="' + b1Url + '">테이스팅 프로필 자세히 보기 →</a><a class="btn btn-ghost btn-sm" href="/guide/">주종별 가이드 읽기</a></div>'
+          : '<div class="result-top-ctas">' +
+              '<a class="btn btn-primary btn-sm" href="' + esc(snackHref) + '" target="_blank" rel="sponsored nofollow noopener">🍴 추천 안주 보러가기 ↗</a>' +
+              '<a class="btn btn-ghost btn-sm" href="' + esc(glassHref) + '" target="_blank" rel="sponsored nofollow noopener">🥃 전용잔 보러가기 ↗</a>' +
+            '</div>';
+        var discHtml = isReviewMode
+          ? ""
+          : '<p class="disclosure" style="margin-top:10px">이 영역은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (비주류 식품·식기류 링크)</p>';
         top1Html =
           '<div class="result-top-card">' +
             '<div class="result-top-head"><span class="chip chip-accent">🥇 1위 맞춤 보틀 & 페어링</span><a class="more" href="' + b1Url + '">상세 정보 보기 →</a></div>' +
@@ -161,13 +171,10 @@
                 '<h3><a href="' + b1Url + '">' + esc(b1.n) + '</a></h3>' +
                 '<p class="result-top-meta">' + esc(CAT[b1.c]) + ' · ' + esc(b1.v) + 'ml · 확인가 <b>' + won(b1.p) + '</b></p>' +
                 '<p class="result-top-pair">🍴 어울리는 안주: <b>' + esc(b1.a) + '</b> · 🥃 ' + esc(glassLabel) + '</p>' +
-                '<div class="result-top-ctas">' +
-                  '<a class="btn btn-primary btn-sm" href="' + esc(snackHref) + '" target="_blank" rel="sponsored nofollow noopener">🍴 추천 안주 보러가기 ↗</a>' +
-                  '<a class="btn btn-ghost btn-sm" href="' + esc(glassHref) + '" target="_blank" rel="sponsored nofollow noopener">🥃 전용잔 보러가기 ↗</a>' +
-                '</div>' +
+                ctasHtml +
               '</div>' +
             '</div>' +
-            '<p class="disclosure" style="margin-top:10px">이 영역은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (비주류 식품·식기류 링크)</p>' +
+            discHtml +
           '</div>';
       }
       var adClient = document.body.getAttribute("data-ad-client") || "";

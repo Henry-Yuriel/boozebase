@@ -3,8 +3,8 @@
                  "name":  "Booze Base",
                  "name_en":  "BOOZE BASE",
                  "url":  "https://boozebase.netlify.app",
-                 "tagline":  "내 취향에 맞는 한 병, 2분이면 찾아드려요",
-                 "description":  "위스키·와인·사케·스피릿 5,000종의 판매처 확인 가격, 맛 특징, 어울리는 안주를 한곳에서. 2분 취향 테스트로 나에게 맞는 술을 찾아보세요.",
+                 "tagline":  "술 한 잔의 과학부터 어울리는 식탁까지, 주류 교양 매거진",
+                 "description":  "위스키·와인·사케·전통주의 양조·숙성 원리부터 한식·생선회·치즈 페어링 공식까지. 깊이 있는 주류 가이드와 취향 진단을 제공하는 비판매 주류 미디어입니다.",
                  "reviews_endpoint":  "https://script.google.com/macros/s/AKfycbwwhOk1-90F4qBCmyrBqFBKFsWhNuPpPvYjAkI3vh_ii0Zt3Dpa5KUWMr2W2g8sTFEn/exec",
                  "naver_verification":  "33a1cd7f05b0745cff0c332f1f365fa3abb41a01",
                  "google_verification":  "o0wLy0vl3lVW660mIVvPqYmRBxxpVPCfqjMkg5j7dqE",
@@ -12,7 +12,7 @@
                  "operator_name":  "Booze Base 편집팀"
              },
     "strings":  {
-                    "title_home":  "Booze Base — 내 취향에 맞는 술 찾기 | 위스키·와인·사케 가격과 안주 추천",
+                    "title_home":  "Booze Base — 주류 심층 가이드·테이스팅·음식 페어링 매거진",
                     "title_category":  "{label} 추천·가격 비교 {count}종 | Booze Base",
                     "desc_category":  "{label} {count}종의 온라인 확인 가격, 맛 특징, 어울리는 안주를 한눈에 비교하세요. {desc}",
                     "title_pick":  "{title} {count}선 | Booze Base",
@@ -44,7 +44,7 @@
                     "title_guides":  "주류 가이드 — 위스키·와인·사케·전통주 입문부터 페어링까지 | Booze Base",
                     "desc_guides":  "위스키 입문, 와인 라벨 읽는 법, 사케 등급, 증류식 소주, 음식 페어링과 전용잔까지. Booze Base 편집팀이 직접 정리한 주류 가이드 모음입니다.",
                     "guides_h1":  "주류 가이드",
-                    "guides_intro":  "처음 한 병을 고르는 법부터 숙성·품종·등급의 원리, 음식과의 페어링까지. 5,000종 보틀 데이터를 정리하며 쌓은 주류 지식을 읽기 쉬운 글로 풀었습니다.",
+                    "guides_intro":  "처음 한 병을 고르는 기준부터 캐스크·품종·정미율의 과학, 한국 식탁에 맞춘 음식 페어링 공식까지. Booze Base 편집팀이 직접 집필하고 검수한 심층 아티클 모음입니다.",
                     "guide_toc":  "이 글의 목차",
                     "guide_read_more":  "읽어보기 →",
                     "bg_title":  "{name}, 이렇게 즐겨 보세요",
@@ -59,7 +59,14 @@
                     "bg_tagpeers":  "같은 \u0027{tag}\u0027 계열로 분류된 {cat}는 총 {count}종입니다. 취향이 비슷하다면 아래 \u0027비슷한 맛의 보틀\u0027에서 가격대별로 비교해 보세요.",
                     "bottle_guides_h2":  "이 술을 더 잘 즐기기 위한 가이드",
                     "bottle_guides_p":  "주종·맛·페어링과 직접 이어지는 에디토리얼 가이드를 함께 읽어보세요.",
-                    "guide_related_bottles":  "이 글에 나온 보틀"
+                    "guide_related_bottles":  "이 글에 나온 보틀",
+                    "snack_cta":  "안주 보러가기 ↗",
+                    "barware_cta":  "잔 보러가기 ↗",
+                    "affiliate_disclosure":  "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (주류가 아닌 안주·잔 상품 링크입니다.)",
+                    "ftr_disc_review_title":  "편집 및 운영 원칙",
+                    "ftr_disc_review_body":  "Booze Base는 주류의 통신판매·구매 대행·중개를 일체 수행하지 않으며, 독자적인 테이스팅 가이드와 미식 페어링 해설을 제공하는 비판매 주류 교양 미디어입니다.",
+                    "ftr_disc_live_title":  "광고·제휴 안내",
+                    "ftr_disc_live_body":  "이 사이트에는 Google AdSense 광고 및 쿠팡 파트너스 제휴 링크(안주·잔 등 주류 외 상품)가 포함되어 있으며, 이를 통해 운영자가 일정액의 광고 수익 및 수수료를 제공받습니다."
                 },
     "categories":  [
                        {
@@ -794,6 +801,10 @@
                                              {
                                                  "h2":  "3. 주류 비판매 원칙 및 수익 모델 안내",
                                                  "p":  "Booze Base는 주류 통신판매나 구매 대행, 알선을 일체 수행하지 않습니다. 사이트 운영 및 지속적인 데이터 갱신을 위해 Google AdSense 디스플레이 광고와 쿠팡 파트너스 제휴 링크(치즈·스테이크 등 페어링 식품 및 크리스탈 전용잔·홈바 용품 등 비주류 상품 한정)를 게재하며, 이에 따른 수수료를 제공받을 수 있습니다."
+                                             },
+                                             {
+                                                 "h2":  "4. 편집 기준 및 팩트체크 원칙 (Editorial Policy)",
+                                                 "p":  "Booze Base의 모든 가이드 아티클은 스카치 위스키 협회(SWA), 프랑스 원산지 통제 명칭(AOC/BNIC), 미국 주류담배과세무역청(TTB), 일본 국세청 특정명칭주 표시 기준 및 국내 주세법 등 공인 기관의 규격과 양조학 문헌을 교차 확인하여 작성됩니다. 단순 광고성 미사여구나 확인되지 않은 속설을 배제하고 원료·발효·증류·숙성·온도라는 객관적 지표를 기준으로 설명하며, 독자의 오류 제보(anymangs979@gmail.com)가 접수되면 검토 후 본문과 수정일을 즉시 갱신합니다."
                                              }
                                          ]
                         },
