@@ -2,7 +2,7 @@
 
 빌드 도구나 별도 백엔드 서버 없이 동작하는 정적 Jamstack 웹 애플리케이션입니다. `index.html`이 `config.js`, `app.js`, `liquor_data.json`을 읽어 브라우저에서 렌더링하며, Google Sheets + Apps Script(`Code.gs`)를 서버리스 백엔드로 활용합니다.
 
-- **운영 URL**: https://boozebase.netlify.app
+- **운영 URL**: https://www.theboozebase.com
 
 ---
 
@@ -38,7 +38,7 @@
 ## 설정 및 배포 가이드
 
 ### 1. `config.js`
-- `siteUrl`: `"https://boozebase.netlify.app"`으로 설정되어 있습니다.
+- `siteUrl`: `"https://www.theboozebase.com"`으로 설정되어 있습니다.
 - `email.endpoint`: Google Apps Script 웹 앱 배포 URL이 연결되어 있습니다.
 - `affiliate.links` 및 `affiliate.pairingCategoryLinks`: 발급받은 쿠팡 파트너스 단축 URL이 매핑되어 있습니다.
 
@@ -50,7 +50,7 @@
    - 만약 새 웹 앱 URL이 발급되었다면 `config.js`의 `email.endpoint` 값만 새 URL로 교체하세요.
 4. 첫 리뷰가 등록되거나 스프레드시트를 새로고침하면 `Waitlist` 시트 외에 `Reviews` 시트가 자동으로 생성됩니다.
 
-### 3. Netlify 정적 배포 (`boozebase.netlify.app`)
+### 3. Netlify 정적 배포 (`www.theboozebase.com`)
 1. [Netlify 대시보드](https://app.netlify.com/)에서 `boozebase` 사이트의 **Deploys** 탭으로 이동합니다.
 2. 프로젝트 폴더(`liquarTracker_prj`) 또는 생성된 `liquortrack-final-deploy.zip` 파일을 드래그 앤 드롭하여 즉시 배포합니다.
 

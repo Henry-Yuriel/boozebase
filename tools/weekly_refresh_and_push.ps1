@@ -16,24 +16,55 @@ function Write-RefreshLog([string]$msg) {
     Write-Host $line.TrimEnd()
 }
 
+function Invoke-LoggedNative {
+    param(
+        [Parameter(Mandatory = $true)][string]$Exe,
+        [Parameter(Mandatory = $true)][string[]]$ArgList,
+        [Parameter(Mandatory = $true)][string]$StepName
+    )
+    $prevEap = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        $out = (& $Exe @ArgList 2>&1 | Out-String)
+        $code = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $prevEap
+    }
+    if ($out -and $out.Trim()) {
+        foreach ($ln in ($out.Trim() -split "\r?\n")) {
+            if ($ln.Trim()) { Write-RefreshLog $ln.Trim() }
+        }
+    }
+    if ($code -ne 0) {
+        throw "$StepName exited with code $code"
+    }
+}
+
 try {
     Set-Location -LiteralPath $root
     Write-RefreshLog "=== Starting weekly Booze Base price & stock refresh (TargetCount=$TargetCount) ==="
 
-    & git -C $root pull --rebase --autostash origin main 2>&1 | Out-String | ForEach-Object { if ($_.Trim()) { Write-RefreshLog $_.Trim() } }
+    Invoke-LoggedNative -Exe "git" -ArgList @("-C", $root, "pull", "--rebase", "--autostash", "origin", "main") -StepName "git pull"
 
     $refreshScript = Join-Path $PSScriptRoot "refresh_prices.ps1"
-    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $refreshScript -TargetCount $TargetCount -SkipBuild 2>&1 | Out-String | ForEach-Object { if ($_.Trim()) { Write-RefreshLog $_.Trim() } }
-    if ($LASTEXITCODE -ne 0) {
-        throw "refresh_prices.ps1 exited with code $LASTEXITCODE"
-    }
+    Invoke-LoggedNative -Exe "powershell.exe" -ArgList @("-NoProfile", "-ExecutionPolicy", "Bypass", "-File", $refreshScript, "-TargetCount", "$TargetCount", "-SkipBuild") -StepName "refresh_prices.ps1"
 
-    & git -C $root add liquor_data.json ASSET_SOURCES.md assets/images
-    $staged = & git -C $root status --porcelain -- liquor_data.json ASSET_SOURCES.md assets/images
+    Invoke-LoggedNative -Exe "git" -ArgList @("-C", $root, "add", "liquor_data.json", "ASSET_SOURCES.md", "assets/images") -StepName "git add"
+    $prevEap = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        $staged = (& git -C $root status --porcelain -- liquor_data.json ASSET_SOURCES.md assets/images 2>&1 | Out-String).Trim()
+        $statusCode = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $prevEap
+    }
+    if ($statusCode -ne 0) {
+        throw "git status exited with code $statusCode"
+    }
     if ($staged) {
         $today = Get-Date -Format "yyyy-MM-dd"
-        & git -C $root commit -m "chore: weekly liquor price & stock refresh ($today)" 2>&1 | Out-String | ForEach-Object { if ($_.Trim()) { Write-RefreshLog $_.Trim() } }
-        & git -C $root push origin main 2>&1 | Out-String | ForEach-Object { if ($_.Trim()) { Write-RefreshLog $_.Trim() } }
+        Invoke-LoggedNative -Exe "git" -ArgList @("-C", $root, "commit", "-m", "chore: weekly liquor price & stock refresh ($today)") -StepName "git commit"
+        Invoke-LoggedNative -Exe "git" -ArgList @("-C", $root, "push", "origin", "main") -StepName "git push"
         Write-RefreshLog "=== Pushed updated catalog to origin/main (GitHub Actions will build & deploy to Netlify) ==="
     } else {
         Write-RefreshLog "=== No price or stock changes detected; nothing to commit ==="

@@ -664,6 +664,11 @@ WriteText (Join-Path $OutDir "sitemap.xml") $sm.ToString()
 WriteText (Join-Path $OutDir "robots.txt") ("User-agent: *`nAllow: /`nSitemap: " + $siteUrl + "/sitemap.xml`n")
 
 $rd = New-Object System.Text.StringBuilder
+if ($siteUrl -notmatch "netlify\.app") {
+    [void]$rd.AppendLine("# Canonical domain redirect: legacy Netlify subdomain -> custom domain")
+    [void]$rd.AppendLine("http://boozebase.netlify.app/*  " + $siteUrl + "/:splat  301!")
+    [void]$rd.AppendLine("https://boozebase.netlify.app/*  " + $siteUrl + "/:splat  301!")
+}
 [void]$rd.AppendLine("# Legacy query-string links from v1 (blog posts) -> v2 static pages")
 [void]$rd.AppendLine("/  bottle=:bottle  /bottle/:bottle/  301!")
 foreach ($pk in $cfg.picks) { [void]$rd.AppendLine("/  preset=" + $pk.legacy + "  /picks/" + $pk.slug + "/  301!") }
