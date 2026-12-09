@@ -375,7 +375,8 @@ $homeGuidesHtml = ($homeGuideList | ForEach-Object { GuideCard $_ }) -join ""
 $featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
 $homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
 $homeBody = Fill $T.home @{ TOTAL = $total; GUIDE_COUNT = $guides.Count; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
-$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 5 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $site.name_en; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png"); width = 512; height = 512 } } })) + '</script>'
+$altNames = $(if ($site.alternate_names) { @($site.alternate_names) } else { @($site.name_en) })
+$siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 5 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $altNames; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; alternateName = $altNames; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png"); width = 512; height = 512 } } })) + '</script>'
 Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description; body = $homeBody; page = "home"; nav = "home"; jsonld = $siteLd }
 
 # ---------- guide hub & article pages ----------
