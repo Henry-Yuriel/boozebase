@@ -211,10 +211,13 @@ function AdSlot([string]$slotKey, [string]$nativeKey) {
 
 function Page([string]$relPath, [hashtable]$p) {
     $canon = $siteUrl + $p.path
+    $is404 = ($p.page -eq "404")
     $robotsVal = $(if ($p.robots) { [string]$p.robots } else { "index,follow,max-image-preview:large" })
-    $noAdPage = ($robotsVal -match "noindex") -or ($p.page -eq "404")
+    $noAdPage = ($robotsVal -match "noindex") -or $is404
     $map = @{
-        TITLE = (H $p.title); DESC = (H $p.desc); CANONICAL = $canon; ROBOTS = $robotsVal
+        TITLE = (H $p.title); DESC = (H $p.desc); ROBOTS = $robotsVal
+        CANONICAL_LINK = $(if ($is404) { "" } else { '<link rel="canonical" href="' + $canon + '">' })
+        OG_URL_META = $(if ($is404) { "" } else { '<meta property="og:url" content="' + $canon + '">' })
         NAVER_VERIFY = $site.naver_verification; GOOGLE_VERIFY = $site.google_verification
         OG_TYPE = $(if ($p.ogType) { $p.ogType } else { "website" })
         OG_IMAGE = $(if ($p.ogImage) { $p.ogImage } else { $siteUrl + "/assets/images/og-cover.png" })
@@ -231,6 +234,7 @@ function Page([string]$relPath, [hashtable]$p) {
     $map[("NAV_" + [string]$p.nav)] = "is-active"
     $html = Fill $T.layout $map
     $html = $html -replace "\{\{NAV_[^}]+\}\}", ""
+    if ($is404) { $html = $html -replace "(?m)^\r?\n", "" }
     WriteText (Join-Path $OutDir $relPath) $html
 }
 function Crumbs($pairs) {
