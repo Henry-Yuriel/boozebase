@@ -35,15 +35,9 @@
   <div class="wrap hdr-row">
     <a class="logo" href="/" aria-label="Booze Base 홈"><img class="logo-img" src="/assets/images/logo.png" alt="Booze Base" width="164" height="36" decoding="async"><small class="logo-sub">LIQUOR &amp; PAIRING MAGAZINE</small></a>
     <nav class="nav" aria-label="주 메뉴">
-      <a href="/guide/" data-ico="📖" class="{{NAV_guide}}">주류 가이드</a>
-      <a href="/category/whisky/" data-ico="🥃" class="{{NAV_whisky}}">위스키</a>
-      <a href="/category/red-wine/" data-ico="🍷" class="{{NAV_red-wine}}">와인</a>
-      <a href="/category/white-wine/" data-ico="🥂" class="nav-hide-m {{NAV_white-wine}}">화이트</a>
-      <a href="/category/sake/" data-ico="🍶" class="{{NAV_sake}}">사케</a>
-      <a href="/category/spirits/" data-ico="🍸" class="nav-hide-m {{NAV_spirits}}">스피릿</a>
-      <a href="/test/" data-ico="✨" class="nav-cta {{NAV_test}}">취향 테스트</a>
+      {{HEADER_NAV}}
     </nav>
-    <button type="button" class="search-btn" data-search-open aria-label="술 검색">
+    <button type="button" class="search-btn" data-search-open aria-label="{{SEARCH_ARIA}}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     </button>
   </div>
@@ -56,15 +50,15 @@
     <div class="ftr-grid">
       <div>
         <a class="logo" href="/" aria-label="Booze Base 홈"><img class="logo-img logo-img-ftr" src="/assets/images/logo.png" alt="Booze Base" width="173" height="38" loading="lazy" decoding="async"></a>
-        <p style="margin-top:12px;max-width:380px">Booze Base(부즈베이스 · BoozeBase)는 위스키·와인·사케·전통주의 양조·숙성 원리와 미식 페어링 가이드를 연재하고, {{TOTAL}}종의 테이스팅 아카이브를 기록하는 비판매 주류 교양 미디어입니다.</p>
+        <p style="margin-top:12px;max-width:380px">{{FOOTER_ABOUT_P}}</p>
       </div>
       <div>
-        <h3>카테고리</h3>
+        <h3>{{FOOTER_COL2_TITLE}}</h3>
         <ul>{{FOOTER_CATS}}</ul>
       </div>
       <div>
-        <h3>추천 컬렉션</h3>
-        <ul>{{FOOTER_PICKS}}<li><a href="/guide/">주류 가이드</a></li><li><a href="/test/">2분 취향 테스트</a></li></ul>
+        <h3>{{FOOTER_COL3_TITLE}}</h3>
+        <ul>{{FOOTER_PICKS}}</ul>
       </div>
       <div>
         <h3>안내 및 정책</h3>
@@ -78,17 +72,17 @@
     </div>
     <div class="ftr-legal">
       {{FOOTER_DISCLOSURE}}
-      <p><strong>데이터 안내</strong> 아카이브에 수록된 시세 정보는 확인일 기준 공개 참고 자료이며 실시간 판매가·재고를 보증하지 않습니다. 주류 통신판매·중개·알선을 일체 수행하지 않습니다.</p>
+      <p><strong>데이터 안내</strong> {{FOOTER_DATA_NOTE}}</p>
       <p><strong>19세 미만 청소년 음주 금지</strong> 지나친 음주는 뇌졸중, 기억력 손상이나 치매를 유발합니다. 임신 중 음주는 기형아 출생 위험을 높입니다.</p>
       <p>© <span data-year>2026</span> Booze Base (BoozeBase · 부즈베이스)</p>
     </div>
   </div>
 </footer>
-<div class="search-ov" id="search-ov" hidden role="dialog" aria-modal="true" aria-label="술 검색">
+<div class="search-ov" id="search-ov" hidden role="dialog" aria-modal="true" aria-label="{{SEARCH_ARIA}}">
   <div class="search-panel">
     <div class="search-input">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="search-q" type="search" placeholder="술 이름, 안주, 맛으로 검색 (예: 셰리, 하이볼, 광어회)" autocomplete="off" aria-label="검색어">
+      <input id="search-q" type="search" placeholder="{{SEARCH_PLACEHOLDER}}" autocomplete="off" aria-label="검색어">
       <button type="button" data-search-close>닫기</button>
     </div>
     <div class="search-results" id="search-results" aria-live="polite"><p class="search-empty">검색어를 입력하세요.</p></div>

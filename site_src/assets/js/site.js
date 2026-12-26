@@ -47,17 +47,18 @@
   var won = function (n) { return "₩" + Number(n || 0).toLocaleString("ko-KR"); };
   var CAT = { whisky: "위스키", red_wine: "레드 와인", white_wine: "화이트·스파클링", sake: "사케", other: "스피릿·전통주" };
   var BUILD = (document.currentScript && document.currentScript.src.split("v=")[1]) || "1";
+  var IS_REVIEW = document.body.getAttribute("data-review-mode") === "1";
 
   function toast(msg) {
     var t = $("#toast"); if (!t) return;
     t.textContent = msg; t.classList.add("is-on");
     clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove("is-on"); }, 2600);
   }
-  window.TPI = { toast: toast, esc: esc, safeUrl: safeUrl, won: won, CAT: CAT };
+  window.TPI = { toast: toast, esc: esc, safeUrl: safeUrl, won: won, CAT: CAT, isReview: IS_REVIEW };
 
   $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
-  /* ---------- shared index loader ---------- */
+  /* ---------- shared index & guides loader ---------- */
   var indexPromise = null;
   function loadIndex() {
     if (!indexPromise) {
@@ -65,7 +66,15 @@
     }
     return indexPromise;
   }
+  var guidesPromise = null;
+  function loadGuides() {
+    if (!guidesPromise) {
+      guidesPromise = fetch("/assets/data/guides.json?v=" + BUILD).then(function (r) { return r.json(); });
+    }
+    return guidesPromise;
+  }
   window.TPI.loadIndex = loadIndex;
+  window.TPI.loadGuides = loadGuides;
 
   /* ---------- search overlay ---------- */
   var ov = $("#search-ov"), q = $("#search-q"), out = $("#search-results");
@@ -74,7 +83,7 @@
     if (!ov) return;
     ov.hidden = false; document.body.style.overflow = "hidden";
     setTimeout(function () { q.focus(); }, 30);
-    loadIndex();
+    if (IS_REVIEW) loadGuides(); else loadIndex();
   }
   function closeSearch() { if (!ov) return; ov.hidden = true; document.body.style.overflow = ""; }
   $$("[data-search-open]").forEach(function (b) { b.addEventListener("click", openSearch); });
@@ -92,6 +101,16 @@
     searchTimer = setTimeout(function () {
       var term = norm(q.value);
       if (!term) { out.innerHTML = '<p class="search-empty">검색어를 입력하세요.</p>'; return; }
+      if (IS_REVIEW) {
+        loadGuides().then(function (guides) {
+          var hits = guides.filter(function (g) { return g.s.indexOf(term) !== -1; }).slice(0, 20);
+          if (!hits.length) { out.innerHTML = '<p class="search-empty">"' + esc(q.value) + '"에 맞는 심층 칼럼이 없어요.</p>'; return; }
+          out.innerHTML = hits.map(function (g) {
+            return '<a href="/guide/' + esc(encodeURIComponent(String(g.slug || ""))) + '/"><span class="search-emo" aria-hidden="true">' + esc(g.e || "📖") + '</span><span><b>' + esc(g.h1) + '</b><small>' + esc(g.cat) + " · 약 " + esc(g.m) + "분 읽기 · " + esc(g.u) + '</small></span><span class="p">읽기 →</span></a>';
+          }).join("");
+        });
+        return;
+      }
       loadIndex().then(function (items) {
         var hits = items.filter(function (it) { return it.s.indexOf(term) !== -1; }).slice(0, 30);
         if (!hits.length) { out.innerHTML = '<p class="search-empty">"' + esc(q.value) + '"에 맞는 보틀이 없어요.</p>'; return; }
@@ -160,13 +179,28 @@
   var gFilter = $("[data-guide-filter]");
   if (gFilter) {
     var gCards = $$(".guide-card", $("[data-guide-list]") || document);
-    $$("button", gFilter).forEach(function (b) {
+    var gBtns = $$("button", gFilter);
+    function selectGuideBtn(btn) {
+      if (!btn) return;
+      var cat = btn.dataset.gcat || "";
+      gBtns.forEach(function (x) { x.setAttribute("aria-pressed", String(x === btn)); });
+      gCards.forEach(function (c) { c.classList.toggle("is-hidden", Boolean(cat && c.dataset.cat !== cat)); });
+    }
+    gBtns.forEach(function (b) {
       b.addEventListener("click", function () {
-        var cat = b.dataset.gcat || "";
-        $$("button", gFilter).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-        gCards.forEach(function (c) { c.classList.toggle("is-hidden", Boolean(cat && c.dataset.cat !== cat)); });
+        selectGuideBtn(b);
+        var cid = b.dataset.gcatId || "";
+        history.replaceState(null, "", cid ? "#" + cid : location.pathname);
       });
     });
+    function applyGuideHash() {
+      var h = (location.hash || "").replace(/^#/, "");
+      if (!h) return;
+      var match = gBtns.filter(function (b) { return b.dataset.gcatId === h; })[0];
+      if (match) selectGuideBtn(match);
+    }
+    applyGuideHash();
+    window.addEventListener("hashchange", applyGuideHash);
   }
 
   /* ---------- share ---------- */

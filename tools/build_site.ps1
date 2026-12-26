@@ -178,9 +178,6 @@ function PriceBand([int]$p) {
     if ($p -le 300000) { return $S.price_band_4 }
     return $S.price_band_5
 }
-$footerCats = ($cfg.categories | ForEach-Object { '<li><a href="/category/' + $_.slug + '/">' + (H $_.label) + '</a></li>' }) -join ""
-$footerPicks = ($cfg.picks | ForEach-Object { '<li><a href="/picks/' + $_.slug + '/">' + (H $_.short) + '</a></li>' }) -join ""
-
 $adCfg = $cfg.adsense
 $adClient = $(if ($adCfg -and $adCfg.client) { ([string]$adCfg.client).Trim() } else { "" })
 $hasAdClient = ($adClient -match "^ca-pub-\d{10,20}$" -and $adClient -ne "ca-pub-0000000000000000")
@@ -190,12 +187,58 @@ $adsenseHead = $(if ($hasAdClient) {
 } else { "" })
 $adTestSlot = $(if ($adCfg -and $adCfg.slots -and $adCfg.slots.test_result) { ([string]$adCfg.slots.test_result).Trim() } else { "" })
 $reviewMode = [bool]($adCfg -and $adCfg.review_mode)
-$catalogRobots = $(if ($reviewMode) { "noindex,follow" } else { "index,follow,max-image-preview:large" })
+$catalogRobots = $(if ($reviewMode) { "noindex,nofollow" } else { "index,follow,max-image-preview:large" })
 $footerDisclosure = $(if ($reviewMode) {
     '<p><strong>' + (H $S.ftr_disc_review_title) + '</strong> ' + (H $S.ftr_disc_review_body) + '</p>'
 } else {
     '<p><strong>' + (H $S.ftr_disc_live_title) + '</strong> ' + (H $S.ftr_disc_live_body) + '</p>'
 })
+
+$topicByCat = @{}
+$topicById = @{}
+if ($cfg.guide_topics) {
+    foreach ($gt in $cfg.guide_topics) {
+        $topicByCat[[string]$gt.category] = $gt
+        $topicById[[string]$gt.id] = $gt
+    }
+}
+$icoBook = [char]::ConvertFromUtf32(0x1F4D6)
+$icoSpark = [string][char]0x2728
+$midDot = [char]0x00B7
+
+$headerNav = $(if ($reviewMode -and $topicById.Count -ge 5) {
+    '<a href="/guide/" data-ico="' + $icoBook + '" class="{{NAV_guide}}">' + (H $S.nav_all_guides) + '</a>' +
+    '<a href="/guide/#cat-whisky" data-ico="' + $topicById["cat-whisky"].emoji + '">' + (H $topicById["cat-whisky"].nav_label) + '</a>' +
+    '<a href="/guide/#cat-wine" data-ico="' + $topicById["cat-wine"].emoji + '">' + (H $topicById["cat-wine"].nav_label) + '</a>' +
+    '<a href="/guide/#cat-sake" data-ico="' + $topicById["cat-sake"].emoji + '" class="nav-hide-m">' + (H $topicById["cat-sake"].nav_label) + '</a>' +
+    '<a href="/guide/#cat-spirits" data-ico="' + $topicById["cat-spirits"].emoji + '" class="nav-hide-m">' + (H $topicById["cat-spirits"].nav_label) + '</a>' +
+    '<a href="/guide/#cat-pairing" data-ico="' + $topicById["cat-pairing"].emoji + '">' + (H $S.nav_pairing_homebar) + '</a>' +
+    '<a href="/test/" data-ico="' + $icoSpark + '" class="nav-cta {{NAV_test}}">' + (H $S.nav_test_review) + '</a>'
+} else {
+    $c0 = $cfg.categories[0]; $c1 = $cfg.categories[1]; $c2 = $cfg.categories[2]; $c3 = $cfg.categories[3]; $c4 = $cfg.categories[4]
+    $l1 = ($c1.label -replace "^\S+\s+", ""); $l2 = ($c2.label.Split($midDot)[0]); $l4 = ($c4.label.Split($midDot)[0])
+    '<a href="/guide/" data-ico="' + $icoBook + '" class="{{NAV_guide}}">' + (H $S.guides_h1) + '</a>' +
+    '<a href="/category/' + $c0.slug + '/" data-ico="' + $c0.emoji + '" class="{{NAV_' + $c0.slug + '}}">' + (H $c0.label) + '</a>' +
+    '<a href="/category/' + $c1.slug + '/" data-ico="' + $c1.emoji + '" class="{{NAV_' + $c1.slug + '}}">' + (H $l1) + '</a>' +
+    '<a href="/category/' + $c2.slug + '/" data-ico="' + $c2.emoji + '" class="nav-hide-m {{NAV_' + $c2.slug + '}}">' + (H $l2) + '</a>' +
+    '<a href="/category/' + $c3.slug + '/" data-ico="' + $c3.emoji + '" class="{{NAV_' + $c3.slug + '}}">' + (H $c3.label) + '</a>' +
+    '<a href="/category/' + $c4.slug + '/" data-ico="' + $c4.emoji + '" class="nav-hide-m {{NAV_' + $c4.slug + '}}">' + (H $l4) + '</a>' +
+    '<a href="/test/" data-ico="' + $icoSpark + '" class="nav-cta {{NAV_test}}">' + (H $S.nav_test_live) + '</a>'
+})
+
+$footerAboutP = $(if ($reviewMode) { (H $S.ftr_about_review) } else { (H (Fmt ([string]$S.ftr_about_live) @{ total = $total })) })
+$footerCol2Title = $(if ($reviewMode) { (H $S.ftr_col2_review) } else { (H $S.ftr_col2_live) })
+$footerCol3Title = $(if ($reviewMode) { (H $S.ftr_col3_review) } else { (H $S.ftr_col3_live) })
+$footerDataNote = $(if ($reviewMode) { (H $S.ftr_data_review) } else { (H $S.ftr_data_live) })
+$searchAria = $(if ($reviewMode) { (H $S.search_aria_review) } else { (H $S.search_aria) })
+$searchPlaceholder = $(if ($reviewMode) { (H $S.search_placeholder_review) } else { (H $S.search_placeholder) })
+$footerCats = $(if ($reviewMode -and $cfg.guide_topics) {
+    ($cfg.guide_topics | ForEach-Object { '<li><a href="/guide/#' + $_.id + '">' + (H $_.nav_label) + '</a></li>' }) -join ""
+} else {
+    ($cfg.categories | ForEach-Object { '<li><a href="/category/' + $_.slug + '/">' + (H $_.label) + '</a></li>' }) -join ""
+})
+$footerPicks = (($cfg.picks | ForEach-Object { '<li><a href="/picks/' + $_.slug + '/">' + (H $_.short) + '</a></li>' }) -join "") +
+    '<li><a href="/guide/">' + (H $S.guides_h1) + '</a></li><li><a href="/test/">' + (H $S.nf_test) + '</a></li>'
 
 function AdSlot([string]$slotKey, [string]$nativeKey) {
     $slotId = $(if ($adCfg -and $adCfg.slots -and $adCfg.slots.$slotKey) { ([string]$adCfg.slots.$slotKey).Trim() } else { "" })
@@ -228,6 +271,8 @@ function Page([string]$relPath, [hashtable]$p) {
         JSONLD = [string]$p.jsonld; PAGE = $p.page
         ENDPOINT_ATTR = $(if ($p.page -eq "bottle" -and $site.reviews_endpoint) { ' data-endpoint="' + (H $site.reviews_endpoint) + '"' } else { "" })
         REVIEW_ATTR = $(if ($reviewMode) { ' data-review-mode="1"' } else { "" })
+        HEADER_NAV = $headerNav; SEARCH_ARIA = $searchAria; SEARCH_PLACEHOLDER = $searchPlaceholder
+        FOOTER_ABOUT_P = $footerAboutP; FOOTER_COL2_TITLE = $footerCol2Title; FOOTER_COL3_TITLE = $footerCol3Title; FOOTER_DATA_NOTE = $footerDataNote
         FOOTER_DISCLOSURE = $footerDisclosure
         BODY = $p.body; TOTAL = $total; FOOTER_CATS = $footerCats; FOOTER_PICKS = $footerPicks; SCRIPTS = [string]$p.scripts
     }
@@ -281,12 +326,101 @@ function ReviewCard($r) {
 }
 
 # ---------- guides load ----------
+function StripBmpOnly([string]$s) {
+    if (-not $s) { return "" }
+    $sb = New-Object System.Text.StringBuilder
+    foreach ($ch in $s.ToCharArray()) {
+        $code = [int]$ch
+        if ($code -lt 0xD800 -or $code -gt 0xDFFF) { [void]$sb.Append($ch) }
+    }
+    return ($sb.ToString() -replace "\s+", " ").Trim()
+}
+function SplitStageLabel([string]$raw) {
+    $t = StripBmpOnly $raw
+    $t = ($t -replace "^\d+[\.\)]\s*", "").Trim()
+    $t = ($t -replace "\s*\([^)]*\)", "").Trim()
+    if ($t.Contains(":")) {
+        $parts = $t.Split(":")
+        if ($parts[0].Trim().Length -ge 7) { $t = $parts[0].Trim() }
+        else { $t = ($parts[0].Trim() + " " + $parts[1].Trim()).Trim() }
+    }
+    $emDash = [string][char]0x2014
+    if ($t.Contains($emDash)) {
+        $parts = $t.Split($emDash)
+        if ($parts[0].Trim().Length -ge 7) { $t = $parts[0].Trim() }
+    }
+    if ($t.Length -gt 22) { $t = $t.Substring(0, 21).Trim() + [string][char]0x2026 }
+    if ($t.Length -le 11) { return @($t, "") }
+    $cut = -1
+    for ($ci = [Math]::Min(12, $t.Length - 1); $ci -ge 7; $ci--) {
+        if ($t[$ci] -eq ' ') { $cut = $ci; break }
+    }
+    if ($cut -gt 0) {
+        $l1 = $t.Substring(0, $cut).Trim()
+        $l2 = $t.Substring($cut + 1).Trim()
+    } else {
+        $l1 = $t.Substring(0, 11)
+        $l2 = $t.Substring(11).Trim()
+    }
+    if ($l2.Length -gt 12) { $l2 = $l2.Substring(0, 11) + [string][char]0x2026 }
+    return @($l1, $l2)
+}
+function BuildGuideDiagram($g, $stages, $topicObj) {
+    if (-not $stages -or $stages.Count -lt 2) { return "" }
+    $accent = $(if ($topicObj -and $topicObj.accent) { [string]$topicObj.accent } else { "#b4541a" })
+    $soft = $(if ($topicObj -and $topicObj.soft) { [string]$topicObj.soft } else { "#fcefe3" })
+    $catTxt = StripBmpOnly ([string]$g.category)
+    $shortH1 = StripBmpOnly ([string]$g.h1)
+    $emDash = [string][char]0x2014
+    if ($shortH1.Contains($emDash)) { $shortH1 = $shortH1.Split($emDash)[0].Trim() }
+    if ($shortH1.Length -gt 28) { $shortH1 = $shortH1.Substring(0, 27).Trim() + [string][char]0x2026 }
+    $readBadge = [string]$g.read_min + ([string]$S.read_min_unit)
+    $take = @($stages | Select-Object -First 4)
+    while ($take.Count -lt 4) { $take += $take[$take.Count - 1] }
+
+    $sb = New-Object System.Text.StringBuilder
+    $aria = H ($shortH1 + " - " + [string]$S.fig_sub)
+    [void]$sb.Append('<figure class="guide-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" role="img" aria-label="' + $aria + '">')
+    [void]$sb.Append('<rect x="0.5" y="0.5" width="759" height="235" rx="14" fill="#faf8f4" stroke="#ebe5da"/>')
+    [void]$sb.Append('<rect x="0" y="0" width="760" height="5" fill="' + $accent + '"/>')
+    [void]$sb.Append('<rect x="20" y="18" width="118" height="26" rx="13" fill="' + $soft + '"/>')
+    [void]$sb.Append('<text x="79" y="35" text-anchor="middle" font-size="11.5" font-weight="800" fill="' + $accent + '">' + (H $catTxt) + '</text>')
+    [void]$sb.Append('<text x="150" y="36" font-size="13.5" font-weight="800" fill="#1f1a14">' + (H $shortH1) + '</text>')
+    [void]$sb.Append('<text x="738" y="35" text-anchor="end" font-size="11.5" font-weight="700" fill="#6f675b">' + (H $readBadge) + '</text>')
+
+    for ($si = 0; $si -lt 4; $si++) {
+        $cx = 20 + ($si * 184)
+        $num = "0" + ($si + 1)
+        $lines = SplitStageLabel ([string]$take[$si])
+        $barW = 34 + ($si * 34)
+        [void]$sb.Append('<rect x="' + $cx + '" y="58" width="168" height="136" rx="12" fill="#ffffff" stroke="#ddd5c7"/>')
+        [void]$sb.Append('<circle cx="' + ($cx + 25) + '" cy="84" r="12.5" fill="' + $accent + '"/>')
+        [void]$sb.Append('<text x="' + ($cx + 25) + '" y="88" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">' + $num + '</text>')
+        [void]$sb.Append('<text x="' + ($cx + 44) + '" y="88" font-size="10.5" font-weight="700" fill="#6f675b">CHECKPOINT ' + $num + '</text>')
+        [void]$sb.Append('<line x1="' + ($cx + 14) + '" y1="104" x2="' + ($cx + 154) + '" y2="104" stroke="#ebe5da"/>')
+        [void]$sb.Append('<text x="' + ($cx + 14) + '" y="128" font-size="12.5" font-weight="800" fill="#1f1a14">' + (H $lines[0]) + '</text>')
+        if ($lines[1]) {
+            [void]$sb.Append('<text x="' + ($cx + 14) + '" y="148" font-size="12" font-weight="700" fill="#3d362c">' + (H $lines[1]) + '</text>')
+        }
+        [void]$sb.Append('<rect x="' + ($cx + 14) + '" y="172" width="140" height="6" rx="3" fill="#f4f0e8"/>')
+        [void]$sb.Append('<rect x="' + ($cx + 14) + '" y="172" width="' + $barW + '" height="6" rx="3" fill="' + $accent + '"/>')
+        if ($si -lt 3) {
+            $ax = $cx + 170
+            [void]$sb.Append('<path d="M' + $ax + ' 126 L' + ($ax + 11) + ' 126 M' + ($ax + 7) + ' 122 L' + ($ax + 11) + ' 126 L' + ($ax + 7) + ' 130" stroke="' + $accent + '" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+        }
+    }
+    [void]$sb.Append('<text x="22" y="217" font-size="11" font-weight="600" fill="#6f675b">' + (H $S.fig_foot) + '</text>')
+    [void]$sb.Append('<text x="738" y="217" text-anchor="end" font-size="11" font-weight="800" fill="' + $accent + '">BOOZE BASE</text>')
+    [void]$sb.Append('</svg><figcaption>' + (H $S.fig_cap_prefix) + (H $shortH1) + (H $S.fig_cap_suffix) + '</figcaption></figure>')
+    return $sb.ToString()
+}
+
 $guideOrder = @(
-    "whisky-beginner-guide", "bourbon-rye-guide", "cask-guide", "scotch-regions-guide", "peat-islay-guide", "japanese-whisky-guide", "whisky-tasting-method", "whisky-storage-oxidation-guide",
-    "wine-label-guide", "old-vs-new-world-wine", "red-wine-grapes", "white-sparkling-guide", "champagne-dosage-style-guide", "dessert-fortified-wine-guide", "wine-serving-guide",
-    "sake-grade-guide", "sake-rice-yeast-guide", "sake-temperature-guide",
-    "korean-spirits-guide", "baijiu-aroma-guide", "cognac-brandy-guide", "gin-tequila-rum-guide",
-    "korean-dining-pairing-guide", "meat-pairing-guide", "seafood-pairing-guide", "cheese-charcuterie-pairing", "dessert-chocolate-pairing-guide",
+    "whisky-beginner-guide", "bourbon-rye-guide", "cask-guide", "single-malt-ib-vs-ob-cs-guide", "scotch-regions-guide", "peat-islay-guide", "japanese-whisky-guide", "whisky-tasting-method", "whisky-storage-oxidation-guide",
+    "wine-label-guide", "old-vs-new-world-wine", "red-wine-grapes", "white-sparkling-guide", "natural-orange-wine-so2-guide", "champagne-dosage-style-guide", "dessert-fortified-wine-guide", "wine-serving-guide",
+    "sake-grade-guide", "sake-rice-yeast-guide", "sake-brewing-kimoto-aging-guide", "sake-temperature-guide",
+    "korean-spirits-guide", "korean-takju-yakju-fermentation-guide", "baijiu-aroma-guide", "cognac-brandy-guide", "gin-tequila-rum-guide",
+    "corkage-dining-manner-guide", "korean-dining-pairing-guide", "meat-pairing-guide", "seafood-pairing-guide", "cheese-charcuterie-pairing", "dessert-chocolate-pairing-guide",
     "highball-guide", "home-bar-ice-cocktails", "glassware-guide", "gift-guide", "home-bar-budget"
 )
 $guidesDir = Join-Path $src "guides"
@@ -300,6 +434,7 @@ if (Test-Path $guidesDir) {
         $content = $m.Groups[2].Value.Trim()
         # Inject sec-N ids on h2 and build TOC
         $tocItems = New-Object System.Collections.ArrayList
+        $script:h2PlainList = New-Object System.Collections.ArrayList
         $script:secIdx = 0
         $content = [regex]::Replace($content, '<h2>(.*?)</h2>', {
             param($match)
@@ -307,14 +442,28 @@ if (Test-Path $guidesDir) {
             $sid = "sec-" + $script:secIdx
             $inner = $match.Groups[1].Value
             $plain = [regex]::Replace($inner, '<[^>]+>', '')
+            [void]$script:h2PlainList.Add($plain)
             [void]$tocItems.Add('<li><a href="#' + $sid + '">' + $plain + '</a></li>')
             return '<h2 id="' + $sid + '">' + $inner + '</h2>'
         })
         $tocHtml = $(if ($tocItems.Count -ge 2) { '<nav class="guide-toc" aria-label="TOC"><b>' + (H $S.guide_toc) + '</b><ol>' + ($tocItems -join "") + '</ol></nav>' } else { "" })
+        $tObj = $topicByCat[[string]$meta.category]
+        $diagHtml = BuildGuideDiagram $meta $script:h2PlainList $tObj
+        if ($diagHtml) {
+            $pEnd = $content.IndexOf("</p>")
+            if ($pEnd -ge 0) {
+                $content = $content.Substring(0, $pEnd + 4) + "`n" + $diagHtml + $content.Substring($pEnd + 4)
+            } else {
+                $content = $diagHtml + "`n" + $content
+            }
+        }
+        if ($reviewMode) {
+            $content = [regex]::Replace($content, '(?s)<a\s+[^>]*href="/(?:bottle|category|picks)/[^"]*"[^>]*>(.*?)</a>', '<span class="ref-term">$1</span>')
+        }
         $gObj = [pscustomobject]@{
             slug = [string]$meta.slug; title = [string]$meta.title; h1 = [string]$meta.h1; desc = [string]$meta.desc
             emoji = [string]$meta.emoji; category = [string]$meta.category; updated = [string]$meta.updated
-            read_min = [int]$meta.read_min
+            read_min = [int]$meta.read_min; h2List = @($script:h2PlainList)
             related_bottles = @($meta.related_bottles); related_picks = @($meta.related_picks); related_categories = @($meta.related_categories)
             content = $content; toc = $tocHtml; url = "/guide/" + [string]$meta.slug + "/"
         }
@@ -325,13 +474,49 @@ $guides = New-Object System.Collections.ArrayList
 foreach ($slug in $guideOrder) { if ($guidesRaw.ContainsKey($slug)) { [void]$guides.Add($guidesRaw[$slug]) } }
 foreach ($k in ($guidesRaw.Keys | Sort-Object)) { if (-not ($guideOrder -contains $k)) { [void]$guides.Add($guidesRaw[$k]) } }
 
+$gIdx = foreach ($g in $guides) {
+    [ordered]@{
+        slug = $g.slug; h1 = $g.h1; cat = $g.category; e = $g.emoji; desc = $g.desc
+        m = $g.read_min; u = $g.updated
+        s = (Norm ($g.h1 + " " + $g.title + " " + $g.desc + " " + $g.category + " " + ($g.h2List -join " ")))
+    }
+}
+WriteText (Join-Path $OutDir "assets\data\guides.json") (ConvertTo-Json -InputObject @($gIdx) -Depth 4 -Compress)
+
+if ($reviewMode -and $guides.Count -gt 0) {
+    $ftrFlagshipSlugs = @("whisky-beginner-guide", "wine-label-guide", "sake-grade-guide", "korean-dining-pairing-guide", "corkage-dining-manner-guide")
+    $ftrItems = New-Object System.Collections.ArrayList
+    foreach ($fsl in $ftrFlagshipSlugs) {
+        if ($guidesRaw.ContainsKey($fsl)) {
+            $fg = $guidesRaw[$fsl]
+            $fShort = StripBmpOnly $fg.h1
+            $emDash = [string][char]0x2014
+            if ($fShort.Contains($emDash)) { $fShort = $fShort.Split($emDash)[0].Trim() }
+            [void]$ftrItems.Add('<li><a href="' + $fg.url + '">' + (H $fShort) + '</a></li>')
+        }
+    }
+    [void]$ftrItems.Add('<li><a href="/test/">' + (H $S.nav_test_review) + '</a></li>')
+    $footerPicks = ($ftrItems -join "")
+}
+
 function GuideCard($g) {
     return '<article class="guide-card" data-cat="' + (H $g.category) + '"><div class="guide-card-top"><span class="chip chip-accent">' + $g.emoji + ' ' + (H $g.category) + '</span><span>' + $g.read_min + ' min</span></div><h3><a href="' + $g.url + '">' + (H $g.h1) + '</a></h3><p>' + (H $g.desc) + '</p><div class="guide-card-foot"><span>' + (H $g.updated) + '</span><span>' + (H $S.guide_read_more) + '</span></div></article>'
 }
 
 # ---------- home ----------
-$heroIds = @($featured[0], $featured[4], $featured[1])
-$heroCards = ($heroIds | ForEach-Object { $b = $byId[$_]; '<div class="hero-card"><img src="' + (H $b.img) + '" alt="" width="190" height="190"><b>' + (H $b.name) + '</b><span>' + (Won $b.price) + '</span></div>' }) -join ""
+$latestGuides = @($guides | Sort-Object updated -Descending | Select-Object -First 6)
+$heroCards = $(if ($reviewMode -and $latestGuides.Count -ge 3) {
+    $emDash = [string][char]0x2014
+    ($latestGuides[0..2] | ForEach-Object {
+        $hg = $_
+        $hShort = $hg.h1
+        if ($hShort.Contains($emDash)) { $hShort = $hShort.Split($emDash)[0].Trim() }
+        '<div class="hero-card hero-card-ed"><div class="hc-top"><span class="hc-ico">' + $hg.emoji + '</span><span>' + (H $hg.category) + '</span></div><b>' + (H $hShort) + '</b><p>' + (H $hg.desc) + '</p><span>' + $hg.read_min + (H $S.read_min_unit) + ' &middot; ' + (H $hg.updated) + '</span></div>'
+    }) -join ""
+} else {
+    $heroIds = @($featured[0], $featured[4], $featured[1])
+    ($heroIds | ForEach-Object { $b = $byId[$_]; '<div class="hero-card"><img src="' + (H $b.img) + '" alt="" width="190" height="190"><b>' + (H $b.name) + '</b><span>' + (Won $b.price) + '</span></div>' }) -join ""
+})
 $catTiles = ($cfg.categories | ForEach-Object {
     $k = $_.key; $cnt = @($bottles | Where-Object { $_.cat -eq $k }).Count
     '<a class="tile" href="/category/' + $_.slug + '/"><span class="tile-emoji" aria-hidden="true">' + $_.emoji + '</span><b>' + (H $_.label) + '</b><small>' + $cnt + (H $S.unit_kinds) + '</small></a>'
@@ -359,6 +544,11 @@ $adListBottom = AdSlot "list_bottom" "list_bottom"
 $adBottleMid = AdSlot "bottle_mid" "home_mid"
 $adBottleBottom = AdSlot "bottle_bottom" ""
 
+$latestGuidesHtml = ($latestGuides | ForEach-Object { GuideCard $_ }) -join ""
+$homeLatestSection = $(if ($latestGuidesHtml) {
+    '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_latest_h2) + '</h2><p>' + (H $S.home_latest_p) + '</p></div><a class="more" href="/guide/">' + (H $S.home_latest_more) + '</a></div><div class="guide-grid">' + $latestGuidesHtml + '</div></div></section>'
+} else { "" })
+
 $homeGuideSlugs = @(
     "whisky-beginner-guide", "bourbon-rye-guide",
     "wine-label-guide", "old-vs-new-world-wine",
@@ -376,9 +566,29 @@ if ($homeGuideList.Count -lt 12) {
 }
 $homeGuidesHtml = ($homeGuideList | ForEach-Object { GuideCard $_ }) -join ""
 
-$featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
-$homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
-$homeBody = Fill $T.home @{ TOTAL = $total; GUIDE_COUNT = $guides.Count; HERO_CARDS = $heroCards; CATEGORY_TILES = $catTiles; FEATURED_CARDS = $featCards; PICK_TILES = $pickTiles; HOME_GUIDES = $homeGuidesHtml; REVIEW_CARDS = $homeReviews; AD_HOME_MID = $adHomeMid; AD_HOME_BOTTOM = $adHomeBottom }
+$heroMeta3 = $(if ($reviewMode) { [string]$S.hero_meta_3_review } else { Fmt ([string]$S.hero_meta_3_live) @{ total = $total } })
+$homeLowerSections = $(if ($reviewMode -and $cfg.guide_topics) {
+    $tTiles = ($cfg.guide_topics | ForEach-Object {
+        $gt = $_
+        $gCnt = @($guides | Where-Object { $_.category -eq $gt.category }).Count
+        '<a class="topic-tile" href="/guide/#' + $gt.id + '"><div class="topic-tile-top"><span class="topic-tile-ico" aria-hidden="true">' + $gt.emoji + '</span><span class="chip chip-accent">' + $gCnt + (H $S.unit_guides) + '</span></div><b>' + (H $gt.nav_label) + '</b><p>' + (H $gt.desc) + '</p><small>' + (H $S.guide_read_more) + '</small></a>'
+    }) -join ""
+    '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_topics_h2) + '</h2><p>' + (H $S.home_topics_p) + '</p></div><a class="more" href="/guide/">' + (H $S.home_latest_more) + '</a></div><div class="topic-tiles">' + $tTiles + '</div></div></section>' +
+    '<div class="wrap">' + $adHomeBottom + '</div>'
+} else {
+    $featCards = ($featured | ForEach-Object { Card $byId[$_] }) -join ""
+    $homeReviews = ($seedAll | Select-Object -First 6 | ForEach-Object { ReviewCard $_ }) -join ""
+    '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_cat_h2_live) + '</h2><p>' + (H $S.home_cat_p_live) + '</p></div></div><div class="tiles">' + $catTiles + '</div></div></section>' +
+    '<section class="section"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_feat_h2_live) + '</h2><p>' + (H $S.home_feat_p_live) + '</p></div><a class="more" href="/picks/under-50k/">' + (H $S.home_feat_more_live) + '</a></div><div class="grid">' + $featCards + '</div></div></section>' +
+    '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_picks_h2_live) + '</h2><p>' + (H $S.home_picks_p_live) + '</p></div></div><div class="picks-grid">' + $pickTiles + '</div></div></section>' +
+    '<div class="wrap">' + $adHomeBottom + '</div>' +
+    '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.home_rev_h2_live) + '</h2><p>' + (H $S.home_rev_p_live) + '</p></div></div><div class="reviews">' + $homeReviews + '</div></div></section>'
+})
+$homeBody = Fill $T.home @{
+    TOTAL = $total; GUIDE_COUNT = $guides.Count; HERO_META_3 = $heroMeta3; HERO_CARDS = $heroCards
+    HOME_LATEST_SECTION = $homeLatestSection; HOME_GUIDES = $homeGuidesHtml
+    AD_HOME_MID = $adHomeMid; HOME_LOWER_SECTIONS = $homeLowerSections
+}
 $altNames = $(if ($site.alternate_names) { @($site.alternate_names) } else { @($site.name_en) })
 $siteLd = '<script type="application/ld+json">' + (ConvertTo-Json -Depth 5 -Compress -InputObject ([ordered]@{ "@context" = "https://schema.org"; "@type" = "WebSite"; name = $site.name; alternateName = $altNames; url = ($siteUrl + "/"); publisher = [ordered]@{ "@type" = "Organization"; name = $site.name; alternateName = $altNames; url = ($siteUrl + "/"); logo = [ordered]@{ "@type" = "ImageObject"; url = ($siteUrl + "/assets/images/logo-mark.png"); width = 512; height = 512 } } })) + '</script>'
 Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description; body = $homeBody; page = "home"; nav = "home"; jsonld = $siteLd }
@@ -387,18 +597,24 @@ Page "index.html" @{ path = "/"; title = $S.title_home; desc = $site.description
 if ($guides.Count -gt 0) {
     $gCats = @()
     foreach ($g in $guides) { if (-not ($gCats -contains $g.category)) { $gCats += $g.category } }
-    $gCatBtns = '<button type="button" data-gcat="" aria-pressed="true">' + (H $S.all_flavors) + ' ' + $guides.Count + '</button>'
+    $gCatBtns = '<button type="button" data-gcat="" data-gcat-id="" aria-pressed="true">' + (H $S.all_flavors) + ' ' + $guides.Count + '</button>'
     foreach ($gc in $gCats) {
         $cnt = @($guides | Where-Object { $_.category -eq $gc }).Count
-        $gCatBtns += '<button type="button" data-gcat="' + (H $gc) + '" aria-pressed="false">' + (H $gc) + ' ' + $cnt + '</button>'
+        $gtObj = $topicByCat[[string]$gc]
+        $gcId = $(if ($gtObj) { [string]$gtObj.id } else { "" })
+        $gCatBtns += '<button type="button" data-gcat="' + (H $gc) + '" data-gcat-id="' + (H $gcId) + '" aria-pressed="false">' + (H $gc) + ' ' + $cnt + '</button>'
     }
     $gCardsAll = ($guides | ForEach-Object { GuideCard $_ }) -join ""
-    $guidesBody = Fill $T.guides @{ H1 = (H $S.guides_h1); INTRO = (H $S.guides_intro); CAT_BUTTONS = $gCatBtns; GUIDE_CARDS = $gCardsAll; TOTAL = $total }
+    $gBandP = $(if ($reviewMode) { H $S.guides_band_p_review } else { H (Fmt ([string]$S.guides_band_p) @{ total = $total }) })
+    $guidesBody = Fill $T.guides @{ H1 = (H $S.guides_h1); INTRO = (H $S.guides_intro); CAT_BUTTONS = $gCatBtns; GUIDE_CARDS = $gCardsAll; TOTAL = $total; GUIDES_BAND_P = $gBandP }
     Page "guide\index.html" @{ path = "/guide/"; title = $S.title_guides; desc = $S.desc_guides; body = $guidesBody; page = "guides"; nav = "guide"; jsonld = (Crumbs @(@("Home", "/"), @($S.guides_h1, "/guide/"))) }
 
     foreach ($g in $guides) {
-        $relB = @($g.related_bottles | Where-Object { $byId.ContainsKey($_) } | ForEach-Object { Card $byId[$_] }) -join ""
-        $relBSec = $(if ($relB) { '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.guide_related_bottles) + '</h2></div><a class="more" href="/test/">' + (H $S.nf_test) + ' &rarr;</a></div><div class="grid">' + $relB + '</div></div></section>' } else { "" })
+        $relBSec = ""
+        if (-not $reviewMode) {
+            $relB = @($g.related_bottles | Where-Object { $byId.ContainsKey($_) } | ForEach-Object { Card $byId[$_] }) -join ""
+            $relBSec = $(if ($relB) { '<section class="section-sm"><div class="wrap"><div class="sec-head"><div><h2>' + (H $S.guide_related_bottles) + '</h2></div><a class="more" href="/test/">' + (H $S.nf_test) + ' &rarr;</a></div><div class="grid">' + $relB + '</div></div></section>' } else { "" })
+        }
         $otherGuides = @($guides | Where-Object { $_.slug -ne $g.slug -and $_.category -eq $g.category }) + @($guides | Where-Object { $_.slug -ne $g.slug -and $_.category -ne $g.category })
         $relGHtml = ($otherGuides | Select-Object -First 3 | ForEach-Object { GuideCard $_ }) -join ""
 
@@ -607,8 +823,9 @@ foreach ($b in $bottles) {
 
 # ---------- legal / info pages (about, privacy, terms, contact) ----------
 $legalSlugs = @()
-if ($cfg.legal_pages) {
-    foreach ($lp in $cfg.legal_pages) {
+$activeLegalPages = $(if ($reviewMode -and $cfg.legal_pages_review) { $cfg.legal_pages_review } else { $cfg.legal_pages })
+if ($activeLegalPages) {
+    foreach ($lp in $activeLegalPages) {
         $slug = [string]$lp.slug
         $legalSlugs += $slug
         $secHtml = ($lp.sections | ForEach-Object {
@@ -629,7 +846,16 @@ if ($cfg.legal_pages) {
 }
 
 # ---------- test ----------
-Page "test\index.html" @{ path = "/test/"; title = $S.title_test; desc = $S.desc_test; body = (Fill $T.test @{ TOTAL = $total }); page = "test"; nav = "test"; scripts = '<script src="/assets/js/test.js?v=' + $build + '" defer></script>' }
+$testTitle = $(if ($reviewMode -and $S.title_test_review) { $S.title_test_review } else { $S.title_test })
+$testDesc = $(if ($reviewMode -and $S.desc_test_review) { $S.desc_test_review } else { $S.desc_test })
+$quizIntroP = $(if ($reviewMode) { (H $S.quiz_intro_p_review) } else { (H (Fmt ([string]$S.quiz_intro_p) @{ total = $total })) })
+$quizNoUrl = $(if ($reviewMode) { "/guide/" } else { "/category/whisky/" })
+$quizNoLbl = $(if ($reviewMode) { (H $S.quiz_noscript_review) } else { (H $S.quiz_noscript_live) })
+Page "test\index.html" @{
+    path = "/test/"; title = $testTitle; desc = $testDesc
+    body = (Fill $T.test @{ TOTAL = $total; QUIZ_INTRO_P = $quizIntroP; QUIZ_NOSCRIPT_URL = $quizNoUrl; QUIZ_NOSCRIPT_LABEL = $quizNoLbl })
+    page = "test"; nav = "test"; scripts = '<script src="/assets/js/test.js?v=' + $build + '" defer></script>'
+}
 
 # ---------- 404 ----------
 $nfBody = '<section class="section"><div class="wrap" style="text-align:center;max-width:560px"><img src="/assets/images/logo-mark.png" alt="Booze Base" width="68" height="68" style="margin:0 auto"><h1 style="font-size:28px;margin-top:14px">' + (H $S.nf_h1) + '</h1><p style="color:var(--muted);margin-top:10px">' + (H $S.nf_p) + '</p><div class="hero-cta" style="justify-content:center"><a class="btn btn-dark" href="/">' + (H $S.nf_home) + '</a><a class="btn btn-ghost" href="/test/">' + (H $S.nf_test) + '</a></div></div></section>'
